@@ -1,2 +1,65 @@
-# i-am-a-baby-mod
-A cozy nursery comedy mod for Minecraft 1.21.1 (NeoForge)
+# I am a Baby Mod
+
+You are the little one now. There is a nanny in the village, she has already noticed you, and she has a katana.
+
+I am a Baby Mod adds a full nursery, a playground, a world made of dreams and nannies you can befriend, talk to and play with. It is a cozy comedy for all ages. There is nothing adult in it.
+
+**Minecraft 1.21.1, NeoForge, client and server. English and Russian.**
+
+## Download
+
+The first public version is being prepared. It will appear on the [Releases](https://github.com/SleepyJennyMods/i-am-a-baby-mod/releases) page.
+
+## Nine nannies
+
+- Nannies live in villages, and every village gets a nanny house.
+- Talk to them by picking a reply or typing your own. Friendship grows from chats, flowers and cookies.
+- They cook breakfast, play hide and seek, sing lullabies, remember yesterday and tuck you in at night.
+- Each of the nine has her own errand. Finish it and she gives you a bead for your bracelet.
+- Some say there is a tenth sister. Nobody will tell you more than that.
+
+## A whole nursery
+
+- Diapers, pacifiers, bottles, rattles, bodysuits, tutus, overalls and swaddles, many of them in ten animal designs.
+- Six strollers, six rockers, four cribs, a playpen, a jumper and a high chair.
+- A dollhouse with five rooms, crayons to draw with, and a fridge to hang the drawings on.
+- A TV with five open cartoons. You can add your own videos too.
+
+## Go outside!
+
+- Swings, a slide, a sandbox and a carousel for four.
+- Kites, sleds, snowmen, and puddles to jump in.
+- Pillow forts and pillow fights.
+
+## Dreamland
+
+- Fall asleep with a diaper, a pacifier, a teddy and a lullaby, and you wake up in Dreamland.
+- Each crib leads to its own dream: a starry night, a candy forest, the sea or the Moon.
+- Find fifteen dream toys and ride the cloud whale.
+
+## Not on her shift
+
+- A nanny nearby fights your enemies with a katana, a spear, twin blades or a scythe.
+- A deadly hit within 20 blocks of her is not deadly. She gets there in time, rattle in hand.
+- She also recognises bosses from many other mods. If one is really scary, she calls her sisters.
+
+## Installation
+
+1. Install NeoForge 21.1.265 or newer for Minecraft 1.21.1.
+2. Put the mod file into your `mods` folder. No other mods are required.
+3. In creative mode, search for "diaper". In survival, find a village and say hello.
+
+## Credits
+
+- Cartoons: *Caminandes: Llama Drama*, *Gran Dillama*, *Llamigos* (CC BY 3.0), *WING IT!* and *Glass Half* (CC BY 4.0), by Blender Studio / Blender Institute and their authors. Resized to 240p.
+- Fabric sounds: IENBA, dkaufman and gokalp_gonen on Freesound (CC0).
+- Voices, lullabies and some effects were made with elevenlabs.io.
+- Video playback: JCodec (FreeBSD license).
+
+The mod itself: All Rights Reserved.
+
+## По-русски
+
+Теперь ты маленький. В деревне живёт няня, она тебя уже заметила, и у неё катана.
+
+Уютная комедия про детскую: коляски, качалки, кроватки, площадка с каруселью, Страна снов и девять нянь, с которыми можно дружить, болтать и играть. Мод полностью переведён на русский, ничего взрослого в нём нет. Файл скоро появится в разделе [Releases](https://github.com/SleepyJennyMods/i-am-a-baby-mod/releases).
