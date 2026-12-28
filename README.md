@@ -6,7 +6,7 @@ You are the little one now. There is a nanny in the village, and she has already
 
 I am a Baby Mod adds a full nursery, a playground, a world made of dreams and nannies you can befriend, talk to and play with. It is a cozy comedy for all ages. There is nothing adult in it.
 
-**Minecraft 1.21.1, NeoForge, client and server. English and Russian.**
+**Minecraft 1.21.1, NeoForge. English and Russian, both with voices.**
 
 ## Download
 
@@ -51,6 +51,8 @@ The first public version is being prepared. It will appear on the [Releases](htt
 2. Put the mod file into your `mods` folder. No other mods are required.
 3. In creative mode, search for "diaper". In survival, find a village and say hello.
 
+**Good to know:** the mod was tested in single player. Dedicated servers and playing together have not been tested yet, so please back up your world first.
+
 ## Credits
 
 - Cartoons: *Caminandes: Llama Drama*, *Gran Dillama*, *Llamigos* (CC BY 3.0), *WING IT!* and *Glass Half* (CC BY 4.0), by Blender Studio / Blender Institute and their authors. Resized to 240p.
@@ -65,5 +67,7 @@ The mod itself: © Sleepy Jenny, All Rights Reserved.
 Теперь ты маленький. В деревне живёт няня, и она тебя уже заметила. За тебя, да и за себя, она постоять умеет.
 
 Уютная комедия про детскую: коляски, качалки, кроватки, площадка с каруселью, Страна снов и девять нянь, с которыми можно дружить, болтать и играть. Мод полностью переведён на русский, ничего взрослого в нём нет. Файл скоро появится в разделе [Releases](https://github.com/SleepyJennyBunny/i-am-a-baby-mod/releases).
+
+Мод проверяли в одиночной игре. Выделенный сервер и игру вдвоём ещё не проверяли, поэтому сначала сделай копию мира.
 
 **Автор: Sleepy Jenny**
