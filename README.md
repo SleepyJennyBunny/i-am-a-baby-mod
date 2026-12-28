@@ -1,3 +1,5 @@
+![I am a Baby Mod](1-hero.png)
+
 # I am a Baby Mod
 
 **Made by [Sleepy Jenny](https://github.com/SleepyJennyBunny)** 🐰
@@ -10,9 +12,11 @@ I am a Baby Mod adds a full nursery, a playground, a world made of dreams and na
 
 ## Download
 
-The first public version is being prepared. It will appear on the [Releases](https://github.com/SleepyJennyBunny/i-am-a-baby-mod/releases) page.
+The first public version, 3.9.3, is being prepared. It will appear on the [Releases](https://github.com/SleepyJennyBunny/i-am-a-baby-mod/releases) page.
 
 ## Nine nannies
+
+![Nine nannies](2-nannies.png)
 
 - Nannies live in villages, and every village gets a nanny house.
 - Talk to them by picking a reply or typing your own. Friendship grows from chats, flowers and cookies.
@@ -22,6 +26,8 @@ The first public version is being prepared. It will appear on the [Releases](htt
 
 ## A whole nursery
 
+![A whole nursery](3-nursery.png)
+
 - Diapers, pacifiers, bottles, rattles, bodysuits, tutus, overalls and swaddles, many of them in ten animal designs.
 - Six strollers, six rockers, four cribs, a playpen, a jumper and a high chair.
 - A dollhouse with five rooms, crayons to draw with, and a fridge to hang the drawings on.
@@ -29,17 +35,23 @@ The first public version is being prepared. It will appear on the [Releases](htt
 
 ## Go outside!
 
+![Go outside!](4-playground.png)
+
 - Swings, a slide, a sandbox and a carousel for four.
 - Kites, sleds, snowmen, and puddles to jump in.
 - Pillow forts and pillow fights.
 
 ## Dreamland
 
+![Dreamland](5-dreamland.png)
+
 - Fall asleep with a diaper, a pacifier, a teddy and a lullaby, and you wake up in Dreamland.
 - Each crib leads to its own dream: a starry night, a candy forest, the sea or the Moon.
 - Find fifteen dream toys and ride the cloud whale.
 
 ## Not on her shift
+
+![Not on her shift](6-fights.png)
 
 - A nanny can stand up for you, and for herself too.
 - A deadly hit within 20 blocks of her is not deadly. She gets there in time, rattle in hand.
@@ -53,6 +65,12 @@ The first public version is being prepared. It will appear on the [Releases](htt
 
 **Good to know:** the mod was tested in single player. Dedicated servers and playing together have not been tested yet, so please back up your world first.
 
+## Made by friends, mostly with Claude
+
+This mod is made by a small team of friends and enthusiasts, and most of the code was written by Claude, an AI assistant by Anthropic. Since AI helped us this much, keeping the mod to ourselves would not be fair. Our nannies would scold us!
+
+So the mod is free to share, change and build on, under the MIT License. Send a pull request, invent a new scenario, or just come and talk to us in [Issues](https://github.com/SleepyJennyBunny/i-am-a-baby-mod/issues). New friends are always welcome!
+
 ## Credits
 
 - Cartoons: *Caminandes: Llama Drama*, *Gran Dillama*, *Llamigos* (CC BY 3.0), *WING IT!* and *Glass Half* (CC BY 4.0), by Blender Studio / Blender Institute and their authors. Resized to 240p.
@@ -60,7 +78,9 @@ The first public version is being prepared. It will appear on the [Releases](htt
 - Voices, lullabies and some effects were made with elevenlabs.io.
 - Video playback: JCodec (FreeBSD license).
 
-The mod itself: © Sleepy Jenny, All Rights Reserved.
+- The cover picture is an illustration made with AI and turned into pixel art, not a screenshot. The other pictures are from the game.
+
+The mod itself: © 2026 Sleepy Jenny, MIT License. The cartoons, the elevenlabs.io recordings, the Freesound sounds and JCodec keep their own terms.
 
 ## По-русски
 
@@ -70,4 +90,14 @@ The mod itself: © Sleepy Jenny, All Rights Reserved.
 
 Мод проверяли в одиночной игре. Выделенный сервер и игру вдвоём ещё не проверяли, поэтому сначала сделай копию мира.
 
+Мод сделала команда друзей-энтузиастов, а большую часть кода написал Claude. Поэтому мод свободен: его можно распространять, менять и дополнять по лицензии MIT, иначе няня бы нас пожурила. Присылайте свои изменения, придумывайте новые сценарии и пишите нам в [Issues](https://github.com/SleepyJennyBunny/i-am-a-baby-mod/issues). Мы рады новым друзьям!
+
 **Автор: Sleepy Jenny**
+
+---
+
+NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.
+
+But recommended by our nannies. 🍼
+
+#diapermod #nappymod #pacimod #pacifiermod #nannymod #babymod #strollermod
