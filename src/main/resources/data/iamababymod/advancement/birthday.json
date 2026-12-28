@@ -1,0 +1,20 @@
+{
+  "parent": "iamababymod:nanny",
+  "display": {
+    "icon": {
+      "id": "iamababymod:birthday_cake"
+    },
+    "title": {
+      "translate": "advancements.iamababymod.birthday"
+    },
+    "description": {
+      "translate": "advancements.iamababymod.birthday.desc"
+    },
+    "frame": "challenge"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "away=true,facing=north": {
+      "model": "iamababymod:block/teddy_note"
+    },
+    "away=false,facing=north": {
+      "model": "iamababymod:block/teddy_bear"
+    },
+    "away=true,facing=east": {
+      "model": "iamababymod:block/teddy_note",
+      "y": 90
+    },
+    "away=false,facing=east": {
+      "model": "iamababymod:block/teddy_bear",
+      "y": 90
+    },
+    "away=true,facing=south": {
+      "model": "iamababymod:block/teddy_note",
+      "y": 180
+    },
+    "away=false,facing=south": {
+      "model": "iamababymod:block/teddy_bear",
+      "y": 180
+    },
+    "away=true,facing=west": {
+      "model": "iamababymod:block/teddy_note",
+      "y": 270
+    },
+    "away=false,facing=west": {
+      "model": "iamababymod:block/teddy_bear",
+      "y": 270
+    }
+  }
+}

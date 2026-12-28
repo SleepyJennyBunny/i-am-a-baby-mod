@@ -1,0 +1,13 @@
+{
+  "type": "iamababymod:dreamland",
+  "generator": {
+    "type": "minecraft:flat",
+    "settings": {
+      "layers": [],
+      "biome": "iamababymod:dreamland",
+      "features": false,
+      "lakes": false,
+      "structure_overrides": []
+    }
+  }
+}

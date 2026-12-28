@@ -1,0 +1,20 @@
+{
+  "parent": "iamababymod:pen",
+  "display": {
+    "icon": {
+      "id": "iamababymod:swing"
+    },
+    "title": {
+      "translate": "advancements.iamababymod.swing"
+    },
+    "description": {
+      "translate": "advancements.iamababymod.swing.desc"
+    },
+    "frame": "goal"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

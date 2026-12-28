@@ -1,0 +1,20 @@
+{
+  "parent": "iamababymod:birthday",
+  "display": {
+    "icon": {
+      "id": "iamababymod:universe_sock"
+    },
+    "title": {
+      "translate": "advancements.iamababymod.sock"
+    },
+    "description": {
+      "translate": "advancements.iamababymod.sock.desc"
+    },
+    "frame": "goal"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

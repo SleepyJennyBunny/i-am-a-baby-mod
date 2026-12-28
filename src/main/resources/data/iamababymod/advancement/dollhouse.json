@@ -1,0 +1,20 @@
+{
+  "parent": "iamababymod:nanny",
+  "display": {
+    "icon": {
+      "id": "iamababymod:dollhouse"
+    },
+    "title": {
+      "translate": "advancements.iamababymod.dollhouse"
+    },
+    "description": {
+      "translate": "advancements.iamababymod.dollhouse.desc"
+    },
+    "frame": "goal"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

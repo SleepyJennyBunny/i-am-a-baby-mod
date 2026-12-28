@@ -1,0 +1,50 @@
+{
+  "parent": "iamababymod:pack",
+  "display": {
+    "icon": {
+      "id": "iamababymod:diaper",
+      "components": {
+        "iamababymod:design": "bunny"
+      }
+    },
+    "title": {
+      "translate": "advancements.iamababymod.friends"
+    },
+    "description": {
+      "translate": "advancements.iamababymod.friends.desc"
+    },
+    "frame": "challenge"
+  },
+  "criteria": {
+    "bunny": {
+      "trigger": "minecraft:impossible"
+    },
+    "kitty": {
+      "trigger": "minecraft:impossible"
+    },
+    "panda": {
+      "trigger": "minecraft:impossible"
+    },
+    "penguin": {
+      "trigger": "minecraft:impossible"
+    },
+    "whale": {
+      "trigger": "minecraft:impossible"
+    },
+    "unicorn": {
+      "trigger": "minecraft:impossible"
+    },
+    "dino": {
+      "trigger": "minecraft:impossible"
+    },
+    "astro": {
+      "trigger": "minecraft:impossible"
+    },
+    "strawberry": {
+      "trigger": "minecraft:impossible"
+    },
+    "octopus": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

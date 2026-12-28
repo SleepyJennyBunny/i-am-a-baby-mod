@@ -1,0 +1,20 @@
+{
+  "parent": "iamababymod:nanny",
+  "display": {
+    "icon": {
+      "id": "iamababymod:dream_star"
+    },
+    "title": {
+      "translate": "advancements.iamababymod.dream_diaper"
+    },
+    "description": {
+      "translate": "advancements.iamababymod.dream_diaper.desc"
+    },
+    "frame": "goal"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

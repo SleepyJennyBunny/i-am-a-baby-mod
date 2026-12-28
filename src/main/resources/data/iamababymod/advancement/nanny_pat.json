@@ -1,0 +1,20 @@
+{
+  "parent": "iamababymod:nanny",
+  "display": {
+    "icon": {
+      "id": "minecraft:pink_petals"
+    },
+    "title": {
+      "translate": "advancements.iamababymod.nanny_pat"
+    },
+    "description": {
+      "translate": "advancements.iamababymod.nanny_pat.desc"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

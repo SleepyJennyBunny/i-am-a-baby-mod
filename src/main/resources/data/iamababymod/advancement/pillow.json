@@ -1,0 +1,20 @@
+{
+  "parent": "iamababymod:nanny",
+  "display": {
+    "icon": {
+      "id": "iamababymod:pillow"
+    },
+    "title": {
+      "translate": "advancements.iamababymod.pillow"
+    },
+    "description": {
+      "translate": "advancements.iamababymod.pillow.desc"
+    },
+    "frame": "challenge"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

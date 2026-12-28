@@ -1,0 +1,27 @@
+{
+  "parent": "iamababymod:root",
+  "display": {
+    "icon": {
+      "id": "iamababymod:diaper_pack"
+    },
+    "title": {
+      "translate": "advancements.iamababymod.pack"
+    },
+    "description": {
+      "translate": "advancements.iamababymod.pack.desc"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "have": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "iamababymod:diaper_pack"
+          }
+        ]
+      }
+    }
+  }
+}

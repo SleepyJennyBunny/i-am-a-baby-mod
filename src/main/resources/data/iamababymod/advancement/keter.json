@@ -1,0 +1,20 @@
+{
+  "parent": "iamababymod:nanny_best",
+  "display": {
+    "icon": {
+      "id": "minecraft:nether_star"
+    },
+    "title": {
+      "translate": "advancements.iamababymod.keter"
+    },
+    "description": {
+      "translate": "advancements.iamababymod.keter.desc"
+    },
+    "frame": "challenge"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

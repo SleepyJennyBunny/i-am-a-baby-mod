@@ -1,0 +1,23 @@
+{
+  "parent": "iamababymod:bead",
+  "display": {
+    "icon": {
+      "id": "iamababymod:sisters_bracelet",
+      "components": {
+        "iamababymod:beads": 511
+      }
+    },
+    "title": {
+      "translate": "advancements.iamababymod.sisters"
+    },
+    "description": {
+      "translate": "advancements.iamababymod.sisters.desc"
+    },
+    "frame": "challenge"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

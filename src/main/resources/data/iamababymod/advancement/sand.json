@@ -1,0 +1,20 @@
+{
+  "parent": "iamababymod:pen",
+  "display": {
+    "icon": {
+      "id": "iamababymod:sandbox"
+    },
+    "title": {
+      "translate": "advancements.iamababymod.sand"
+    },
+    "description": {
+      "translate": "advancements.iamababymod.sand.desc"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

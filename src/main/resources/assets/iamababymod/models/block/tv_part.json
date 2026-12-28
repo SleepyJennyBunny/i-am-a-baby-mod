@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/block",
+  "render_type": "minecraft:cutout",
+  "ambientocclusion": false,
+  "textures": {
+    "c": "iamababymod:block/pack_colors",
+    "q": "iamababymod:block/quilt_pink",
+    "particle": "iamababymod:block/quilt_pink"
+  },
+  "elements": []
+}

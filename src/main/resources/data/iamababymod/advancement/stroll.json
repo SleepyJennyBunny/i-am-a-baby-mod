@@ -1,0 +1,20 @@
+{
+  "parent": "iamababymod:nanny",
+  "display": {
+    "icon": {
+      "id": "iamababymod:stroller_midnight"
+    },
+    "title": {
+      "translate": "advancements.iamababymod.stroll"
+    },
+    "description": {
+      "translate": "advancements.iamababymod.stroll.desc"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

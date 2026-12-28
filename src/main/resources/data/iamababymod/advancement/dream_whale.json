@@ -1,0 +1,20 @@
+{
+  "parent": "iamababymod:dreamland",
+  "display": {
+    "icon": {
+      "id": "iamababymod:dream_cloud"
+    },
+    "title": {
+      "translate": "advancements.iamababymod.dream_whale"
+    },
+    "description": {
+      "translate": "advancements.iamababymod.dream_whale.desc"
+    },
+    "frame": "goal"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

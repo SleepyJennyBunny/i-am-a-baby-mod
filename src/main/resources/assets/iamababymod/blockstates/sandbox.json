@@ -1,0 +1,197 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "iamababymod:block/sandbox_floor"
+      }
+    },
+    {
+      "when": {
+        "cakes": "1"
+      },
+      "apply": {
+        "model": "iamababymod:block/sandbox_cakes1"
+      }
+    },
+    {
+      "when": {
+        "cakes": "2"
+      },
+      "apply": {
+        "model": "iamababymod:block/sandbox_cakes2"
+      }
+    },
+    {
+      "when": {
+        "cakes": "3"
+      },
+      "apply": {
+        "model": "iamababymod:block/sandbox_cakes3"
+      }
+    },
+    {
+      "when": {
+        "cakes": "4"
+      },
+      "apply": {
+        "model": "iamababymod:block/sandbox_cakes4"
+      }
+    },
+    {
+      "when": {
+        "look": "pink",
+        "north": "false"
+      },
+      "apply": {
+        "model": "iamababymod:block/sandbox_wall_pink"
+      }
+    },
+    {
+      "when": {
+        "look": "pink",
+        "east": "false"
+      },
+      "apply": {
+        "model": "iamababymod:block/sandbox_wall_pink",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "look": "pink",
+        "south": "false"
+      },
+      "apply": {
+        "model": "iamababymod:block/sandbox_wall_pink",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "look": "pink",
+        "west": "false"
+      },
+      "apply": {
+        "model": "iamababymod:block/sandbox_wall_pink",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "look": "blue",
+        "north": "false"
+      },
+      "apply": {
+        "model": "iamababymod:block/sandbox_wall_blue"
+      }
+    },
+    {
+      "when": {
+        "look": "blue",
+        "east": "false"
+      },
+      "apply": {
+        "model": "iamababymod:block/sandbox_wall_blue",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "look": "blue",
+        "south": "false"
+      },
+      "apply": {
+        "model": "iamababymod:block/sandbox_wall_blue",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "look": "blue",
+        "west": "false"
+      },
+      "apply": {
+        "model": "iamababymod:block/sandbox_wall_blue",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "look": "mint",
+        "north": "false"
+      },
+      "apply": {
+        "model": "iamababymod:block/sandbox_wall_mint"
+      }
+    },
+    {
+      "when": {
+        "look": "mint",
+        "east": "false"
+      },
+      "apply": {
+        "model": "iamababymod:block/sandbox_wall_mint",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "look": "mint",
+        "south": "false"
+      },
+      "apply": {
+        "model": "iamababymod:block/sandbox_wall_mint",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "look": "mint",
+        "west": "false"
+      },
+      "apply": {
+        "model": "iamababymod:block/sandbox_wall_mint",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "look": "lilac",
+        "north": "false"
+      },
+      "apply": {
+        "model": "iamababymod:block/sandbox_wall_lilac"
+      }
+    },
+    {
+      "when": {
+        "look": "lilac",
+        "east": "false"
+      },
+      "apply": {
+        "model": "iamababymod:block/sandbox_wall_lilac",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "look": "lilac",
+        "south": "false"
+      },
+      "apply": {
+        "model": "iamababymod:block/sandbox_wall_lilac",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "look": "lilac",
+        "west": "false"
+      },
+      "apply": {
+        "model": "iamababymod:block/sandbox_wall_lilac",
+        "y": 270
+      }
+    }
+  ]
+}

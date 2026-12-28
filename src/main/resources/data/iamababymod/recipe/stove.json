@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "DID",
+    "IFI",
+    "III"
+  ],
+  "key": {
+    "D": [
+      {
+        "item": "minecraft:pink_dye"
+      },
+      {
+        "item": "minecraft:white_dye"
+      }
+    ],
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "F": {
+      "item": "minecraft:furnace"
+    }
+  },
+  "result": {
+    "id": "iamababymod:stove",
+    "count": 1
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "variants": {
+    "facing=north,part=0": {
+      "model": "iamababymod:block/tv_part"
+    },
+    "facing=north,part=1": {
+      "model": "iamababymod:block/tv"
+    },
+    "facing=north,part=2": {
+      "model": "iamababymod:block/tv_part"
+    },
+    "facing=north,part=3": {
+      "model": "iamababymod:block/tv_part"
+    },
+    "facing=north,part=4": {
+      "model": "iamababymod:block/tv_top"
+    },
+    "facing=north,part=5": {
+      "model": "iamababymod:block/tv_part"
+    },
+    "facing=east,part=0": {
+      "model": "iamababymod:block/tv_part",
+      "y": 90
+    },
+    "facing=east,part=1": {
+      "model": "iamababymod:block/tv",
+      "y": 90
+    },
+    "facing=east,part=2": {
+      "model": "iamababymod:block/tv_part",
+      "y": 90
+    },
+    "facing=east,part=3": {
+      "model": "iamababymod:block/tv_part",
+      "y": 90
+    },
+    "facing=east,part=4": {
+      "model": "iamababymod:block/tv_top",
+      "y": 90
+    },
+    "facing=east,part=5": {
+      "model": "iamababymod:block/tv_part",
+      "y": 90
+    },
+    "facing=south,part=0": {
+      "model": "iamababymod:block/tv_part",
+      "y": 180
+    },
+    "facing=south,part=1": {
+      "model": "iamababymod:block/tv",
+      "y": 180
+    },
+    "facing=south,part=2": {
+      "model": "iamababymod:block/tv_part",
+      "y": 180
+    },
+    "facing=south,part=3": {
+      "model": "iamababymod:block/tv_part",
+      "y": 180
+    },
+    "facing=south,part=4": {
+      "model": "iamababymod:block/tv_top",
+      "y": 180
+    },
+    "facing=south,part=5": {
+      "model": "iamababymod:block/tv_part",
+      "y": 180
+    },
+    "facing=west,part=0": {
+      "model": "iamababymod:block/tv_part",
+      "y": 270
+    },
+    "facing=west,part=1": {
+      "model": "iamababymod:block/tv",
+      "y": 270
+    },
+    "facing=west,part=2": {
+      "model": "iamababymod:block/tv_part",
+      "y": 270
+    },
+    "facing=west,part=3": {
+      "model": "iamababymod:block/tv_part",
+      "y": 270
+    },
+    "facing=west,part=4": {
+      "model": "iamababymod:block/tv_top",
+      "y": 270
+    },
+    "facing=west,part=5": {
+      "model": "iamababymod:block/tv_part",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "parent": "iamababymod:pen",
+  "display": {
+    "icon": {
+      "id": "iamababymod:high_chair"
+    },
+    "title": {
+      "translate": "advancements.iamababymod.chair"
+    },
+    "description": {
+      "translate": "advancements.iamababymod.chair.desc"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

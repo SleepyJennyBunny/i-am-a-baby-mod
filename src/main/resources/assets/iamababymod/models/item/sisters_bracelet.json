@@ -1,0 +1,68 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "iamababymod:item/sisters_bracelet_0"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "iamababymod:beads": 0.09000000000000001
+      },
+      "model": "iamababymod:item/sisters_bracelet_1"
+    },
+    {
+      "predicate": {
+        "iamababymod:beads": 0.19
+      },
+      "model": "iamababymod:item/sisters_bracelet_2"
+    },
+    {
+      "predicate": {
+        "iamababymod:beads": 0.29
+      },
+      "model": "iamababymod:item/sisters_bracelet_3"
+    },
+    {
+      "predicate": {
+        "iamababymod:beads": 0.39
+      },
+      "model": "iamababymod:item/sisters_bracelet_4"
+    },
+    {
+      "predicate": {
+        "iamababymod:beads": 0.49
+      },
+      "model": "iamababymod:item/sisters_bracelet_5"
+    },
+    {
+      "predicate": {
+        "iamababymod:beads": 0.59
+      },
+      "model": "iamababymod:item/sisters_bracelet_6"
+    },
+    {
+      "predicate": {
+        "iamababymod:beads": 0.69
+      },
+      "model": "iamababymod:item/sisters_bracelet_7"
+    },
+    {
+      "predicate": {
+        "iamababymod:beads": 0.79
+      },
+      "model": "iamababymod:item/sisters_bracelet_8"
+    },
+    {
+      "predicate": {
+        "iamababymod:beads": 0.89
+      },
+      "model": "iamababymod:item/sisters_bracelet_9"
+    },
+    {
+      "predicate": {
+        "iamababymod:beads": 0.99
+      },
+      "model": "iamababymod:item/sisters_bracelet_10"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "parent": "iamababymod:nanny",
+  "display": {
+    "icon": {
+      "id": "iamababymod:tv"
+    },
+    "title": {
+      "translate": "advancements.iamababymod.tv"
+    },
+    "description": {
+      "translate": "advancements.iamababymod.tv.desc"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

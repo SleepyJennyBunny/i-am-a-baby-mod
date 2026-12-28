@@ -1,0 +1,20 @@
+{
+  "parent": "iamababymod:nanny_guard",
+  "display": {
+    "icon": {
+      "id": "minecraft:dragon_head"
+    },
+    "title": {
+      "translate": "advancements.iamababymod.boss"
+    },
+    "description": {
+      "translate": "advancements.iamababymod.boss.desc"
+    },
+    "frame": "challenge"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

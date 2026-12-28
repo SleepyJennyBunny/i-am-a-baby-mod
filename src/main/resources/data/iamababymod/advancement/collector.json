@@ -1,0 +1,46 @@
+{
+  "parent": "iamababymod:pack",
+  "display": {
+    "icon": {
+      "id": "iamababymod:diaper",
+      "components": {
+        "minecraft:dyed_color": {
+          "rgb": 16701501
+        }
+      }
+    },
+    "title": {
+      "translate": "advancements.iamababymod.collector"
+    },
+    "description": {
+      "translate": "advancements.iamababymod.collector.desc"
+    },
+    "frame": "challenge"
+  },
+  "criteria": {
+    "clouds": {
+      "trigger": "minecraft:impossible"
+    },
+    "hearts": {
+      "trigger": "minecraft:impossible"
+    },
+    "stars": {
+      "trigger": "minecraft:impossible"
+    },
+    "dots": {
+      "trigger": "minecraft:impossible"
+    },
+    "ducks": {
+      "trigger": "minecraft:impossible"
+    },
+    "bears": {
+      "trigger": "minecraft:impossible"
+    },
+    "leaves": {
+      "trigger": "minecraft:impossible"
+    },
+    "moons": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

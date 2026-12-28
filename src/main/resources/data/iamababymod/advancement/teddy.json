@@ -1,0 +1,20 @@
+{
+  "parent": "iamababymod:root",
+  "display": {
+    "icon": {
+      "id": "iamababymod:teddy_bear"
+    },
+    "title": {
+      "translate": "advancements.iamababymod.teddy"
+    },
+    "description": {
+      "translate": "advancements.iamababymod.teddy.desc"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

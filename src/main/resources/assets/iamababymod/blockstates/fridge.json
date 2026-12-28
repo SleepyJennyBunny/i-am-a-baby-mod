@@ -1,0 +1,124 @@
+{
+  "variants": {
+    "facing=north,half=lower,look=pink": {
+      "model": "iamababymod:block/fridge_pink"
+    },
+    "facing=north,half=lower,look=blue": {
+      "model": "iamababymod:block/fridge_blue"
+    },
+    "facing=north,half=lower,look=mint": {
+      "model": "iamababymod:block/fridge_mint"
+    },
+    "facing=north,half=lower,look=lilac": {
+      "model": "iamababymod:block/fridge_lilac"
+    },
+    "facing=north,half=upper,look=pink": {
+      "model": "iamababymod:block/fridge_top_pink"
+    },
+    "facing=north,half=upper,look=blue": {
+      "model": "iamababymod:block/fridge_top_blue"
+    },
+    "facing=north,half=upper,look=mint": {
+      "model": "iamababymod:block/fridge_top_mint"
+    },
+    "facing=north,half=upper,look=lilac": {
+      "model": "iamababymod:block/fridge_top_lilac"
+    },
+    "facing=east,half=lower,look=pink": {
+      "model": "iamababymod:block/fridge_pink",
+      "y": 90
+    },
+    "facing=east,half=lower,look=blue": {
+      "model": "iamababymod:block/fridge_blue",
+      "y": 90
+    },
+    "facing=east,half=lower,look=mint": {
+      "model": "iamababymod:block/fridge_mint",
+      "y": 90
+    },
+    "facing=east,half=lower,look=lilac": {
+      "model": "iamababymod:block/fridge_lilac",
+      "y": 90
+    },
+    "facing=east,half=upper,look=pink": {
+      "model": "iamababymod:block/fridge_top_pink",
+      "y": 90
+    },
+    "facing=east,half=upper,look=blue": {
+      "model": "iamababymod:block/fridge_top_blue",
+      "y": 90
+    },
+    "facing=east,half=upper,look=mint": {
+      "model": "iamababymod:block/fridge_top_mint",
+      "y": 90
+    },
+    "facing=east,half=upper,look=lilac": {
+      "model": "iamababymod:block/fridge_top_lilac",
+      "y": 90
+    },
+    "facing=south,half=lower,look=pink": {
+      "model": "iamababymod:block/fridge_pink",
+      "y": 180
+    },
+    "facing=south,half=lower,look=blue": {
+      "model": "iamababymod:block/fridge_blue",
+      "y": 180
+    },
+    "facing=south,half=lower,look=mint": {
+      "model": "iamababymod:block/fridge_mint",
+      "y": 180
+    },
+    "facing=south,half=lower,look=lilac": {
+      "model": "iamababymod:block/fridge_lilac",
+      "y": 180
+    },
+    "facing=south,half=upper,look=pink": {
+      "model": "iamababymod:block/fridge_top_pink",
+      "y": 180
+    },
+    "facing=south,half=upper,look=blue": {
+      "model": "iamababymod:block/fridge_top_blue",
+      "y": 180
+    },
+    "facing=south,half=upper,look=mint": {
+      "model": "iamababymod:block/fridge_top_mint",
+      "y": 180
+    },
+    "facing=south,half=upper,look=lilac": {
+      "model": "iamababymod:block/fridge_top_lilac",
+      "y": 180
+    },
+    "facing=west,half=lower,look=pink": {
+      "model": "iamababymod:block/fridge_pink",
+      "y": 270
+    },
+    "facing=west,half=lower,look=blue": {
+      "model": "iamababymod:block/fridge_blue",
+      "y": 270
+    },
+    "facing=west,half=lower,look=mint": {
+      "model": "iamababymod:block/fridge_mint",
+      "y": 270
+    },
+    "facing=west,half=lower,look=lilac": {
+      "model": "iamababymod:block/fridge_lilac",
+      "y": 270
+    },
+    "facing=west,half=upper,look=pink": {
+      "model": "iamababymod:block/fridge_top_pink",
+      "y": 270
+    },
+    "facing=west,half=upper,look=blue": {
+      "model": "iamababymod:block/fridge_top_blue",
+      "y": 270
+    },
+    "facing=west,half=upper,look=mint": {
+      "model": "iamababymod:block/fridge_top_mint",
+      "y": 270
+    },
+    "facing=west,half=upper,look=lilac": {
+      "model": "iamababymod:block/fridge_top_lilac",
+      "y": 270
+    }
+  }
+}

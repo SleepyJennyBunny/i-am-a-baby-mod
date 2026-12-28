@@ -1,0 +1,1084 @@
+{
+  "variants": {
+    "facing=north,fill=1,pattern=clouds": {
+      "model": "iamababymod:block/diaper_pack_1_clouds"
+    },
+    "facing=north,fill=1,pattern=hearts": {
+      "model": "iamababymod:block/diaper_pack_1_hearts"
+    },
+    "facing=north,fill=1,pattern=stars": {
+      "model": "iamababymod:block/diaper_pack_1_stars"
+    },
+    "facing=north,fill=1,pattern=dots": {
+      "model": "iamababymod:block/diaper_pack_1_dots"
+    },
+    "facing=north,fill=1,pattern=ducks": {
+      "model": "iamababymod:block/diaper_pack_1_ducks"
+    },
+    "facing=north,fill=1,pattern=bears": {
+      "model": "iamababymod:block/diaper_pack_1_bears"
+    },
+    "facing=north,fill=1,pattern=leaves": {
+      "model": "iamababymod:block/diaper_pack_1_leaves"
+    },
+    "facing=north,fill=1,pattern=moons": {
+      "model": "iamababymod:block/diaper_pack_1_moons"
+    },
+    "facing=north,fill=1,pattern=bunny": {
+      "model": "iamababymod:block/diaper_pack_1_bunny"
+    },
+    "facing=north,fill=1,pattern=kitty": {
+      "model": "iamababymod:block/diaper_pack_1_kitty"
+    },
+    "facing=north,fill=1,pattern=panda": {
+      "model": "iamababymod:block/diaper_pack_1_panda"
+    },
+    "facing=north,fill=1,pattern=penguin": {
+      "model": "iamababymod:block/diaper_pack_1_penguin"
+    },
+    "facing=north,fill=1,pattern=whale": {
+      "model": "iamababymod:block/diaper_pack_1_whale"
+    },
+    "facing=north,fill=1,pattern=unicorn": {
+      "model": "iamababymod:block/diaper_pack_1_unicorn"
+    },
+    "facing=north,fill=1,pattern=dino": {
+      "model": "iamababymod:block/diaper_pack_1_dino"
+    },
+    "facing=north,fill=1,pattern=astro": {
+      "model": "iamababymod:block/diaper_pack_1_astro"
+    },
+    "facing=north,fill=1,pattern=strawberry": {
+      "model": "iamababymod:block/diaper_pack_1_strawberry"
+    },
+    "facing=north,fill=1,pattern=octopus": {
+      "model": "iamababymod:block/diaper_pack_1_octopus"
+    },
+    "facing=north,fill=2,pattern=clouds": {
+      "model": "iamababymod:block/diaper_pack_2_clouds"
+    },
+    "facing=north,fill=2,pattern=hearts": {
+      "model": "iamababymod:block/diaper_pack_2_hearts"
+    },
+    "facing=north,fill=2,pattern=stars": {
+      "model": "iamababymod:block/diaper_pack_2_stars"
+    },
+    "facing=north,fill=2,pattern=dots": {
+      "model": "iamababymod:block/diaper_pack_2_dots"
+    },
+    "facing=north,fill=2,pattern=ducks": {
+      "model": "iamababymod:block/diaper_pack_2_ducks"
+    },
+    "facing=north,fill=2,pattern=bears": {
+      "model": "iamababymod:block/diaper_pack_2_bears"
+    },
+    "facing=north,fill=2,pattern=leaves": {
+      "model": "iamababymod:block/diaper_pack_2_leaves"
+    },
+    "facing=north,fill=2,pattern=moons": {
+      "model": "iamababymod:block/diaper_pack_2_moons"
+    },
+    "facing=north,fill=2,pattern=bunny": {
+      "model": "iamababymod:block/diaper_pack_2_bunny"
+    },
+    "facing=north,fill=2,pattern=kitty": {
+      "model": "iamababymod:block/diaper_pack_2_kitty"
+    },
+    "facing=north,fill=2,pattern=panda": {
+      "model": "iamababymod:block/diaper_pack_2_panda"
+    },
+    "facing=north,fill=2,pattern=penguin": {
+      "model": "iamababymod:block/diaper_pack_2_penguin"
+    },
+    "facing=north,fill=2,pattern=whale": {
+      "model": "iamababymod:block/diaper_pack_2_whale"
+    },
+    "facing=north,fill=2,pattern=unicorn": {
+      "model": "iamababymod:block/diaper_pack_2_unicorn"
+    },
+    "facing=north,fill=2,pattern=dino": {
+      "model": "iamababymod:block/diaper_pack_2_dino"
+    },
+    "facing=north,fill=2,pattern=astro": {
+      "model": "iamababymod:block/diaper_pack_2_astro"
+    },
+    "facing=north,fill=2,pattern=strawberry": {
+      "model": "iamababymod:block/diaper_pack_2_strawberry"
+    },
+    "facing=north,fill=2,pattern=octopus": {
+      "model": "iamababymod:block/diaper_pack_2_octopus"
+    },
+    "facing=north,fill=3,pattern=clouds": {
+      "model": "iamababymod:block/diaper_pack_3_clouds"
+    },
+    "facing=north,fill=3,pattern=hearts": {
+      "model": "iamababymod:block/diaper_pack_3_hearts"
+    },
+    "facing=north,fill=3,pattern=stars": {
+      "model": "iamababymod:block/diaper_pack_3_stars"
+    },
+    "facing=north,fill=3,pattern=dots": {
+      "model": "iamababymod:block/diaper_pack_3_dots"
+    },
+    "facing=north,fill=3,pattern=ducks": {
+      "model": "iamababymod:block/diaper_pack_3_ducks"
+    },
+    "facing=north,fill=3,pattern=bears": {
+      "model": "iamababymod:block/diaper_pack_3_bears"
+    },
+    "facing=north,fill=3,pattern=leaves": {
+      "model": "iamababymod:block/diaper_pack_3_leaves"
+    },
+    "facing=north,fill=3,pattern=moons": {
+      "model": "iamababymod:block/diaper_pack_3_moons"
+    },
+    "facing=north,fill=3,pattern=bunny": {
+      "model": "iamababymod:block/diaper_pack_3_bunny"
+    },
+    "facing=north,fill=3,pattern=kitty": {
+      "model": "iamababymod:block/diaper_pack_3_kitty"
+    },
+    "facing=north,fill=3,pattern=panda": {
+      "model": "iamababymod:block/diaper_pack_3_panda"
+    },
+    "facing=north,fill=3,pattern=penguin": {
+      "model": "iamababymod:block/diaper_pack_3_penguin"
+    },
+    "facing=north,fill=3,pattern=whale": {
+      "model": "iamababymod:block/diaper_pack_3_whale"
+    },
+    "facing=north,fill=3,pattern=unicorn": {
+      "model": "iamababymod:block/diaper_pack_3_unicorn"
+    },
+    "facing=north,fill=3,pattern=dino": {
+      "model": "iamababymod:block/diaper_pack_3_dino"
+    },
+    "facing=north,fill=3,pattern=astro": {
+      "model": "iamababymod:block/diaper_pack_3_astro"
+    },
+    "facing=north,fill=3,pattern=strawberry": {
+      "model": "iamababymod:block/diaper_pack_3_strawberry"
+    },
+    "facing=north,fill=3,pattern=octopus": {
+      "model": "iamababymod:block/diaper_pack_3_octopus"
+    },
+    "facing=north,fill=4,pattern=clouds": {
+      "model": "iamababymod:block/diaper_pack_4_clouds"
+    },
+    "facing=north,fill=4,pattern=hearts": {
+      "model": "iamababymod:block/diaper_pack_4_hearts"
+    },
+    "facing=north,fill=4,pattern=stars": {
+      "model": "iamababymod:block/diaper_pack_4_stars"
+    },
+    "facing=north,fill=4,pattern=dots": {
+      "model": "iamababymod:block/diaper_pack_4_dots"
+    },
+    "facing=north,fill=4,pattern=ducks": {
+      "model": "iamababymod:block/diaper_pack_4_ducks"
+    },
+    "facing=north,fill=4,pattern=bears": {
+      "model": "iamababymod:block/diaper_pack_4_bears"
+    },
+    "facing=north,fill=4,pattern=leaves": {
+      "model": "iamababymod:block/diaper_pack_4_leaves"
+    },
+    "facing=north,fill=4,pattern=moons": {
+      "model": "iamababymod:block/diaper_pack_4_moons"
+    },
+    "facing=north,fill=4,pattern=bunny": {
+      "model": "iamababymod:block/diaper_pack_4_bunny"
+    },
+    "facing=north,fill=4,pattern=kitty": {
+      "model": "iamababymod:block/diaper_pack_4_kitty"
+    },
+    "facing=north,fill=4,pattern=panda": {
+      "model": "iamababymod:block/diaper_pack_4_panda"
+    },
+    "facing=north,fill=4,pattern=penguin": {
+      "model": "iamababymod:block/diaper_pack_4_penguin"
+    },
+    "facing=north,fill=4,pattern=whale": {
+      "model": "iamababymod:block/diaper_pack_4_whale"
+    },
+    "facing=north,fill=4,pattern=unicorn": {
+      "model": "iamababymod:block/diaper_pack_4_unicorn"
+    },
+    "facing=north,fill=4,pattern=dino": {
+      "model": "iamababymod:block/diaper_pack_4_dino"
+    },
+    "facing=north,fill=4,pattern=astro": {
+      "model": "iamababymod:block/diaper_pack_4_astro"
+    },
+    "facing=north,fill=4,pattern=strawberry": {
+      "model": "iamababymod:block/diaper_pack_4_strawberry"
+    },
+    "facing=north,fill=4,pattern=octopus": {
+      "model": "iamababymod:block/diaper_pack_4_octopus"
+    },
+    "facing=east,fill=1,pattern=clouds": {
+      "model": "iamababymod:block/diaper_pack_1_clouds",
+      "y": 90
+    },
+    "facing=east,fill=1,pattern=hearts": {
+      "model": "iamababymod:block/diaper_pack_1_hearts",
+      "y": 90
+    },
+    "facing=east,fill=1,pattern=stars": {
+      "model": "iamababymod:block/diaper_pack_1_stars",
+      "y": 90
+    },
+    "facing=east,fill=1,pattern=dots": {
+      "model": "iamababymod:block/diaper_pack_1_dots",
+      "y": 90
+    },
+    "facing=east,fill=1,pattern=ducks": {
+      "model": "iamababymod:block/diaper_pack_1_ducks",
+      "y": 90
+    },
+    "facing=east,fill=1,pattern=bears": {
+      "model": "iamababymod:block/diaper_pack_1_bears",
+      "y": 90
+    },
+    "facing=east,fill=1,pattern=leaves": {
+      "model": "iamababymod:block/diaper_pack_1_leaves",
+      "y": 90
+    },
+    "facing=east,fill=1,pattern=moons": {
+      "model": "iamababymod:block/diaper_pack_1_moons",
+      "y": 90
+    },
+    "facing=east,fill=1,pattern=bunny": {
+      "model": "iamababymod:block/diaper_pack_1_bunny",
+      "y": 90
+    },
+    "facing=east,fill=1,pattern=kitty": {
+      "model": "iamababymod:block/diaper_pack_1_kitty",
+      "y": 90
+    },
+    "facing=east,fill=1,pattern=panda": {
+      "model": "iamababymod:block/diaper_pack_1_panda",
+      "y": 90
+    },
+    "facing=east,fill=1,pattern=penguin": {
+      "model": "iamababymod:block/diaper_pack_1_penguin",
+      "y": 90
+    },
+    "facing=east,fill=1,pattern=whale": {
+      "model": "iamababymod:block/diaper_pack_1_whale",
+      "y": 90
+    },
+    "facing=east,fill=1,pattern=unicorn": {
+      "model": "iamababymod:block/diaper_pack_1_unicorn",
+      "y": 90
+    },
+    "facing=east,fill=1,pattern=dino": {
+      "model": "iamababymod:block/diaper_pack_1_dino",
+      "y": 90
+    },
+    "facing=east,fill=1,pattern=astro": {
+      "model": "iamababymod:block/diaper_pack_1_astro",
+      "y": 90
+    },
+    "facing=east,fill=1,pattern=strawberry": {
+      "model": "iamababymod:block/diaper_pack_1_strawberry",
+      "y": 90
+    },
+    "facing=east,fill=1,pattern=octopus": {
+      "model": "iamababymod:block/diaper_pack_1_octopus",
+      "y": 90
+    },
+    "facing=east,fill=2,pattern=clouds": {
+      "model": "iamababymod:block/diaper_pack_2_clouds",
+      "y": 90
+    },
+    "facing=east,fill=2,pattern=hearts": {
+      "model": "iamababymod:block/diaper_pack_2_hearts",
+      "y": 90
+    },
+    "facing=east,fill=2,pattern=stars": {
+      "model": "iamababymod:block/diaper_pack_2_stars",
+      "y": 90
+    },
+    "facing=east,fill=2,pattern=dots": {
+      "model": "iamababymod:block/diaper_pack_2_dots",
+      "y": 90
+    },
+    "facing=east,fill=2,pattern=ducks": {
+      "model": "iamababymod:block/diaper_pack_2_ducks",
+      "y": 90
+    },
+    "facing=east,fill=2,pattern=bears": {
+      "model": "iamababymod:block/diaper_pack_2_bears",
+      "y": 90
+    },
+    "facing=east,fill=2,pattern=leaves": {
+      "model": "iamababymod:block/diaper_pack_2_leaves",
+      "y": 90
+    },
+    "facing=east,fill=2,pattern=moons": {
+      "model": "iamababymod:block/diaper_pack_2_moons",
+      "y": 90
+    },
+    "facing=east,fill=2,pattern=bunny": {
+      "model": "iamababymod:block/diaper_pack_2_bunny",
+      "y": 90
+    },
+    "facing=east,fill=2,pattern=kitty": {
+      "model": "iamababymod:block/diaper_pack_2_kitty",
+      "y": 90
+    },
+    "facing=east,fill=2,pattern=panda": {
+      "model": "iamababymod:block/diaper_pack_2_panda",
+      "y": 90
+    },
+    "facing=east,fill=2,pattern=penguin": {
+      "model": "iamababymod:block/diaper_pack_2_penguin",
+      "y": 90
+    },
+    "facing=east,fill=2,pattern=whale": {
+      "model": "iamababymod:block/diaper_pack_2_whale",
+      "y": 90
+    },
+    "facing=east,fill=2,pattern=unicorn": {
+      "model": "iamababymod:block/diaper_pack_2_unicorn",
+      "y": 90
+    },
+    "facing=east,fill=2,pattern=dino": {
+      "model": "iamababymod:block/diaper_pack_2_dino",
+      "y": 90
+    },
+    "facing=east,fill=2,pattern=astro": {
+      "model": "iamababymod:block/diaper_pack_2_astro",
+      "y": 90
+    },
+    "facing=east,fill=2,pattern=strawberry": {
+      "model": "iamababymod:block/diaper_pack_2_strawberry",
+      "y": 90
+    },
+    "facing=east,fill=2,pattern=octopus": {
+      "model": "iamababymod:block/diaper_pack_2_octopus",
+      "y": 90
+    },
+    "facing=east,fill=3,pattern=clouds": {
+      "model": "iamababymod:block/diaper_pack_3_clouds",
+      "y": 90
+    },
+    "facing=east,fill=3,pattern=hearts": {
+      "model": "iamababymod:block/diaper_pack_3_hearts",
+      "y": 90
+    },
+    "facing=east,fill=3,pattern=stars": {
+      "model": "iamababymod:block/diaper_pack_3_stars",
+      "y": 90
+    },
+    "facing=east,fill=3,pattern=dots": {
+      "model": "iamababymod:block/diaper_pack_3_dots",
+      "y": 90
+    },
+    "facing=east,fill=3,pattern=ducks": {
+      "model": "iamababymod:block/diaper_pack_3_ducks",
+      "y": 90
+    },
+    "facing=east,fill=3,pattern=bears": {
+      "model": "iamababymod:block/diaper_pack_3_bears",
+      "y": 90
+    },
+    "facing=east,fill=3,pattern=leaves": {
+      "model": "iamababymod:block/diaper_pack_3_leaves",
+      "y": 90
+    },
+    "facing=east,fill=3,pattern=moons": {
+      "model": "iamababymod:block/diaper_pack_3_moons",
+      "y": 90
+    },
+    "facing=east,fill=3,pattern=bunny": {
+      "model": "iamababymod:block/diaper_pack_3_bunny",
+      "y": 90
+    },
+    "facing=east,fill=3,pattern=kitty": {
+      "model": "iamababymod:block/diaper_pack_3_kitty",
+      "y": 90
+    },
+    "facing=east,fill=3,pattern=panda": {
+      "model": "iamababymod:block/diaper_pack_3_panda",
+      "y": 90
+    },
+    "facing=east,fill=3,pattern=penguin": {
+      "model": "iamababymod:block/diaper_pack_3_penguin",
+      "y": 90
+    },
+    "facing=east,fill=3,pattern=whale": {
+      "model": "iamababymod:block/diaper_pack_3_whale",
+      "y": 90
+    },
+    "facing=east,fill=3,pattern=unicorn": {
+      "model": "iamababymod:block/diaper_pack_3_unicorn",
+      "y": 90
+    },
+    "facing=east,fill=3,pattern=dino": {
+      "model": "iamababymod:block/diaper_pack_3_dino",
+      "y": 90
+    },
+    "facing=east,fill=3,pattern=astro": {
+      "model": "iamababymod:block/diaper_pack_3_astro",
+      "y": 90
+    },
+    "facing=east,fill=3,pattern=strawberry": {
+      "model": "iamababymod:block/diaper_pack_3_strawberry",
+      "y": 90
+    },
+    "facing=east,fill=3,pattern=octopus": {
+      "model": "iamababymod:block/diaper_pack_3_octopus",
+      "y": 90
+    },
+    "facing=east,fill=4,pattern=clouds": {
+      "model": "iamababymod:block/diaper_pack_4_clouds",
+      "y": 90
+    },
+    "facing=east,fill=4,pattern=hearts": {
+      "model": "iamababymod:block/diaper_pack_4_hearts",
+      "y": 90
+    },
+    "facing=east,fill=4,pattern=stars": {
+      "model": "iamababymod:block/diaper_pack_4_stars",
+      "y": 90
+    },
+    "facing=east,fill=4,pattern=dots": {
+      "model": "iamababymod:block/diaper_pack_4_dots",
+      "y": 90
+    },
+    "facing=east,fill=4,pattern=ducks": {
+      "model": "iamababymod:block/diaper_pack_4_ducks",
+      "y": 90
+    },
+    "facing=east,fill=4,pattern=bears": {
+      "model": "iamababymod:block/diaper_pack_4_bears",
+      "y": 90
+    },
+    "facing=east,fill=4,pattern=leaves": {
+      "model": "iamababymod:block/diaper_pack_4_leaves",
+      "y": 90
+    },
+    "facing=east,fill=4,pattern=moons": {
+      "model": "iamababymod:block/diaper_pack_4_moons",
+      "y": 90
+    },
+    "facing=east,fill=4,pattern=bunny": {
+      "model": "iamababymod:block/diaper_pack_4_bunny",
+      "y": 90
+    },
+    "facing=east,fill=4,pattern=kitty": {
+      "model": "iamababymod:block/diaper_pack_4_kitty",
+      "y": 90
+    },
+    "facing=east,fill=4,pattern=panda": {
+      "model": "iamababymod:block/diaper_pack_4_panda",
+      "y": 90
+    },
+    "facing=east,fill=4,pattern=penguin": {
+      "model": "iamababymod:block/diaper_pack_4_penguin",
+      "y": 90
+    },
+    "facing=east,fill=4,pattern=whale": {
+      "model": "iamababymod:block/diaper_pack_4_whale",
+      "y": 90
+    },
+    "facing=east,fill=4,pattern=unicorn": {
+      "model": "iamababymod:block/diaper_pack_4_unicorn",
+      "y": 90
+    },
+    "facing=east,fill=4,pattern=dino": {
+      "model": "iamababymod:block/diaper_pack_4_dino",
+      "y": 90
+    },
+    "facing=east,fill=4,pattern=astro": {
+      "model": "iamababymod:block/diaper_pack_4_astro",
+      "y": 90
+    },
+    "facing=east,fill=4,pattern=strawberry": {
+      "model": "iamababymod:block/diaper_pack_4_strawberry",
+      "y": 90
+    },
+    "facing=east,fill=4,pattern=octopus": {
+      "model": "iamababymod:block/diaper_pack_4_octopus",
+      "y": 90
+    },
+    "facing=south,fill=1,pattern=clouds": {
+      "model": "iamababymod:block/diaper_pack_1_clouds",
+      "y": 180
+    },
+    "facing=south,fill=1,pattern=hearts": {
+      "model": "iamababymod:block/diaper_pack_1_hearts",
+      "y": 180
+    },
+    "facing=south,fill=1,pattern=stars": {
+      "model": "iamababymod:block/diaper_pack_1_stars",
+      "y": 180
+    },
+    "facing=south,fill=1,pattern=dots": {
+      "model": "iamababymod:block/diaper_pack_1_dots",
+      "y": 180
+    },
+    "facing=south,fill=1,pattern=ducks": {
+      "model": "iamababymod:block/diaper_pack_1_ducks",
+      "y": 180
+    },
+    "facing=south,fill=1,pattern=bears": {
+      "model": "iamababymod:block/diaper_pack_1_bears",
+      "y": 180
+    },
+    "facing=south,fill=1,pattern=leaves": {
+      "model": "iamababymod:block/diaper_pack_1_leaves",
+      "y": 180
+    },
+    "facing=south,fill=1,pattern=moons": {
+      "model": "iamababymod:block/diaper_pack_1_moons",
+      "y": 180
+    },
+    "facing=south,fill=1,pattern=bunny": {
+      "model": "iamababymod:block/diaper_pack_1_bunny",
+      "y": 180
+    },
+    "facing=south,fill=1,pattern=kitty": {
+      "model": "iamababymod:block/diaper_pack_1_kitty",
+      "y": 180
+    },
+    "facing=south,fill=1,pattern=panda": {
+      "model": "iamababymod:block/diaper_pack_1_panda",
+      "y": 180
+    },
+    "facing=south,fill=1,pattern=penguin": {
+      "model": "iamababymod:block/diaper_pack_1_penguin",
+      "y": 180
+    },
+    "facing=south,fill=1,pattern=whale": {
+      "model": "iamababymod:block/diaper_pack_1_whale",
+      "y": 180
+    },
+    "facing=south,fill=1,pattern=unicorn": {
+      "model": "iamababymod:block/diaper_pack_1_unicorn",
+      "y": 180
+    },
+    "facing=south,fill=1,pattern=dino": {
+      "model": "iamababymod:block/diaper_pack_1_dino",
+      "y": 180
+    },
+    "facing=south,fill=1,pattern=astro": {
+      "model": "iamababymod:block/diaper_pack_1_astro",
+      "y": 180
+    },
+    "facing=south,fill=1,pattern=strawberry": {
+      "model": "iamababymod:block/diaper_pack_1_strawberry",
+      "y": 180
+    },
+    "facing=south,fill=1,pattern=octopus": {
+      "model": "iamababymod:block/diaper_pack_1_octopus",
+      "y": 180
+    },
+    "facing=south,fill=2,pattern=clouds": {
+      "model": "iamababymod:block/diaper_pack_2_clouds",
+      "y": 180
+    },
+    "facing=south,fill=2,pattern=hearts": {
+      "model": "iamababymod:block/diaper_pack_2_hearts",
+      "y": 180
+    },
+    "facing=south,fill=2,pattern=stars": {
+      "model": "iamababymod:block/diaper_pack_2_stars",
+      "y": 180
+    },
+    "facing=south,fill=2,pattern=dots": {
+      "model": "iamababymod:block/diaper_pack_2_dots",
+      "y": 180
+    },
+    "facing=south,fill=2,pattern=ducks": {
+      "model": "iamababymod:block/diaper_pack_2_ducks",
+      "y": 180
+    },
+    "facing=south,fill=2,pattern=bears": {
+      "model": "iamababymod:block/diaper_pack_2_bears",
+      "y": 180
+    },
+    "facing=south,fill=2,pattern=leaves": {
+      "model": "iamababymod:block/diaper_pack_2_leaves",
+      "y": 180
+    },
+    "facing=south,fill=2,pattern=moons": {
+      "model": "iamababymod:block/diaper_pack_2_moons",
+      "y": 180
+    },
+    "facing=south,fill=2,pattern=bunny": {
+      "model": "iamababymod:block/diaper_pack_2_bunny",
+      "y": 180
+    },
+    "facing=south,fill=2,pattern=kitty": {
+      "model": "iamababymod:block/diaper_pack_2_kitty",
+      "y": 180
+    },
+    "facing=south,fill=2,pattern=panda": {
+      "model": "iamababymod:block/diaper_pack_2_panda",
+      "y": 180
+    },
+    "facing=south,fill=2,pattern=penguin": {
+      "model": "iamababymod:block/diaper_pack_2_penguin",
+      "y": 180
+    },
+    "facing=south,fill=2,pattern=whale": {
+      "model": "iamababymod:block/diaper_pack_2_whale",
+      "y": 180
+    },
+    "facing=south,fill=2,pattern=unicorn": {
+      "model": "iamababymod:block/diaper_pack_2_unicorn",
+      "y": 180
+    },
+    "facing=south,fill=2,pattern=dino": {
+      "model": "iamababymod:block/diaper_pack_2_dino",
+      "y": 180
+    },
+    "facing=south,fill=2,pattern=astro": {
+      "model": "iamababymod:block/diaper_pack_2_astro",
+      "y": 180
+    },
+    "facing=south,fill=2,pattern=strawberry": {
+      "model": "iamababymod:block/diaper_pack_2_strawberry",
+      "y": 180
+    },
+    "facing=south,fill=2,pattern=octopus": {
+      "model": "iamababymod:block/diaper_pack_2_octopus",
+      "y": 180
+    },
+    "facing=south,fill=3,pattern=clouds": {
+      "model": "iamababymod:block/diaper_pack_3_clouds",
+      "y": 180
+    },
+    "facing=south,fill=3,pattern=hearts": {
+      "model": "iamababymod:block/diaper_pack_3_hearts",
+      "y": 180
+    },
+    "facing=south,fill=3,pattern=stars": {
+      "model": "iamababymod:block/diaper_pack_3_stars",
+      "y": 180
+    },
+    "facing=south,fill=3,pattern=dots": {
+      "model": "iamababymod:block/diaper_pack_3_dots",
+      "y": 180
+    },
+    "facing=south,fill=3,pattern=ducks": {
+      "model": "iamababymod:block/diaper_pack_3_ducks",
+      "y": 180
+    },
+    "facing=south,fill=3,pattern=bears": {
+      "model": "iamababymod:block/diaper_pack_3_bears",
+      "y": 180
+    },
+    "facing=south,fill=3,pattern=leaves": {
+      "model": "iamababymod:block/diaper_pack_3_leaves",
+      "y": 180
+    },
+    "facing=south,fill=3,pattern=moons": {
+      "model": "iamababymod:block/diaper_pack_3_moons",
+      "y": 180
+    },
+    "facing=south,fill=3,pattern=bunny": {
+      "model": "iamababymod:block/diaper_pack_3_bunny",
+      "y": 180
+    },
+    "facing=south,fill=3,pattern=kitty": {
+      "model": "iamababymod:block/diaper_pack_3_kitty",
+      "y": 180
+    },
+    "facing=south,fill=3,pattern=panda": {
+      "model": "iamababymod:block/diaper_pack_3_panda",
+      "y": 180
+    },
+    "facing=south,fill=3,pattern=penguin": {
+      "model": "iamababymod:block/diaper_pack_3_penguin",
+      "y": 180
+    },
+    "facing=south,fill=3,pattern=whale": {
+      "model": "iamababymod:block/diaper_pack_3_whale",
+      "y": 180
+    },
+    "facing=south,fill=3,pattern=unicorn": {
+      "model": "iamababymod:block/diaper_pack_3_unicorn",
+      "y": 180
+    },
+    "facing=south,fill=3,pattern=dino": {
+      "model": "iamababymod:block/diaper_pack_3_dino",
+      "y": 180
+    },
+    "facing=south,fill=3,pattern=astro": {
+      "model": "iamababymod:block/diaper_pack_3_astro",
+      "y": 180
+    },
+    "facing=south,fill=3,pattern=strawberry": {
+      "model": "iamababymod:block/diaper_pack_3_strawberry",
+      "y": 180
+    },
+    "facing=south,fill=3,pattern=octopus": {
+      "model": "iamababymod:block/diaper_pack_3_octopus",
+      "y": 180
+    },
+    "facing=south,fill=4,pattern=clouds": {
+      "model": "iamababymod:block/diaper_pack_4_clouds",
+      "y": 180
+    },
+    "facing=south,fill=4,pattern=hearts": {
+      "model": "iamababymod:block/diaper_pack_4_hearts",
+      "y": 180
+    },
+    "facing=south,fill=4,pattern=stars": {
+      "model": "iamababymod:block/diaper_pack_4_stars",
+      "y": 180
+    },
+    "facing=south,fill=4,pattern=dots": {
+      "model": "iamababymod:block/diaper_pack_4_dots",
+      "y": 180
+    },
+    "facing=south,fill=4,pattern=ducks": {
+      "model": "iamababymod:block/diaper_pack_4_ducks",
+      "y": 180
+    },
+    "facing=south,fill=4,pattern=bears": {
+      "model": "iamababymod:block/diaper_pack_4_bears",
+      "y": 180
+    },
+    "facing=south,fill=4,pattern=leaves": {
+      "model": "iamababymod:block/diaper_pack_4_leaves",
+      "y": 180
+    },
+    "facing=south,fill=4,pattern=moons": {
+      "model": "iamababymod:block/diaper_pack_4_moons",
+      "y": 180
+    },
+    "facing=south,fill=4,pattern=bunny": {
+      "model": "iamababymod:block/diaper_pack_4_bunny",
+      "y": 180
+    },
+    "facing=south,fill=4,pattern=kitty": {
+      "model": "iamababymod:block/diaper_pack_4_kitty",
+      "y": 180
+    },
+    "facing=south,fill=4,pattern=panda": {
+      "model": "iamababymod:block/diaper_pack_4_panda",
+      "y": 180
+    },
+    "facing=south,fill=4,pattern=penguin": {
+      "model": "iamababymod:block/diaper_pack_4_penguin",
+      "y": 180
+    },
+    "facing=south,fill=4,pattern=whale": {
+      "model": "iamababymod:block/diaper_pack_4_whale",
+      "y": 180
+    },
+    "facing=south,fill=4,pattern=unicorn": {
+      "model": "iamababymod:block/diaper_pack_4_unicorn",
+      "y": 180
+    },
+    "facing=south,fill=4,pattern=dino": {
+      "model": "iamababymod:block/diaper_pack_4_dino",
+      "y": 180
+    },
+    "facing=south,fill=4,pattern=astro": {
+      "model": "iamababymod:block/diaper_pack_4_astro",
+      "y": 180
+    },
+    "facing=south,fill=4,pattern=strawberry": {
+      "model": "iamababymod:block/diaper_pack_4_strawberry",
+      "y": 180
+    },
+    "facing=south,fill=4,pattern=octopus": {
+      "model": "iamababymod:block/diaper_pack_4_octopus",
+      "y": 180
+    },
+    "facing=west,fill=1,pattern=clouds": {
+      "model": "iamababymod:block/diaper_pack_1_clouds",
+      "y": 270
+    },
+    "facing=west,fill=1,pattern=hearts": {
+      "model": "iamababymod:block/diaper_pack_1_hearts",
+      "y": 270
+    },
+    "facing=west,fill=1,pattern=stars": {
+      "model": "iamababymod:block/diaper_pack_1_stars",
+      "y": 270
+    },
+    "facing=west,fill=1,pattern=dots": {
+      "model": "iamababymod:block/diaper_pack_1_dots",
+      "y": 270
+    },
+    "facing=west,fill=1,pattern=ducks": {
+      "model": "iamababymod:block/diaper_pack_1_ducks",
+      "y": 270
+    },
+    "facing=west,fill=1,pattern=bears": {
+      "model": "iamababymod:block/diaper_pack_1_bears",
+      "y": 270
+    },
+    "facing=west,fill=1,pattern=leaves": {
+      "model": "iamababymod:block/diaper_pack_1_leaves",
+      "y": 270
+    },
+    "facing=west,fill=1,pattern=moons": {
+      "model": "iamababymod:block/diaper_pack_1_moons",
+      "y": 270
+    },
+    "facing=west,fill=1,pattern=bunny": {
+      "model": "iamababymod:block/diaper_pack_1_bunny",
+      "y": 270
+    },
+    "facing=west,fill=1,pattern=kitty": {
+      "model": "iamababymod:block/diaper_pack_1_kitty",
+      "y": 270
+    },
+    "facing=west,fill=1,pattern=panda": {
+      "model": "iamababymod:block/diaper_pack_1_panda",
+      "y": 270
+    },
+    "facing=west,fill=1,pattern=penguin": {
+      "model": "iamababymod:block/diaper_pack_1_penguin",
+      "y": 270
+    },
+    "facing=west,fill=1,pattern=whale": {
+      "model": "iamababymod:block/diaper_pack_1_whale",
+      "y": 270
+    },
+    "facing=west,fill=1,pattern=unicorn": {
+      "model": "iamababymod:block/diaper_pack_1_unicorn",
+      "y": 270
+    },
+    "facing=west,fill=1,pattern=dino": {
+      "model": "iamababymod:block/diaper_pack_1_dino",
+      "y": 270
+    },
+    "facing=west,fill=1,pattern=astro": {
+      "model": "iamababymod:block/diaper_pack_1_astro",
+      "y": 270
+    },
+    "facing=west,fill=1,pattern=strawberry": {
+      "model": "iamababymod:block/diaper_pack_1_strawberry",
+      "y": 270
+    },
+    "facing=west,fill=1,pattern=octopus": {
+      "model": "iamababymod:block/diaper_pack_1_octopus",
+      "y": 270
+    },
+    "facing=west,fill=2,pattern=clouds": {
+      "model": "iamababymod:block/diaper_pack_2_clouds",
+      "y": 270
+    },
+    "facing=west,fill=2,pattern=hearts": {
+      "model": "iamababymod:block/diaper_pack_2_hearts",
+      "y": 270
+    },
+    "facing=west,fill=2,pattern=stars": {
+      "model": "iamababymod:block/diaper_pack_2_stars",
+      "y": 270
+    },
+    "facing=west,fill=2,pattern=dots": {
+      "model": "iamababymod:block/diaper_pack_2_dots",
+      "y": 270
+    },
+    "facing=west,fill=2,pattern=ducks": {
+      "model": "iamababymod:block/diaper_pack_2_ducks",
+      "y": 270
+    },
+    "facing=west,fill=2,pattern=bears": {
+      "model": "iamababymod:block/diaper_pack_2_bears",
+      "y": 270
+    },
+    "facing=west,fill=2,pattern=leaves": {
+      "model": "iamababymod:block/diaper_pack_2_leaves",
+      "y": 270
+    },
+    "facing=west,fill=2,pattern=moons": {
+      "model": "iamababymod:block/diaper_pack_2_moons",
+      "y": 270
+    },
+    "facing=west,fill=2,pattern=bunny": {
+      "model": "iamababymod:block/diaper_pack_2_bunny",
+      "y": 270
+    },
+    "facing=west,fill=2,pattern=kitty": {
+      "model": "iamababymod:block/diaper_pack_2_kitty",
+      "y": 270
+    },
+    "facing=west,fill=2,pattern=panda": {
+      "model": "iamababymod:block/diaper_pack_2_panda",
+      "y": 270
+    },
+    "facing=west,fill=2,pattern=penguin": {
+      "model": "iamababymod:block/diaper_pack_2_penguin",
+      "y": 270
+    },
+    "facing=west,fill=2,pattern=whale": {
+      "model": "iamababymod:block/diaper_pack_2_whale",
+      "y": 270
+    },
+    "facing=west,fill=2,pattern=unicorn": {
+      "model": "iamababymod:block/diaper_pack_2_unicorn",
+      "y": 270
+    },
+    "facing=west,fill=2,pattern=dino": {
+      "model": "iamababymod:block/diaper_pack_2_dino",
+      "y": 270
+    },
+    "facing=west,fill=2,pattern=astro": {
+      "model": "iamababymod:block/diaper_pack_2_astro",
+      "y": 270
+    },
+    "facing=west,fill=2,pattern=strawberry": {
+      "model": "iamababymod:block/diaper_pack_2_strawberry",
+      "y": 270
+    },
+    "facing=west,fill=2,pattern=octopus": {
+      "model": "iamababymod:block/diaper_pack_2_octopus",
+      "y": 270
+    },
+    "facing=west,fill=3,pattern=clouds": {
+      "model": "iamababymod:block/diaper_pack_3_clouds",
+      "y": 270
+    },
+    "facing=west,fill=3,pattern=hearts": {
+      "model": "iamababymod:block/diaper_pack_3_hearts",
+      "y": 270
+    },
+    "facing=west,fill=3,pattern=stars": {
+      "model": "iamababymod:block/diaper_pack_3_stars",
+      "y": 270
+    },
+    "facing=west,fill=3,pattern=dots": {
+      "model": "iamababymod:block/diaper_pack_3_dots",
+      "y": 270
+    },
+    "facing=west,fill=3,pattern=ducks": {
+      "model": "iamababymod:block/diaper_pack_3_ducks",
+      "y": 270
+    },
+    "facing=west,fill=3,pattern=bears": {
+      "model": "iamababymod:block/diaper_pack_3_bears",
+      "y": 270
+    },
+    "facing=west,fill=3,pattern=leaves": {
+      "model": "iamababymod:block/diaper_pack_3_leaves",
+      "y": 270
+    },
+    "facing=west,fill=3,pattern=moons": {
+      "model": "iamababymod:block/diaper_pack_3_moons",
+      "y": 270
+    },
+    "facing=west,fill=3,pattern=bunny": {
+      "model": "iamababymod:block/diaper_pack_3_bunny",
+      "y": 270
+    },
+    "facing=west,fill=3,pattern=kitty": {
+      "model": "iamababymod:block/diaper_pack_3_kitty",
+      "y": 270
+    },
+    "facing=west,fill=3,pattern=panda": {
+      "model": "iamababymod:block/diaper_pack_3_panda",
+      "y": 270
+    },
+    "facing=west,fill=3,pattern=penguin": {
+      "model": "iamababymod:block/diaper_pack_3_penguin",
+      "y": 270
+    },
+    "facing=west,fill=3,pattern=whale": {
+      "model": "iamababymod:block/diaper_pack_3_whale",
+      "y": 270
+    },
+    "facing=west,fill=3,pattern=unicorn": {
+      "model": "iamababymod:block/diaper_pack_3_unicorn",
+      "y": 270
+    },
+    "facing=west,fill=3,pattern=dino": {
+      "model": "iamababymod:block/diaper_pack_3_dino",
+      "y": 270
+    },
+    "facing=west,fill=3,pattern=astro": {
+      "model": "iamababymod:block/diaper_pack_3_astro",
+      "y": 270
+    },
+    "facing=west,fill=3,pattern=strawberry": {
+      "model": "iamababymod:block/diaper_pack_3_strawberry",
+      "y": 270
+    },
+    "facing=west,fill=3,pattern=octopus": {
+      "model": "iamababymod:block/diaper_pack_3_octopus",
+      "y": 270
+    },
+    "facing=west,fill=4,pattern=clouds": {
+      "model": "iamababymod:block/diaper_pack_4_clouds",
+      "y": 270
+    },
+    "facing=west,fill=4,pattern=hearts": {
+      "model": "iamababymod:block/diaper_pack_4_hearts",
+      "y": 270
+    },
+    "facing=west,fill=4,pattern=stars": {
+      "model": "iamababymod:block/diaper_pack_4_stars",
+      "y": 270
+    },
+    "facing=west,fill=4,pattern=dots": {
+      "model": "iamababymod:block/diaper_pack_4_dots",
+      "y": 270
+    },
+    "facing=west,fill=4,pattern=ducks": {
+      "model": "iamababymod:block/diaper_pack_4_ducks",
+      "y": 270
+    },
+    "facing=west,fill=4,pattern=bears": {
+      "model": "iamababymod:block/diaper_pack_4_bears",
+      "y": 270
+    },
+    "facing=west,fill=4,pattern=leaves": {
+      "model": "iamababymod:block/diaper_pack_4_leaves",
+      "y": 270
+    },
+    "facing=west,fill=4,pattern=moons": {
+      "model": "iamababymod:block/diaper_pack_4_moons",
+      "y": 270
+    },
+    "facing=west,fill=4,pattern=bunny": {
+      "model": "iamababymod:block/diaper_pack_4_bunny",
+      "y": 270
+    },
+    "facing=west,fill=4,pattern=kitty": {
+      "model": "iamababymod:block/diaper_pack_4_kitty",
+      "y": 270
+    },
+    "facing=west,fill=4,pattern=panda": {
+      "model": "iamababymod:block/diaper_pack_4_panda",
+      "y": 270
+    },
+    "facing=west,fill=4,pattern=penguin": {
+      "model": "iamababymod:block/diaper_pack_4_penguin",
+      "y": 270
+    },
+    "facing=west,fill=4,pattern=whale": {
+      "model": "iamababymod:block/diaper_pack_4_whale",
+      "y": 270
+    },
+    "facing=west,fill=4,pattern=unicorn": {
+      "model": "iamababymod:block/diaper_pack_4_unicorn",
+      "y": 270
+    },
+    "facing=west,fill=4,pattern=dino": {
+      "model": "iamababymod:block/diaper_pack_4_dino",
+      "y": 270
+    },
+    "facing=west,fill=4,pattern=astro": {
+      "model": "iamababymod:block/diaper_pack_4_astro",
+      "y": 270
+    },
+    "facing=west,fill=4,pattern=strawberry": {
+      "model": "iamababymod:block/diaper_pack_4_strawberry",
+      "y": 270
+    },
+    "facing=west,fill=4,pattern=octopus": {
+      "model": "iamababymod:block/diaper_pack_4_octopus",
+      "y": 270
+    }
+  }
+}

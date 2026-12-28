@@ -1,0 +1,125 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "facing": "north",
+        "part": "foot"
+      },
+      "apply": {
+        "model": "iamababymod:block/crib_forest_foot"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "part": "head"
+      },
+      "apply": {
+        "model": "iamababymod:block/crib_forest_head"
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "part": "foot"
+      },
+      "apply": {
+        "model": "iamababymod:block/crib_forest_foot",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "part": "head"
+      },
+      "apply": {
+        "model": "iamababymod:block/crib_forest_head",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "part": "foot"
+      },
+      "apply": {
+        "model": "iamababymod:block/crib_forest_foot",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "part": "head"
+      },
+      "apply": {
+        "model": "iamababymod:block/crib_forest_head",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "part": "foot"
+      },
+      "apply": {
+        "model": "iamababymod:block/crib_forest_foot",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "part": "head"
+      },
+      "apply": {
+        "model": "iamababymod:block/crib_forest_head",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "part": "head",
+        "mobile": "true"
+      },
+      "apply": {
+        "model": "iamababymod:block/crib_mobile_arm"
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "part": "head",
+        "mobile": "true"
+      },
+      "apply": {
+        "model": "iamababymod:block/crib_mobile_arm",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "part": "head",
+        "mobile": "true"
+      },
+      "apply": {
+        "model": "iamababymod:block/crib_mobile_arm",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "part": "head",
+        "mobile": "true"
+      },
+      "apply": {
+        "model": "iamababymod:block/crib_mobile_arm",
+        "y": 270
+      }
+    }
+  ]
+}

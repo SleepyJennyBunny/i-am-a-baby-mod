@@ -1,0 +1,78 @@
+{
+  "textures": {
+    "c": "iamababymod:block/pack_colors",
+    "f": "iamababymod:block/rocker_cloth_bunny",
+    "p": "iamababymod:block/rocker_plush_bunny",
+    "particle": "iamababymod:block/rocker_cloth_bunny"
+  },
+  "elements": [
+    {
+      "from": [
+        -0.3,
+        -0.3,
+        -0.15
+      ],
+      "to": [
+        0.3,
+        0.3,
+        0.15
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            4,
+            0,
+            4.6,
+            0.6
+          ],
+          "texture": "#c"
+        },
+        "south": {
+          "uv": [
+            4,
+            0,
+            4.6,
+            0.6
+          ],
+          "texture": "#c"
+        },
+        "east": {
+          "uv": [
+            4,
+            0,
+            4.3,
+            0.6
+          ],
+          "texture": "#c"
+        },
+        "west": {
+          "uv": [
+            4,
+            0,
+            4.3,
+            0.6
+          ],
+          "texture": "#c"
+        },
+        "up": {
+          "uv": [
+            4,
+            0,
+            4.6,
+            0.3
+          ],
+          "texture": "#c"
+        },
+        "down": {
+          "uv": [
+            4,
+            0,
+            4.6,
+            0.3
+          ],
+          "texture": "#c"
+        }
+      }
+    }
+  ]
+}

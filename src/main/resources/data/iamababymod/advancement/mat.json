@@ -1,0 +1,20 @@
+{
+  "parent": "iamababymod:pack",
+  "display": {
+    "icon": {
+      "id": "iamababymod:changing_mat"
+    },
+    "title": {
+      "translate": "advancements.iamababymod.mat"
+    },
+    "description": {
+      "translate": "advancements.iamababymod.mat.desc"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

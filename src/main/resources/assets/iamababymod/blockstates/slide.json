@@ -1,0 +1,64 @@
+{
+  "variants": {
+    "facing=north,look=pink": {
+      "model": "iamababymod:block/slide_pink"
+    },
+    "facing=north,look=blue": {
+      "model": "iamababymod:block/slide_blue"
+    },
+    "facing=north,look=mint": {
+      "model": "iamababymod:block/slide_mint"
+    },
+    "facing=north,look=lilac": {
+      "model": "iamababymod:block/slide_lilac"
+    },
+    "facing=east,look=pink": {
+      "model": "iamababymod:block/slide_pink",
+      "y": 90
+    },
+    "facing=east,look=blue": {
+      "model": "iamababymod:block/slide_blue",
+      "y": 90
+    },
+    "facing=east,look=mint": {
+      "model": "iamababymod:block/slide_mint",
+      "y": 90
+    },
+    "facing=east,look=lilac": {
+      "model": "iamababymod:block/slide_lilac",
+      "y": 90
+    },
+    "facing=south,look=pink": {
+      "model": "iamababymod:block/slide_pink",
+      "y": 180
+    },
+    "facing=south,look=blue": {
+      "model": "iamababymod:block/slide_blue",
+      "y": 180
+    },
+    "facing=south,look=mint": {
+      "model": "iamababymod:block/slide_mint",
+      "y": 180
+    },
+    "facing=south,look=lilac": {
+      "model": "iamababymod:block/slide_lilac",
+      "y": 180
+    },
+    "facing=west,look=pink": {
+      "model": "iamababymod:block/slide_pink",
+      "y": 270
+    },
+    "facing=west,look=blue": {
+      "model": "iamababymod:block/slide_blue",
+      "y": 270
+    },
+    "facing=west,look=mint": {
+      "model": "iamababymod:block/slide_mint",
+      "y": 270
+    },
+    "facing=west,look=lilac": {
+      "model": "iamababymod:block/slide_lilac",
+      "y": 270
+    }
+  }
+}

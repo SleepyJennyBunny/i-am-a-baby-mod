@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PDP",
+    "PCP"
+  ],
+  "key": {
+    "P": {
+      "tag": "minecraft:planks"
+    },
+    "D": [
+      {
+        "item": "minecraft:pink_dye"
+      },
+      {
+        "item": "minecraft:white_dye"
+      }
+    ],
+    "C": {
+      "item": "minecraft:chest"
+    }
+  },
+  "result": {
+    "id": "iamababymod:cabinet",
+    "count": 1
+  }
+}

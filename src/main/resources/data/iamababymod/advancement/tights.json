@@ -1,0 +1,23 @@
+{
+  "parent": "iamababymod:nanny",
+  "display": {
+    "icon": {
+      "id": "iamababymod:tights",
+      "components": {
+        "iamababymod:design": "bunny"
+      }
+    },
+    "title": {
+      "translate": "advancements.iamababymod.tights"
+    },
+    "description": {
+      "translate": "advancements.iamababymod.tights.desc"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

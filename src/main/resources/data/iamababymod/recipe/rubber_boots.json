@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "W W",
+    "K K"
+  ],
+  "key": {
+    "W": {
+      "tag": "minecraft:wool"
+    },
+    "K": [
+      {
+        "item": "minecraft:slime_ball"
+      },
+      {
+        "item": "minecraft:dried_kelp"
+      },
+      {
+        "item": "minecraft:honeycomb"
+      }
+    ]
+  },
+  "result": {
+    "id": "iamababymod:rubber_boots",
+    "count": 1
+  }
+}

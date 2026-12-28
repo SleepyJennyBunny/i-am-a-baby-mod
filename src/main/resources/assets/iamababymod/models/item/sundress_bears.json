@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "iamababymod:item/sundress_base",
+    "layer1": "iamababymod:item/sundress_panel",
+    "layer2": "iamababymod:item/sundress_bears"
+  }
+}

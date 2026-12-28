@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "iamababymod:block/changing_mat"
+    },
+    "facing=east": {
+      "model": "iamababymod:block/changing_mat",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "iamababymod:block/changing_mat",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "iamababymod:block/changing_mat",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "iamababymod:item/tutu_base",
+    "layer1": "iamababymod:item/tutu_panel",
+    "layer2": "iamababymod:item/tutu_clouds"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.0538
+      },
+      "model": "iamababymod:item/tutu_hearts"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.1126
+      },
+      "model": "iamababymod:item/tutu_stars"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.1715
+      },
+      "model": "iamababymod:item/tutu_dots"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.2303
+      },
+      "model": "iamababymod:item/tutu_ducks"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.2891
+      },
+      "model": "iamababymod:item/tutu_bears"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.3479
+      },
+      "model": "iamababymod:item/tutu_leaves"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.4068
+      },
+      "model": "iamababymod:item/tutu_moons"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.4656
+      },
+      "model": "iamababymod:item/tutu_bunny"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.5244
+      },
+      "model": "iamababymod:item/tutu_kitty"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.5832
+      },
+      "model": "iamababymod:item/tutu_panda"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.6421
+      },
+      "model": "iamababymod:item/tutu_penguin"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.7009
+      },
+      "model": "iamababymod:item/tutu_whale"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.7597
+      },
+      "model": "iamababymod:item/tutu_unicorn"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.8185
+      },
+      "model": "iamababymod:item/tutu_dino"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.8774
+      },
+      "model": "iamababymod:item/tutu_astro"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.9362
+      },
+      "model": "iamababymod:item/tutu_strawberry"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.995
+      },
+      "model": "iamababymod:item/tutu_octopus"
+    }
+  ]
+}

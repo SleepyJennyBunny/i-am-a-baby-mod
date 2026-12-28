@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "look=pink": {
+      "model": "iamababymod:block/dream_cloud_pink"
+    },
+    "look=blue": {
+      "model": "iamababymod:block/dream_cloud_blue"
+    },
+    "look=mint": {
+      "model": "iamababymod:block/dream_cloud_mint"
+    },
+    "look=lilac": {
+      "model": "iamababymod:block/dream_cloud_lilac"
+    }
+  }
+}

@@ -1,0 +1,135 @@
+# nanny_shout
+Эээй! Привееееетик!!! | Heeey! Helloooo there!!!
+Эгегеееей! Привееееетик! Сюда-сюда! | Yoo-hooooo! Helloooo! Over here!
+Ой! Новенький! ПРИВЕЕЕТИК! | Oh! Someone new! HELLOOO!
+# nanny_shout_again
+Эй, да стой же ты! | Hey, will you stop already!
+Ага! Опять ты! Стоя-а-ать! | Aha! You again! Sto-o-op!
+Попался! Сегодня не уйдёшь! | Gotcha! You're not getting away today!
+# nanny_chase
+Ну не убегаааай, дай хоть познакомиться! | Don't run awaaay, let me at least say hello!
+Подожди-и-и! Я в фартуке, мне неудобно бежать! | Wai-i-it! I'm in an apron, it's hard to run!
+# nanny_chase_again
+Стой! Запеленаю, блин! | Stop! I'll swaddle you, I swear!
+Сейчас в манеж отправлю! | It's the playpen for you!
+В прыгунки засажу! | I'll put you in the baby bouncer!
+Догоню, манкой с комочками накормлю! | When I catch you, it's lumpy semolina for you!
+# nanny_huff
+Хмрф, грубиян! Как некрасиво! | Hmrph, how rude! Not nice at all!
+Хмрф! Ну и беги! Шнурки не потеряй! | Hmrph! Run, then! Mind your laces!
+# nanny_go_on
+Идём дальше! | Onward!
+Веди, я рядышком | Lead on, I'm right here
+Ладошку не отпускай. Шучу. Можешь отпускать | Don't let go of my hand. Kidding. You may
+# nanny_ask_lead
+Слушай, давно хотела спросить… | Listen, I've been meaning to ask you…
+Пока ты тут, скажи мне одну вещь | While you're here, tell me one thing
+Шла утром за водой и задумалась. Интересно, что ты скажешь | I was fetching water this morning and got thinking. I wonder what you'd say
+# keter_else
+Я слушаю, дитя | I am listening, child
+Спрашивай. Спешить нам некуда | Ask. We are in no hurry
+# nanny_coo
+Ути-и-и, кто тут у нас такой хороший? Ты, ты хороший | Aww, who's my good one? You are, yes, you are
+Агу-у… Мой ты зайчик… Всё-всё, больше не больно | A-goo… My little bunny… There, there, it doesn't hurt any more
+Солнышко моё… Макушечка тёплая, как булочка | My sunshine… Such a warm little head, like a bun
+Тшшш… Вот та-а-ак… Мой хороший, мой храбрый | Shhh… That's i-i-it… My dear one, my brave one
+Лапушка… Устал? Постой так минуточку. Я подержу весь мир | Sweetheart… Tired? Stay like this for a minute. I'll hold up the world
+Ой, какие у нас вихры! И здесь вихор! И тут! | Oh, what tufts we have! One here! And here!
+Мур-мур-мур… Это не я. Это само | Purr, purr, purr… That's not me. It just happens
+# nanny_murmur
+Ммм.. уже так поздно… не пора ли в кроватку… ммм… | Mmm… so late already… isn't it time for bed… mmm…
+Хрр… суп не солить… ммм… я не сплю, я слежу… | Zzz… no salt in the soup… mmm… I'm not asleep, I'm watching…
+Ммм… сорок одна овечка… сорок вторая, не строй рожи… | Mmm… forty-one sheep… forty-second, stop making faces…
+Баю… ой, это я себе… | Hush-a… oh, I'm singing to myself…
+Ммм… где моя подушка… а, это голем… | Mmm… where's my pillow… oh, it's the golem…
+# nanny_bed_crib
+Ни одной кроватки… Ничего, у нянь всё с собой. Оп! | Not a single bed… Never mind, a nanny carries everything. Hop!
+Так, кроватки нет. Кармашек номер семь… Вот! Свежая, ещё качается | So, no bed. Pocket number seven… Here! Fresh, still rocking
+# nanny_bed_noplace
+Тут даже подушку положить некуда. Найдём местечко поровнее и попробуем ещё раз | There isn't even room for a pillow here. Let's find a flatter spot and try again
+# nanny_bed_fail
+Не укладывается… Наверное, рядом кто-то топает. Чуть позже попробуем | It's not working… Someone must be stomping nearby. We'll try again a bit later
+# nanny_bed_two
+Вдвоём укладывать веселее! Я возьму одеялко | Tucking in is more fun together! I'll take the blanket
+Я с вами! Чур, я пою второй голос | I'm coming too! I call second voice
+# nanny_bed_sorry
+Извини, идём ложимся | Sorry, let's go to bed
+Ой, прости, отвлеклась. Где твоя ладошка? Идём | Oh, sorry, I got distracted. Where's your hand? Come on
+# nanny_bed_rage
+Да что ж такое! У меня ребёнок не спит!!! | Oh, for goodness' sake! I have a child who isn't asleep!!!
+# nanny_bed_calm
+Кхм. Идём спатки, зайка… | Ahem. Off to beddy-byes, bunny…
+# nanny_tuck_two
+А я с другого бочка. Вот, теперь ни один сквозняк не пролезет | And I'll take the other side. There, now no draft can get in
+Я одеялко подержу, а сестра споёт. Или наоборот. Как пойдёт | I'll hold the blanket and my sister will sing. Or the other way round. We'll see
+# giggles
+Хи-хи! | Hee-hee!
+Хи-хи-хи… Ой, не могу! | Hee-hee-hee… Oh, I can't!
+Пхих! | Pfft!
+# hiccup
+Ик! | Hic!
+Ик! Ой | Hic! Oops
+И-ик! | Hi-ic!
+# zoomies
+Иииии! Бегать-бегать-бегать! | Wheeee! Run, run, run!
+Ножки сами бегут! | My feet are running by themselves!
+# safe_zone
+Чур, я в домике! | I'm in the safe zone!
+Я в домике! Так нечестно меня трогать! | Safe zone! No touching, it's not fair!
+# tights_on
+Правая, левая… Готово! | Right one, left one… Done!
+Гармошка на коленках — это модно | Bunched-up knees are in fashion
+Ножкам тепло! | Warm feet!
+# cold_warn
+Бррр! Ножки мёрзнут! | Brrr! My feet are freezing!
+Холодно! Колготки бы сюда… | It's cold! Some tights would help…
+# cold_on
+Зуб на зуб не попадает! Надо отогреться | My teeth are chattering! I need to warm up
+Замёрз! В колготки, в домик или к огоньку | Frozen! Tights, a house or a fire, quick
+# cold_off
+Отогрелся! Щёчки снова розовые | All warmed up! Rosy cheeks again
+Фух, тепло! | Phew, warm!
+# nanny_tights_run
+Куда?! А ножку?! А ну стой! | Where are you going?! What about your foot?! Stop right there!
+Ах ты зайчишка! Стой, говорю! | You little bunny! Stop, I say!
+# nanny_tights_chase
+Стой! Они тёплые! | Stop! They're warm!
+Там на коленках рисунок, ты даже не посмотрел! | There's a picture on the knees and you didn't even look!
+Одну ножку! Только одну! Потом вторую! | One foot! Just one! Then the other!
+Простудишься, кто потом чай с малиной пить будет?! | You'll catch a cold, and guess who'll be on chicken soup all week?!
+Все дети как дети, а мой марафонец! | Everyone else's kids are just kids, and mine is a marathon runner!
+Я эти колготки всю зиму вязала! | I spent all winter knitting these tights!
+# nanny_tights_caught
+Попался! Ножку… вторую… вжик! Вот и всё, а крику-то было | Gotcha! One foot… the other… zip! All done, and such a fuss
+Уф… догнала. Правую, левую, готово. Пять минут не снимать! | Phew… caught you. Right, left, done. Keep them on for five minutes!
+# nanny_tights_fast
+Я всё равно быстрее тебя. Даже не пытайся | I'm faster than you anyway. Don't even try
+Быстро бежишь. Жаль, что я уже там | You're fast. A pity I'm already there
+# nanny_hit_first
+Эй, осторожнее! | Hey, careful!
+Ай! Это ты случайно, да? Прощаю. Один раз! | Ow! That was an accident, right? You're forgiven. Once!
+Ой! Ножка соскользнула? Ну бывает | Oh! Did your foot slip? Well, it happens
+# nanny_scold_start
+Ах так?! Где моя подушка?! | Oh, is that so?! Where's my pillow?!
+Ну всё! Именем подушки! | That's it! In the name of the pillow!
+# nanny_scold_rude
+Нахал! Мы едва знакомы, а он пинается! Как некрасиво! Иди и стыдись | How rude! We've barely met and I get kicked! Not nice at all! Go and be ashamed
+Вот это манеры! С няней здороваются, а не пинаются! | What manners! You say hello to a nanny, you don't kick her!
+# nanny_corner_go
+А теперь в угол. На минутку. Стоим и думаем над поведением | And now to the corner. For one minute. Stand there and think about your behavior
+# nanny_corner
+Думаешь? Думай-думай, я слышу, когда не думают | Thinking? Go on, I can hear when you're not
+Обои не ковырять! | No picking at the wallpaper!
+Стоим ровненько. Я тут, рядышком | Stand nice and straight. I'm right here
+# nanny_corner_end
+Ну что, подумал? Вижу, что подумал. Мир! Иди обниму | Well, have you thought about it? I can see you have. Peace! Come here for a hug
+Всё, время вышло. Я уже не сержусь. Больше не пинаемся? | Time's up. I'm not cross any more. No more kicking?
+# nanny_hush
+Зай, чш-ш-ш! Быстро соску в рот, и ни звука! Пожалуйста. Моё семейство не всё адекватное | Sweetie, shhhh! Pacifier in, quick, and not a peep! Please. Not everyone in my family is quite reasonable
+Тс-с-с! Видишь, братик спит? Проснётся и превратит нас в жаб. Я бы этого не хотела, зелёный мне не идёт | Shh! See my brother sleeping? If he wakes up, he'll turn us into toads. I'd rather not, green isn't my color
+На цыпочках, зай. На цы-поч-ках! В прошлый раз его разбудили, и целое королевство до сих пор квакает | Tiptoes, sweetie. Tip-toes! Last time somebody woke him up, a whole kingdom started croaking. It still does
+Чш-ш! Не шурши! Братик спит. Это моё серьёзное лицо. Оно у меня одно, запомни его, пожалуйста | Shhh! No crinkling! My brother is asleep. This is my serious face. I only have the one, so please remember it
+Зай, пятимся. Медленно. Я очень люблю братика, когда он спит. Только когда он спит | Back up, sweetie. Slowly. I love my brother very much when he's asleep. Only when he's asleep
+# nanny_hush_pacifier
+Умничка, соска уже на месте. Теперь на цыпочках мимо. Разбудим братика, и на ужин у нас будут мухи | Good job, the pacifier's in already. Now tiptoe past. If we wake my brother, it'll be flies for supper
+Чш-ш-ш, зай. Чмокай потише. Ещё тише. Братик спит чутко, а квакать я не умею | Shhh, sweetie. Suck it quietly. Quieter. My brother is a light sleeper, and I don't know how to croak

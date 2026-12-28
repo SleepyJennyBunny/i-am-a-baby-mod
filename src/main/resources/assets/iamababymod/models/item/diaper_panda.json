@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "iamababymod:item/diaper_base",
+    "layer1": "iamababymod:item/diaper_panel",
+    "layer2": "iamababymod:item/diaper_panda"
+  }
+}

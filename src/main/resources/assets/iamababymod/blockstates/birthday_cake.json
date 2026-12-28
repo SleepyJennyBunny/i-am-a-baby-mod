@@ -1,0 +1,214 @@
+{
+  "variants": {
+    "bites=0,facing=north,lit=true": {
+      "model": "iamababymod:block/birthday_cake_lit"
+    },
+    "bites=0,facing=north,lit=false": {
+      "model": "iamababymod:block/birthday_cake_0"
+    },
+    "bites=0,facing=east,lit=true": {
+      "model": "iamababymod:block/birthday_cake_lit",
+      "y": 90
+    },
+    "bites=0,facing=east,lit=false": {
+      "model": "iamababymod:block/birthday_cake_0",
+      "y": 90
+    },
+    "bites=0,facing=south,lit=true": {
+      "model": "iamababymod:block/birthday_cake_lit",
+      "y": 180
+    },
+    "bites=0,facing=south,lit=false": {
+      "model": "iamababymod:block/birthday_cake_0",
+      "y": 180
+    },
+    "bites=0,facing=west,lit=true": {
+      "model": "iamababymod:block/birthday_cake_lit",
+      "y": 270
+    },
+    "bites=0,facing=west,lit=false": {
+      "model": "iamababymod:block/birthday_cake_0",
+      "y": 270
+    },
+    "bites=1,facing=north,lit=true": {
+      "model": "iamababymod:block/birthday_cake_1"
+    },
+    "bites=1,facing=north,lit=false": {
+      "model": "iamababymod:block/birthday_cake_1"
+    },
+    "bites=1,facing=east,lit=true": {
+      "model": "iamababymod:block/birthday_cake_1",
+      "y": 90
+    },
+    "bites=1,facing=east,lit=false": {
+      "model": "iamababymod:block/birthday_cake_1",
+      "y": 90
+    },
+    "bites=1,facing=south,lit=true": {
+      "model": "iamababymod:block/birthday_cake_1",
+      "y": 180
+    },
+    "bites=1,facing=south,lit=false": {
+      "model": "iamababymod:block/birthday_cake_1",
+      "y": 180
+    },
+    "bites=1,facing=west,lit=true": {
+      "model": "iamababymod:block/birthday_cake_1",
+      "y": 270
+    },
+    "bites=1,facing=west,lit=false": {
+      "model": "iamababymod:block/birthday_cake_1",
+      "y": 270
+    },
+    "bites=2,facing=north,lit=true": {
+      "model": "iamababymod:block/birthday_cake_2"
+    },
+    "bites=2,facing=north,lit=false": {
+      "model": "iamababymod:block/birthday_cake_2"
+    },
+    "bites=2,facing=east,lit=true": {
+      "model": "iamababymod:block/birthday_cake_2",
+      "y": 90
+    },
+    "bites=2,facing=east,lit=false": {
+      "model": "iamababymod:block/birthday_cake_2",
+      "y": 90
+    },
+    "bites=2,facing=south,lit=true": {
+      "model": "iamababymod:block/birthday_cake_2",
+      "y": 180
+    },
+    "bites=2,facing=south,lit=false": {
+      "model": "iamababymod:block/birthday_cake_2",
+      "y": 180
+    },
+    "bites=2,facing=west,lit=true": {
+      "model": "iamababymod:block/birthday_cake_2",
+      "y": 270
+    },
+    "bites=2,facing=west,lit=false": {
+      "model": "iamababymod:block/birthday_cake_2",
+      "y": 270
+    },
+    "bites=3,facing=north,lit=true": {
+      "model": "iamababymod:block/birthday_cake_3"
+    },
+    "bites=3,facing=north,lit=false": {
+      "model": "iamababymod:block/birthday_cake_3"
+    },
+    "bites=3,facing=east,lit=true": {
+      "model": "iamababymod:block/birthday_cake_3",
+      "y": 90
+    },
+    "bites=3,facing=east,lit=false": {
+      "model": "iamababymod:block/birthday_cake_3",
+      "y": 90
+    },
+    "bites=3,facing=south,lit=true": {
+      "model": "iamababymod:block/birthday_cake_3",
+      "y": 180
+    },
+    "bites=3,facing=south,lit=false": {
+      "model": "iamababymod:block/birthday_cake_3",
+      "y": 180
+    },
+    "bites=3,facing=west,lit=true": {
+      "model": "iamababymod:block/birthday_cake_3",
+      "y": 270
+    },
+    "bites=3,facing=west,lit=false": {
+      "model": "iamababymod:block/birthday_cake_3",
+      "y": 270
+    },
+    "bites=4,facing=north,lit=true": {
+      "model": "iamababymod:block/birthday_cake_4"
+    },
+    "bites=4,facing=north,lit=false": {
+      "model": "iamababymod:block/birthday_cake_4"
+    },
+    "bites=4,facing=east,lit=true": {
+      "model": "iamababymod:block/birthday_cake_4",
+      "y": 90
+    },
+    "bites=4,facing=east,lit=false": {
+      "model": "iamababymod:block/birthday_cake_4",
+      "y": 90
+    },
+    "bites=4,facing=south,lit=true": {
+      "model": "iamababymod:block/birthday_cake_4",
+      "y": 180
+    },
+    "bites=4,facing=south,lit=false": {
+      "model": "iamababymod:block/birthday_cake_4",
+      "y": 180
+    },
+    "bites=4,facing=west,lit=true": {
+      "model": "iamababymod:block/birthday_cake_4",
+      "y": 270
+    },
+    "bites=4,facing=west,lit=false": {
+      "model": "iamababymod:block/birthday_cake_4",
+      "y": 270
+    },
+    "bites=5,facing=north,lit=true": {
+      "model": "iamababymod:block/birthday_cake_5"
+    },
+    "bites=5,facing=north,lit=false": {
+      "model": "iamababymod:block/birthday_cake_5"
+    },
+    "bites=5,facing=east,lit=true": {
+      "model": "iamababymod:block/birthday_cake_5",
+      "y": 90
+    },
+    "bites=5,facing=east,lit=false": {
+      "model": "iamababymod:block/birthday_cake_5",
+      "y": 90
+    },
+    "bites=5,facing=south,lit=true": {
+      "model": "iamababymod:block/birthday_cake_5",
+      "y": 180
+    },
+    "bites=5,facing=south,lit=false": {
+      "model": "iamababymod:block/birthday_cake_5",
+      "y": 180
+    },
+    "bites=5,facing=west,lit=true": {
+      "model": "iamababymod:block/birthday_cake_5",
+      "y": 270
+    },
+    "bites=5,facing=west,lit=false": {
+      "model": "iamababymod:block/birthday_cake_5",
+      "y": 270
+    },
+    "bites=6,facing=north,lit=true": {
+      "model": "iamababymod:block/birthday_cake_6"
+    },
+    "bites=6,facing=north,lit=false": {
+      "model": "iamababymod:block/birthday_cake_6"
+    },
+    "bites=6,facing=east,lit=true": {
+      "model": "iamababymod:block/birthday_cake_6",
+      "y": 90
+    },
+    "bites=6,facing=east,lit=false": {
+      "model": "iamababymod:block/birthday_cake_6",
+      "y": 90
+    },
+    "bites=6,facing=south,lit=true": {
+      "model": "iamababymod:block/birthday_cake_6",
+      "y": 180
+    },
+    "bites=6,facing=south,lit=false": {
+      "model": "iamababymod:block/birthday_cake_6",
+      "y": 180
+    },
+    "bites=6,facing=west,lit=true": {
+      "model": "iamababymod:block/birthday_cake_6",
+      "y": 270
+    },
+    "bites=6,facing=west,lit=false": {
+      "model": "iamababymod:block/birthday_cake_6",
+      "y": 270
+    }
+  }
+}

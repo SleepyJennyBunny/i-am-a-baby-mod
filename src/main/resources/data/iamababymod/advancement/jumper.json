@@ -1,0 +1,20 @@
+{
+  "parent": "iamababymod:pen",
+  "display": {
+    "icon": {
+      "id": "iamababymod:jumper"
+    },
+    "title": {
+      "translate": "advancements.iamababymod.jumper"
+    },
+    "description": {
+      "translate": "advancements.iamababymod.jumper.desc"
+    },
+    "frame": "challenge"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

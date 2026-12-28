@@ -1,0 +1,112 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "iamababymod:item/pacifier_base",
+    "layer1": "iamababymod:item/pacifier_panel",
+    "layer2": "iamababymod:item/pacifier_clouds"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.0538
+      },
+      "model": "iamababymod:item/pacifier_hearts"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.1126
+      },
+      "model": "iamababymod:item/pacifier_stars"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.1715
+      },
+      "model": "iamababymod:item/pacifier_dots"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.2303
+      },
+      "model": "iamababymod:item/pacifier_ducks"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.2891
+      },
+      "model": "iamababymod:item/pacifier_bears"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.3479
+      },
+      "model": "iamababymod:item/pacifier_leaves"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.4068
+      },
+      "model": "iamababymod:item/pacifier_moons"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.4656
+      },
+      "model": "iamababymod:item/pacifier_bunny"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.5244
+      },
+      "model": "iamababymod:item/pacifier_kitty"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.5832
+      },
+      "model": "iamababymod:item/pacifier_panda"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.6421
+      },
+      "model": "iamababymod:item/pacifier_penguin"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.7009
+      },
+      "model": "iamababymod:item/pacifier_whale"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.7597
+      },
+      "model": "iamababymod:item/pacifier_unicorn"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.8185
+      },
+      "model": "iamababymod:item/pacifier_dino"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.8774
+      },
+      "model": "iamababymod:item/pacifier_astro"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.9362
+      },
+      "model": "iamababymod:item/pacifier_strawberry"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.995
+      },
+      "model": "iamababymod:item/pacifier_octopus"
+    }
+  ]
+}

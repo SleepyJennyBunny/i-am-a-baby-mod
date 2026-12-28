@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "iamababymod:item/worn_pacifier_penguin_base",
+    "layer1": "iamababymod:item/worn_pacifier_penguin"
+  }
+}

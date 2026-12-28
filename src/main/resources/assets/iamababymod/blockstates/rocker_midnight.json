@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "iamababymod:block/rocker_midnight"
+    },
+    "facing=east": {
+      "model": "iamababymod:block/rocker_midnight",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "iamababymod:block/rocker_midnight",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "iamababymod:block/rocker_midnight",
+      "y": 270
+    }
+  }
+}

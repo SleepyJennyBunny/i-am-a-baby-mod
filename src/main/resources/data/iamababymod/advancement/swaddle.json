@@ -1,0 +1,20 @@
+{
+  "parent": "iamababymod:root",
+  "display": {
+    "icon": {
+      "id": "iamababymod:swaddle_bunny"
+    },
+    "title": {
+      "translate": "advancements.iamababymod.swaddle"
+    },
+    "description": {
+      "translate": "advancements.iamababymod.swaddle.desc"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

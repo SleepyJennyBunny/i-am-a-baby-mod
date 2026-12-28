@@ -1,0 +1,20 @@
+{
+  "parent": "iamababymod:pen",
+  "display": {
+    "icon": {
+      "id": "iamababymod:rocker_midnight"
+    },
+    "title": {
+      "translate": "advancements.iamababymod.rocker"
+    },
+    "description": {
+      "translate": "advancements.iamababymod.rocker.desc"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

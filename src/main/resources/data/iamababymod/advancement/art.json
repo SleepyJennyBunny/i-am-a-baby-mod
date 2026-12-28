@@ -1,0 +1,20 @@
+{
+  "parent": "iamababymod:nanny",
+  "display": {
+    "icon": {
+      "id": "iamababymod:crayons"
+    },
+    "title": {
+      "translate": "advancements.iamababymod.art"
+    },
+    "description": {
+      "translate": "advancements.iamababymod.art.desc"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

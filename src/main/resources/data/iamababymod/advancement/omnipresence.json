@@ -1,0 +1,20 @@
+{
+  "parent": "iamababymod:tights",
+  "display": {
+    "icon": {
+      "id": "minecraft:feather"
+    },
+    "title": {
+      "translate": "advancements.iamababymod.omnipresence"
+    },
+    "description": {
+      "translate": "advancements.iamababymod.omnipresence.desc"
+    },
+    "frame": "challenge"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

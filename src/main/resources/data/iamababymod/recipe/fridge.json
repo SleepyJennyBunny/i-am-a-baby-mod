@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "IWI",
+    "IBI",
+    "ISI"
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "W": {
+      "tag": "minecraft:wool"
+    },
+    "B": {
+      "item": "minecraft:barrel"
+    },
+    "S": [
+      {
+        "item": "minecraft:snowball"
+      },
+      {
+        "item": "minecraft:ice"
+      }
+    ]
+  },
+  "result": {
+    "id": "iamababymod:fridge",
+    "count": 1
+  }
+}

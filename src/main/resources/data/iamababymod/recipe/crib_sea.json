@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PEP",
+    "WWW",
+    "PPP"
+  ],
+  "key": {
+    "P": {
+      "tag": "minecraft:planks"
+    },
+    "E": [
+      {
+        "item": "minecraft:nautilus_shell"
+      },
+      {
+        "item": "minecraft:kelp"
+      }
+    ],
+    "W": {
+      "item": "minecraft:light_blue_wool"
+    }
+  },
+  "result": {
+    "id": "iamababymod:crib_sea",
+    "count": 1
+  }
+}

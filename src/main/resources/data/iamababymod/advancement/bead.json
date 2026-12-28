@@ -1,0 +1,20 @@
+{
+  "parent": "iamababymod:nanny",
+  "display": {
+    "icon": {
+      "id": "iamababymod:bunny_button"
+    },
+    "title": {
+      "translate": "advancements.iamababymod.bead"
+    },
+    "description": {
+      "translate": "advancements.iamababymod.bead.desc"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "parent": "iamababymod:stroll",
+  "display": {
+    "icon": {
+      "id": "minecraft:clock"
+    },
+    "title": {
+      "translate": "advancements.iamababymod.stroll_awake"
+    },
+    "description": {
+      "translate": "advancements.iamababymod.stroll_awake.desc"
+    },
+    "frame": "goal"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "iamababymod:diaper_pack",
+          "functions": [
+            {
+              "function": "minecraft:copy_components",
+              "source": "block_entity",
+              "include": [
+                "iamababymod:diaper_count",
+                "iamababymod:design",
+                "minecraft:dyed_color"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

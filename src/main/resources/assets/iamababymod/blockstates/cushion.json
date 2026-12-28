@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "look=pink": {
+      "model": "iamababymod:block/cushion_pink"
+    },
+    "look=blue": {
+      "model": "iamababymod:block/cushion_blue"
+    },
+    "look=mint": {
+      "model": "iamababymod:block/cushion_mint"
+    },
+    "look=lilac": {
+      "model": "iamababymod:block/cushion_lilac"
+    }
+  }
+}

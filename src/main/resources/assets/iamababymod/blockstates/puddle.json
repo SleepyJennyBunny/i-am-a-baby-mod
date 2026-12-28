@@ -1,0 +1,55 @@
+{
+  "variants": {
+    "size=0": [
+      {
+        "model": "iamababymod:block/puddle_0"
+      },
+      {
+        "model": "iamababymod:block/puddle_0",
+        "y": 90
+      },
+      {
+        "model": "iamababymod:block/puddle_0",
+        "y": 180
+      },
+      {
+        "model": "iamababymod:block/puddle_0",
+        "y": 270
+      }
+    ],
+    "size=1": [
+      {
+        "model": "iamababymod:block/puddle_1"
+      },
+      {
+        "model": "iamababymod:block/puddle_1",
+        "y": 90
+      },
+      {
+        "model": "iamababymod:block/puddle_1",
+        "y": 180
+      },
+      {
+        "model": "iamababymod:block/puddle_1",
+        "y": 270
+      }
+    ],
+    "size=2": [
+      {
+        "model": "iamababymod:block/puddle_2"
+      },
+      {
+        "model": "iamababymod:block/puddle_2",
+        "y": 90
+      },
+      {
+        "model": "iamababymod:block/puddle_2",
+        "y": 180
+      },
+      {
+        "model": "iamababymod:block/puddle_2",
+        "y": 270
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "parent": "iamababymod:pen",
+  "display": {
+    "icon": {
+      "id": "iamababymod:kite_bunny"
+    },
+    "title": {
+      "translate": "advancements.iamababymod.kite"
+    },
+    "description": {
+      "translate": "advancements.iamababymod.kite.desc"
+    },
+    "frame": "goal"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

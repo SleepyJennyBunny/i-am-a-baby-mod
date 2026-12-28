@@ -1,0 +1,7 @@
+{
+  "parent": "iamababymod:block/diaper_pack_1",
+  "textures": {
+    "front": "iamababymod:block/diaper_pack_front_moons",
+    "side": "iamababymod:block/diaper_pack_side_moons"
+  }
+}

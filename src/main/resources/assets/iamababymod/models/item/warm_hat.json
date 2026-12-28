@@ -1,0 +1,112 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "iamababymod:item/warm_hat_base",
+    "layer1": "iamababymod:item/warm_hat_panel",
+    "layer2": "iamababymod:item/warm_hat_clouds"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.0538
+      },
+      "model": "iamababymod:item/warm_hat_hearts"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.1126
+      },
+      "model": "iamababymod:item/warm_hat_stars"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.1715
+      },
+      "model": "iamababymod:item/warm_hat_dots"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.2303
+      },
+      "model": "iamababymod:item/warm_hat_ducks"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.2891
+      },
+      "model": "iamababymod:item/warm_hat_bears"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.3479
+      },
+      "model": "iamababymod:item/warm_hat_leaves"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.4068
+      },
+      "model": "iamababymod:item/warm_hat_moons"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.4656
+      },
+      "model": "iamababymod:item/warm_hat_bunny"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.5244
+      },
+      "model": "iamababymod:item/warm_hat_kitty"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.5832
+      },
+      "model": "iamababymod:item/warm_hat_panda"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.6421
+      },
+      "model": "iamababymod:item/warm_hat_penguin"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.7009
+      },
+      "model": "iamababymod:item/warm_hat_whale"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.7597
+      },
+      "model": "iamababymod:item/warm_hat_unicorn"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.8185
+      },
+      "model": "iamababymod:item/warm_hat_dino"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.8774
+      },
+      "model": "iamababymod:item/warm_hat_astro"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.9362
+      },
+      "model": "iamababymod:item/warm_hat_strawberry"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.995
+      },
+      "model": "iamababymod:item/warm_hat_octopus"
+    }
+  ]
+}

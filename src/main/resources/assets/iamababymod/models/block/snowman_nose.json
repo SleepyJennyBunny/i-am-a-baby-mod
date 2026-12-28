@@ -1,0 +1,147 @@
+{
+  "parent": "minecraft:block/block",
+  "ambientocclusion": false,
+  "textures": {
+    "c": "iamababymod:block/pack_colors",
+    "q": "iamababymod:block/quilt_pink",
+    "particle": "iamababymod:block/quilt_pink"
+  },
+  "elements": [
+    {
+      "from": [
+        7.4,
+        21.4,
+        2
+      ],
+      "to": [
+        8.6,
+        22.6,
+        4
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            12,
+            4,
+            13.2,
+            5.2
+          ],
+          "texture": "#c"
+        },
+        "south": {
+          "uv": [
+            12,
+            4,
+            13.2,
+            5.2
+          ],
+          "texture": "#c"
+        },
+        "east": {
+          "uv": [
+            12,
+            4,
+            14,
+            5.2
+          ],
+          "texture": "#c"
+        },
+        "west": {
+          "uv": [
+            12,
+            4,
+            14,
+            5.2
+          ],
+          "texture": "#c"
+        },
+        "up": {
+          "uv": [
+            12,
+            4,
+            13.2,
+            6
+          ],
+          "texture": "#c"
+        },
+        "down": {
+          "uv": [
+            12,
+            4,
+            13.2,
+            6
+          ],
+          "texture": "#c"
+        }
+      }
+    },
+    {
+      "from": [
+        7.6,
+        21.6,
+        0.8
+      ],
+      "to": [
+        8.4,
+        22.4,
+        2.0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            12,
+            4,
+            12.8,
+            4.8
+          ],
+          "texture": "#c"
+        },
+        "south": {
+          "uv": [
+            12,
+            4,
+            12.8,
+            4.8
+          ],
+          "texture": "#c"
+        },
+        "east": {
+          "uv": [
+            12,
+            4,
+            13.2,
+            4.8
+          ],
+          "texture": "#c"
+        },
+        "west": {
+          "uv": [
+            12,
+            4,
+            13.2,
+            4.8
+          ],
+          "texture": "#c"
+        },
+        "up": {
+          "uv": [
+            12,
+            4,
+            12.8,
+            5.2
+          ],
+          "texture": "#c"
+        },
+        "down": {
+          "uv": [
+            12,
+            4,
+            12.8,
+            5.2
+          ],
+          "texture": "#c"
+        }
+      }
+    }
+  ]
+}

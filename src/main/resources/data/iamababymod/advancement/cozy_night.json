@@ -1,0 +1,20 @@
+{
+  "parent": "iamababymod:teddy",
+  "display": {
+    "icon": {
+      "id": "iamababymod:night_light"
+    },
+    "title": {
+      "translate": "advancements.iamababymod.cozy_night"
+    },
+    "description": {
+      "translate": "advancements.iamababymod.cozy_night.desc"
+    },
+    "frame": "goal"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

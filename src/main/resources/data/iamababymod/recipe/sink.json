@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "DID",
+    "PBP",
+    "PPP"
+  ],
+  "key": {
+    "D": [
+      {
+        "item": "minecraft:light_blue_dye"
+      },
+      {
+        "item": "minecraft:white_dye"
+      }
+    ],
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "B": {
+      "item": "minecraft:bucket"
+    },
+    "P": {
+      "tag": "minecraft:planks"
+    }
+  },
+  "result": {
+    "id": "iamababymod:sink",
+    "count": 1
+  }
+}

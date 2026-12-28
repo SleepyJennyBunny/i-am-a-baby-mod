@@ -1,0 +1,35 @@
+{
+  "parent": "iamababymod:rocker",
+  "display": {
+    "icon": {
+      "id": "iamababymod:rocker_cloud"
+    },
+    "title": {
+      "translate": "advancements.iamababymod.rockers"
+    },
+    "description": {
+      "translate": "advancements.iamababymod.rockers.desc"
+    },
+    "frame": "challenge"
+  },
+  "criteria": {
+    "midnight": {
+      "trigger": "minecraft:impossible"
+    },
+    "bunny": {
+      "trigger": "minecraft:impossible"
+    },
+    "bear": {
+      "trigger": "minecraft:impossible"
+    },
+    "dino": {
+      "trigger": "minecraft:impossible"
+    },
+    "kitty": {
+      "trigger": "minecraft:impossible"
+    },
+    "cloud": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

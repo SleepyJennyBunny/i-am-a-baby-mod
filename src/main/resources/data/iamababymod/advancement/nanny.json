@@ -1,0 +1,20 @@
+{
+  "parent": "iamababymod:root",
+  "display": {
+    "icon": {
+      "id": "iamababymod:baby_bottle"
+    },
+    "title": {
+      "translate": "advancements.iamababymod.nanny"
+    },
+    "description": {
+      "translate": "advancements.iamababymod.nanny.desc"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

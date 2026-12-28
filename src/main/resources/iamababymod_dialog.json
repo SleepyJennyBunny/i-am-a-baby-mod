@@ -1,0 +1,8739 @@
+{
+ "nodes": {
+  "alone": {
+   "lines": [
+    "NN",
+    "NN",
+    "N"
+   ],
+   "if": [
+    "first",
+    "-sisters",
+    "-keter"
+   ],
+   "do": [
+    "+sisters",
+    "giggle"
+   ],
+   "answers": [
+    {
+     "to": "alone_how"
+    },
+    {
+     "to": "alone_meet"
+    },
+    {
+     "to": "hub"
+    }
+   ],
+   "prio": 9,
+   "q": true,
+   "stems": [
+    [
+     "все",
+     "дерев",
+     "няня",
+     "одна",
+     "такая",
+     "тольк",
+     "фарту"
+    ],
+    [
+     "apron",
+     "but",
+     "every",
+     "like",
+     "nanny",
+     "one",
+     "only",
+     "villa",
+     "wears"
+    ]
+   ]
+  },
+  "alone_how": {
+   "lines": [
+    "NN"
+   ],
+   "if": [],
+   "do": [
+    "giggle",
+    "+einstein"
+   ],
+   "answers": []
+  },
+  "alone_meet": {
+   "lines": [
+    "NN"
+   ],
+   "if": [],
+   "do": [],
+   "answers": []
+  },
+  "others": {
+   "lines": [
+    "NNNNN",
+    "NNN"
+   ],
+   "if": [
+    "others",
+    "-others",
+    "-keter"
+   ],
+   "do": [
+    "+sisters",
+    "+others",
+    "+einstein",
+    "giggle"
+   ],
+   "answers": [
+    {
+     "to": "others_no"
+    },
+    {
+     "to": "others_book"
+    }
+   ],
+   "prio": 9,
+   "q": true,
+   "stems": [
+    [
+     "встре",
+     "еще",
+     "знако",
+     "няню",
+     "одну",
+     "тут"
+    ],
+    [
+     "anoth",
+     "each",
+     "know",
+     "met",
+     "nanny",
+     "other"
+    ]
+   ]
+  },
+  "others_no": {
+   "lines": [
+    "N",
+    "N"
+   ],
+   "if": [],
+   "do": [],
+   "answers": []
+  },
+  "others_book": {
+   "lines": [
+    "NNN"
+   ],
+   "if": [],
+   "do": [
+    "happy"
+   ],
+   "answers": [
+    {
+     "to": "book_pick"
+    },
+    {
+     "to": "book_later"
+    }
+   ]
+  },
+  "book": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "evening",
+    "-keter"
+   ],
+   "do": [
+    "book"
+   ],
+   "answers": [],
+   "rep": true,
+   "prio": 2,
+   "q": true,
+   "stems": [
+    [
+     "вечер",
+     "почит"
+    ],
+    [
+     "getti",
+     "late",
+     "read",
+     "will"
+    ]
+   ]
+  },
+  "book_pick": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "book"
+   ],
+   "answers": []
+  },
+  "book_later": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [],
+   "answers": []
+  },
+  "sisters": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "friend",
+    "+sisters",
+    "-keter"
+   ],
+   "do": [],
+   "answers": [
+    {
+     "to": "who"
+    },
+    {
+     "to": "names"
+    },
+    {
+     "to": "fighters",
+     "if": [
+      "+fight"
+     ]
+    },
+    {
+     "to": "quarrel"
+    },
+    {
+     "to": "hub"
+    }
+   ],
+   "prio": 8,
+   "keep": true,
+   "q": true,
+   "stems": [
+    [
+     "говор",
+     "еще",
+     "расск",
+     "сесте"
+    ],
+    [
+     "menti",
+     "more",
+     "siste",
+     "tell"
+    ]
+   ]
+  },
+  "who": {
+   "lines": [
+    "NNN"
+   ],
+   "if": [],
+   "do": [
+    "+who",
+    "happy"
+   ],
+   "answers": [
+    {
+     "to": "which"
+    },
+    {
+     "to": "hole"
+    },
+    {
+     "to": "rings"
+    },
+    {
+     "to": "thanks_who"
+    }
+   ]
+  },
+  "which": {
+   "lines": [
+    "NN"
+   ],
+   "if": [],
+   "do": [
+    "happy"
+   ],
+   "answers": []
+  },
+  "rings": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [],
+   "answers": []
+  },
+  "thanks_who": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [],
+   "answers": []
+  },
+  "hole": {
+   "lines": [
+    "NNNN"
+   ],
+   "if": [],
+   "do": [
+    "surprised",
+    "+hole"
+   ],
+   "answers": [
+    {
+     "to": "hole_small"
+    },
+    {
+     "to": "hole_ok"
+    }
+   ]
+  },
+  "hole_small": {
+   "lines": [
+    "NN"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "hole_ok": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [],
+   "answers": []
+  },
+  "names": {
+   "lines": [
+    "NN"
+   ],
+   "if": [],
+   "do": [
+    "+names"
+   ],
+   "answers": [
+    {
+     "to": "names_keter"
+    },
+    {
+     "to": "names_nice"
+    }
+   ]
+  },
+  "names_keter": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [],
+   "answers": []
+  },
+  "names_nice": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [],
+   "answers": []
+  },
+  "fighters": {
+   "lines": [
+    "NN"
+   ],
+   "if": [],
+   "do": [
+    "happy"
+   ],
+   "answers": []
+  },
+  "quarrel": {
+   "lines": [
+    "NN"
+   ],
+   "if": [],
+   "do": [],
+   "answers": []
+  },
+  "keter_why": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "family",
+    "+names",
+    "-keter_met",
+    "-keter"
+   ],
+   "do": [],
+   "answers": [
+    {
+     "to": "keter_no"
+    },
+    {
+     "to": "keter_call"
+    }
+   ],
+   "prio": 10,
+   "keep": true,
+   "q": true,
+   "stems": [
+    [
+     "name",
+     "встре",
+     "кетер",
+     "назыв",
+     "почем",
+     "разу",
+     "старш"
+    ],
+    [
+     "eldes",
+     "her",
+     "hey",
+     "keter",
+     "menti",
+     "met",
+     "name",
+     "never"
+    ]
+   ]
+  },
+  "keter_more": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "family",
+    "+keter_met",
+    "-keter"
+   ],
+   "do": [
+    "keter"
+   ],
+   "answers": [],
+   "prio": 4,
+   "rep": true,
+   "q": true,
+   "stems": [
+    [
+     "еще",
+     "кетер",
+     "позов",
+     "раз"
+    ],
+    [
+     "again",
+     "call",
+     "keter",
+     "will"
+    ]
+   ]
+  },
+  "keter_no": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [],
+   "answers": []
+  },
+  "keter_call": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "keter"
+   ],
+   "answers": []
+  },
+  "meet_keter": {
+   "lines": [
+    "NKNKN",
+    "NKN",
+    "KNKN"
+   ],
+   "if": [
+    "keter"
+   ],
+   "do": [],
+   "answers": []
+  },
+  "k_hello": {
+   "lines": [
+    "NN"
+   ],
+   "if": [
+    "keter"
+   ],
+   "do": [
+    "+k_hello"
+   ],
+   "answers": [
+    {
+     "to": "k_who"
+    },
+    {
+     "to": "k_just"
+    },
+    {
+     "to": "k_bow"
+    }
+   ]
+  },
+  "k_again": {
+   "lines": [
+    "N",
+    "N",
+    "N"
+   ],
+   "if": [
+    "keter"
+   ],
+   "do": [],
+   "answers": []
+  },
+  "k_who": {
+   "lines": [
+    "NN"
+   ],
+   "if": [],
+   "do": [
+    "smirk",
+    "+k_who"
+   ],
+   "answers": []
+  },
+  "k_just": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "happy"
+   ],
+   "answers": []
+  },
+  "k_bow": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "k_hub": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "keter"
+   ],
+   "do": [],
+   "answers": []
+  },
+  "k_free": {
+   "lines": [
+    "NNNNN"
+   ],
+   "if": [
+    "keter",
+    "-k_free"
+   ],
+   "do": [
+    "+k_free",
+    "shine"
+   ],
+   "answers": [],
+   "prio": 9,
+   "q": true,
+   "stems": [
+    [
+     "быть",
+     "говор",
+     "каков",
+     "кем",
+     "сразу",
+     "тобой",
+     "являе"
+    ],
+    [
+     "being",
+     "like",
+     "not",
+     "start"
+    ]
+   ]
+  },
+  "k_eldest": {
+   "lines": [
+    "NN"
+   ],
+   "if": [
+    "keter"
+   ],
+   "do": [],
+   "answers": [],
+   "q": true,
+   "stems": [
+    [
+     "правд",
+     "старш"
+    ],
+    [
+     "eldes",
+     "reall"
+    ]
+   ]
+  },
+  "k_class": {
+   "lines": [
+    "NN"
+   ],
+   "if": [
+    "keter",
+    "+k_hello"
+   ],
+   "do": [],
+   "answers": [],
+   "q": true,
+   "stems": [
+    [
+     "класс",
+     "путаю",
+     "сказа",
+     "содер",
+     "часто"
+    ],
+    [
+     "class",
+     "conta",
+     "mix",
+     "not",
+     "often",
+     "peopl",
+     "said"
+    ]
+   ]
+  },
+  "k_king": {
+   "lines": [
+    "NN"
+   ],
+   "if": [
+    "keter",
+    "+k_who"
+   ],
+   "do": [
+    "+k_king",
+    "smirk"
+   ],
+   "answers": [
+    {
+     "to": "k_999"
+    },
+    {
+     "to": "k_luci"
+    }
+   ],
+   "prio": 6,
+   "q": true,
+   "stems": [
+    [
+     "алый",
+     "бери",
+     "взял",
+     "голов",
+     "корол",
+     "кто",
+     "сказа",
+     "такой"
+    ],
+    [
+     "but",
+     "king",
+     "mind",
+     "never",
+     "said",
+     "scarl"
+    ]
+   ]
+  },
+  "k_999": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "k_luci": {
+   "lines": [
+    "NN"
+   ],
+   "if": [],
+   "do": [
+    "smirk"
+   ],
+   "answers": []
+  },
+  "k_advice": {
+   "lines": [
+    "N",
+    "N",
+    "N",
+    "N",
+    "N"
+   ],
+   "if": [
+    "keter"
+   ],
+   "do": [
+    "shine"
+   ],
+   "answers": [],
+   "rep": true,
+   "q": true,
+   "stems": [
+    [
+     "нибуд",
+     "посов"
+    ],
+    [
+     "advic",
+     "give",
+     "some"
+    ]
+   ]
+  },
+  "k_immortal": {
+   "lines": [
+    "NN"
+   ],
+   "if": [
+    "keter"
+   ],
+   "do": [],
+   "answers": [],
+   "q": true,
+   "stems": [
+    [
+     "бессм"
+    ],
+    [
+     "immor"
+    ]
+   ]
+  },
+  "k_nannies": {
+   "lines": [
+    "NN"
+   ],
+   "if": [
+    "keter"
+   ],
+   "do": [
+    "happy"
+   ],
+   "answers": [],
+   "q": true,
+   "stems": [
+    [
+     "думае",
+     "сестр"
+    ],
+    [
+     "siste",
+     "think"
+    ]
+   ]
+  },
+  "k_boss": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "keter",
+    "+who"
+   ],
+   "do": [],
+   "answers": [],
+   "q": true,
+   "stems": [
+    [
+     "босс",
+     "вверх",
+     "говор",
+     "какой",
+     "сестр",
+     "смотр"
+    ],
+    [
+     "boss",
+     "like",
+     "look",
+     "say",
+     "siste"
+    ]
+   ]
+  },
+  "k_sad": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "keter",
+    "+k_free"
+   ],
+   "do": [
+    "happy",
+    "trust"
+   ],
+   "answers": [],
+   "q": true,
+   "stems": [
+    [
+     "навер",
+     "одино"
+    ],
+    [
+     "isn",
+     "lonel",
+     "top"
+    ]
+   ]
+  },
+  "phys": {
+   "lines": [
+    "NN"
+   ],
+   "if": [
+    "acq",
+    "+einstein",
+    "-keter"
+   ],
+   "do": [
+    "+phys",
+    "happy"
+   ],
+   "answers": [
+    {
+     "to": "phys_field"
+    },
+    {
+     "to": "phys_super"
+    },
+    {
+     "to": "phys_simple"
+    }
+   ],
+   "prio": 5,
+   "q": true,
+   "stems": [
+    [
+     "вспом",
+     "разби",
+     "тогда",
+     "физик",
+     "эйншт"
+    ],
+    [
+     "actua",
+     "back",
+     "einst",
+     "know",
+     "menti",
+     "physi",
+     "then"
+    ]
+   ]
+  },
+  "phys_field": {
+   "lines": [
+    "NN"
+   ],
+   "if": [],
+   "do": [],
+   "answers": []
+  },
+  "phys_super": {
+   "lines": [
+    "NN"
+   ],
+   "if": [],
+   "do": [
+    "giggle",
+    "+super"
+   ],
+   "answers": []
+  },
+  "phys_simple": {
+   "lines": [
+    "NN"
+   ],
+   "if": [],
+   "do": [],
+   "answers": []
+  },
+  "observer": {
+   "lines": [
+    "NN"
+   ],
+   "if": [
+    "pal",
+    "+super"
+   ],
+   "do": [],
+   "answers": [
+    {
+     "to": "observer_moon"
+    },
+    {
+     "to": "observer_hen"
+    }
+   ],
+   "prio": 4,
+   "q": true,
+   "stems": [
+    [
+     "думал",
+     "наблю",
+     "обяза",
+     "супер",
+     "твою",
+     "челов"
+    ],
+    [
+     "about",
+     "obser",
+     "perso",
+     "super",
+     "think",
+     "was"
+    ]
+   ]
+  },
+  "observer_moon": {
+   "lines": [
+    "NN"
+   ],
+   "if": [],
+   "do": [
+    "happy",
+    "+moon"
+   ],
+   "answers": []
+  },
+  "observer_hen": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "faith": {
+   "lines": [
+    "NN"
+   ],
+   "if": [
+    "friend",
+    "+who",
+    "+phys"
+   ],
+   "do": [],
+   "answers": [],
+   "prio": 5,
+   "q": true,
+   "stems": [
+    [
+     "ангел",
+     "поля",
+     "расск",
+     "ужива"
+    ],
+    [
+     "about",
+     "along",
+     "angel",
+     "field",
+     "get",
+     "talk",
+     "those"
+    ]
+   ]
+  },
+  "immortal": {
+   "lines": [
+    "NN"
+   ],
+   "if": [
+    "close",
+    "+moon"
+   ],
+   "do": [],
+   "answers": [],
+   "prio": 4,
+   "q": true,
+   "stems": [
+    [
+     "бывае",
+     "навсе",
+     "сказа",
+     "сущес",
+     "точно"
+    ],
+    [
+     "defin",
+     "exist",
+     "forev",
+     "said",
+     "such",
+     "there",
+     "thing"
+    ]
+   ]
+  },
+  "diploma": {
+   "lines": [
+    "NN"
+   ],
+   "if": [
+    "acq",
+    "+phys",
+    "-keter"
+   ],
+   "do": [
+    "giggle"
+   ],
+   "answers": [],
+   "q": true,
+   "stems": [
+    [
+     "вышло",
+     "двумя",
+     "дипло",
+     "няни",
+     "так"
+    ],
+    [
+     "becam",
+     "come",
+     "degre",
+     "nanny",
+     "two"
+    ]
+   ]
+  },
+  "arcana": {
+   "lines": [
+    "NN"
+   ],
+   "if": [
+    "+boss",
+    "-keter"
+   ],
+   "do": [],
+   "answers": [],
+   "prio": 6,
+   "q": true,
+   "stems": [
+    [
+     "аркан",
+     "назва",
+     "огром",
+     "почем",
+     "чудищ"
+    ],
+    [
+     "arcan",
+     "beast",
+     "calle",
+     "huge"
+    ]
+   ]
+  },
+  "katana": {
+   "lines": [
+    "N",
+    "N"
+   ],
+   "if": [
+    "+fight:katana",
+    "katana",
+    "-keter"
+   ],
+   "do": [],
+   "answers": [],
+   "prio": 7,
+   "q": true,
+   "stems": [
+    [
+     "видел",
+     "катан",
+     "няни",
+     "откуд"
+    ],
+    [
+     "katan",
+     "nanny",
+     "one",
+     "saw",
+     "would"
+    ]
+   ]
+  },
+  "scythe": {
+   "lines": [
+    "NN"
+   ],
+   "if": [
+    "+fight:scythe",
+    "scythe",
+    "-keter"
+   ],
+   "do": [
+    "giggle"
+   ],
+   "answers": [],
+   "prio": 7,
+   "q": true,
+   "stems": [
+    [
+     "больш",
+     "зачем",
+     "коса",
+     "няне",
+     "росто",
+     "такая"
+    ],
+    [
+     "bigge",
+     "nanny",
+     "need",
+     "scyth",
+     "than"
+    ]
+   ]
+  },
+  "spear": {
+   "lines": [
+    "NN"
+   ],
+   "if": [
+    "+fight:spear",
+    "spear",
+    "-keter"
+   ],
+   "do": [
+    "smirk"
+   ],
+   "answers": [],
+   "prio": 7,
+   "q": true,
+   "stems": [
+    [
+     "доста",
+     "копье",
+     "оно",
+     "помещ",
+     "там",
+     "фарту"
+    ],
+    [
+     "apron",
+     "behin",
+     "fit",
+     "from",
+     "out",
+     "pulle",
+     "spear"
+    ]
+   ]
+  },
+  "twins": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "+fight:twins",
+    "twins",
+    "-keter"
+   ],
+   "do": [
+    "giggle"
+   ],
+   "answers": [],
+   "prio": 7,
+   "q": true,
+   "stems": [
+    [
+     "два",
+     "клинк",
+     "можеш",
+     "сразу",
+     "так"
+    ],
+    [
+     "blade",
+     "once",
+     "two"
+    ]
+   ]
+  },
+  "speed": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "pal",
+    "+fight",
+    "-keter"
+   ],
+   "do": [
+    "giggle"
+   ],
+   "answers": [],
+   "prio": 5,
+   "q": true,
+   "stems": [
+    [
+     "потом",
+     "сдела",
+     "сразу",
+     "стоял",
+     "там",
+     "тут"
+    ],
+    [
+     "did",
+     "here",
+     "then",
+     "there",
+     "were"
+    ]
+   ]
+  },
+  "saved": {
+   "lines": [
+    "NN"
+   ],
+   "if": [
+    "+saved",
+    "-saved_told",
+    "-keter"
+   ],
+   "do": [
+    "+saved_told"
+   ],
+   "answers": [
+    {
+     "to": "saved_thanks"
+    },
+    {
+     "to": "saved_if"
+    }
+   ],
+   "prio": 12,
+   "q": true,
+   "stems": [
+    [
+     "было",
+     "вдруг",
+     "отъех",
+     "погре",
+     "появи",
+     "чуть"
+    ],
+    [
+     "gone",
+     "nearl",
+     "rattl",
+     "sudde",
+     "there",
+     "was"
+    ]
+   ]
+  },
+  "saved_thanks": {
+   "lines": [
+    "NN"
+   ],
+   "if": [],
+   "do": [
+    "happy",
+    "trust"
+   ],
+   "answers": [
+    {
+     "to": "saved_yes"
+    }
+   ]
+  },
+  "saved_if": {
+   "lines": [
+    "NN"
+   ],
+   "if": [],
+   "do": [
+    "trust"
+   ],
+   "answers": []
+  },
+  "saved_yes": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [],
+   "answers": []
+  },
+  "o_pacifier": {
+   "lines": [
+    "N",
+    "N"
+   ],
+   "if": [
+    "pacifier",
+    "-keter"
+   ],
+   "do": [
+    "smirk"
+   ],
+   "answers": [
+    {
+     "to": "op_think"
+    },
+    {
+     "to": "op_what"
+    },
+    {
+     "to": "op_like"
+    }
+   ],
+   "open": true,
+   "prio": 6
+  },
+  "op_think": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "op_what": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "op_like": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "happy",
+    "trust"
+   ],
+   "answers": []
+  },
+  "o_nopacifier": {
+   "lines": [
+    "N",
+    "N"
+   ],
+   "if": [
+    "!pacifier",
+    "acq",
+    "-keter"
+   ],
+   "do": [
+    "smirk"
+   ],
+   "answers": [
+    {
+     "to": "on_take"
+    },
+    {
+     "to": "on_big"
+    },
+    {
+     "to": "on_you"
+    }
+   ],
+   "open": true,
+   "prio": 5
+  },
+  "on_take": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "pacifier",
+    "happy"
+   ],
+   "answers": []
+  },
+  "on_big": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "on_you": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "surprised"
+   ],
+   "answers": []
+  },
+  "o_diaper": {
+   "lines": [
+    "N",
+    "N"
+   ],
+   "if": [
+    "diaper",
+    "!wet",
+    "-keter"
+   ],
+   "do": [
+    "smirk"
+   ],
+   "answers": [
+    {
+     "to": "od_pants"
+    },
+    {
+     "to": "od_soft"
+    },
+    {
+     "to": "od_shh"
+    }
+   ],
+   "open": true,
+   "prio": 6
+  },
+  "od_pants": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "od_soft": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "happy"
+   ],
+   "answers": []
+  },
+  "od_shh": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "o_wet": {
+   "lines": [
+    "N",
+    "N"
+   ],
+   "if": [
+    "wet",
+    "-keter"
+   ],
+   "do": [],
+   "answers": [],
+   "open": true,
+   "prio": 8
+  },
+  "o_bodysuit": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "bodysuit",
+    "!tutu",
+    "-keter"
+   ],
+   "do": [
+    "smirk"
+   ],
+   "answers": [
+    {
+     "to": "ob_no"
+    },
+    {
+     "to": "ob_two"
+    }
+   ],
+   "open": true,
+   "prio": 7
+  },
+  "ob_no": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "ob_two": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "happy",
+    "trust"
+   ],
+   "answers": []
+  },
+  "o_tutu": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "tutu",
+    "-keter"
+   ],
+   "do": [
+    "happy"
+   ],
+   "answers": [
+    {
+     "to": "ot_spin"
+    },
+    {
+     "to": "ot_armor"
+    }
+   ],
+   "open": true,
+   "prio": 7
+  },
+  "ot_spin": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "happy",
+    "trust"
+   ],
+   "answers": []
+  },
+  "ot_armor": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "o_tights": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "tights",
+    "-keter"
+   ],
+   "do": [
+    "smirk"
+   ],
+   "answers": [
+    {
+     "to": "og_itch"
+    },
+    {
+     "to": "og_warm"
+    }
+   ],
+   "open": true,
+   "prio": 7
+  },
+  "og_itch": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "og_warm": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "o_notights": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "!tights",
+    "pal",
+    "-keter"
+   ],
+   "do": [
+    "smirk"
+   ],
+   "answers": [
+    {
+     "to": "onot_yes"
+    },
+    {
+     "to": "onot_no"
+    }
+   ],
+   "open": true,
+   "prio": 4
+  },
+  "onot_yes": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "tights",
+    "giggle"
+   ],
+   "answers": []
+  },
+  "onot_no": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "o_teddy": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "teddy",
+    "-keter"
+   ],
+   "do": [],
+   "answers": [
+    {
+     "to": "oe_bear"
+    },
+    {
+     "to": "oe_not"
+    },
+    {
+     "to": "oe_guard"
+    }
+   ],
+   "open": true,
+   "prio": 6
+  },
+  "oe_bear": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "oe_not": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "surprised"
+   ],
+   "answers": []
+  },
+  "oe_guard": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "happy"
+   ],
+   "answers": []
+  },
+  "o_pack": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "pack",
+    "!wet",
+    "-keter"
+   ],
+   "do": [
+    "smirk"
+   ],
+   "answers": [
+    {
+     "to": "ok_friend"
+    },
+    {
+     "to": "ok_road"
+    }
+   ],
+   "open": true,
+   "prio": 5
+  },
+  "ok_friend": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "ok_road": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "happy"
+   ],
+   "answers": []
+  },
+  "o_hurt": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "hurt",
+    "-keter"
+   ],
+   "do": [
+    "pat"
+   ],
+   "answers": [],
+   "open": true,
+   "prio": 9
+  },
+  "o_drowsy": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "drowsy",
+    "!evening",
+    "-keter"
+   ],
+   "do": [],
+   "answers": [
+    {
+     "to": "ow_no"
+    },
+    {
+     "to": "ow_eyes"
+    }
+   ],
+   "open": true,
+   "prio": 6
+  },
+  "ow_no": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "ow_eyes": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [],
+   "answers": []
+  },
+  "o_ran": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "+ran",
+    "-ran_told",
+    "-keter"
+   ],
+   "do": [
+    "+ran_told",
+    "smirk"
+   ],
+   "answers": [
+    {
+     "to": "or_sorry"
+    },
+    {
+     "to": "or_loud"
+    }
+   ],
+   "open": true,
+   "prio": 10
+  },
+  "or_sorry": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "happy"
+   ],
+   "answers": []
+  },
+  "or_loud": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "o_rain": {
+   "lines": [
+    "N",
+    "N"
+   ],
+   "if": [
+    "rain",
+    "-keter"
+   ],
+   "do": [],
+   "answers": [],
+   "open": true,
+   "prio": 5
+  },
+  "o_thunder": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "thunder",
+    "-keter"
+   ],
+   "do": [],
+   "answers": [
+    {
+     "to": "oh_brave"
+    },
+    {
+     "to": "oh_near"
+    }
+   ],
+   "open": true,
+   "prio": 8
+  },
+  "oh_brave": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "happy"
+   ],
+   "answers": []
+  },
+  "oh_near": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "happy",
+    "trust"
+   ],
+   "answers": []
+  },
+  "o_two": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "two",
+    "acq",
+    "-keter"
+   ],
+   "do": [
+    "smirk"
+   ],
+   "answers": [],
+   "open": true,
+   "prio": 5
+  },
+  "a_long": {
+   "lines": [
+    "NN"
+   ],
+   "if": [
+    "-keter"
+   ],
+   "do": [],
+   "answers": [],
+   "q": true,
+   "stems": [
+    [
+     "давно",
+     "живеш",
+     "здесь"
+    ],
+    [
+     "here",
+     "lived",
+     "long"
+    ]
+   ]
+  },
+  "a_flower": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "-keter"
+   ],
+   "do": [],
+   "answers": [],
+   "q": true,
+   "stems": [
+    [
+     "вас",
+     "какой",
+     "любим",
+     "сколь",
+     "твой",
+     "тут",
+     "цвето"
+    ],
+    [
+     "favor",
+     "flowe",
+     "here",
+     "many",
+     "which"
+    ]
+   ]
+  },
+  "a_fear": {
+   "lines": [
+    "NN"
+   ],
+   "if": [
+    "acq",
+    "+fight",
+    "-keter"
+   ],
+   "do": [],
+   "answers": [
+    {
+     "to": "a_fear_yes"
+    },
+    {
+     "to": "a_fear_draw"
+    }
+   ],
+   "q": true,
+   "stems": [
+    [
+     "боишь",
+     "даже",
+     "драки",
+     "запых",
+     "нибуд",
+     "после",
+     "той",
+     "хоть",
+     "чего"
+    ],
+    [
+     "after",
+     "anyth",
+     "breat",
+     "even",
+     "fear",
+     "fight",
+     "out",
+     "there",
+     "weren"
+    ]
+   ]
+  },
+  "a_fear_yes": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "happy"
+   ],
+   "answers": []
+  },
+  "a_fear_draw": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "a_dream": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "acq",
+    "-keter"
+   ],
+   "do": [],
+   "answers": [
+    {
+     "to": "a_dream_go"
+    },
+    {
+     "to": "a_dream_salt"
+    }
+   ],
+   "q": true,
+   "stems": [
+    [
+     "все",
+     "забот",
+     "мечта",
+     "сама",
+     "чем"
+    ],
+    [
+     "alway",
+     "busy",
+     "dream",
+     "other",
+     "yours"
+    ]
+   ]
+  },
+  "a_dream_go": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "happy"
+   ],
+   "answers": []
+  },
+  "a_dream_salt": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [],
+   "answers": []
+  },
+  "a_friends": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "-keter"
+   ],
+   "do": [],
+   "answers": [],
+   "q": true,
+   "stems": [
+    [
+     "друзь",
+     "кто",
+     "твои"
+    ],
+    [
+     "frien"
+    ]
+   ]
+  },
+  "a_lullaby": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "+sung",
+    "-keter"
+   ],
+   "do": [
+    "smirk"
+   ],
+   "answers": [
+    {
+     "to": "lull_from"
+    },
+    {
+     "to": "lull_early"
+    },
+    {
+     "to": "lull_blush"
+    }
+   ],
+   "prio": 9,
+   "q": true,
+   "stems": [
+    [
+     "колыб",
+     "пела",
+     "слуша"
+    ],
+    [
+     "liste",
+     "lulla",
+     "sang"
+    ]
+   ]
+  },
+  "lull_from": {
+   "lines": [
+    "NN"
+   ],
+   "if": [],
+   "do": [
+    "happy"
+   ],
+   "answers": []
+  },
+  "lull_early": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "lull_blush": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle",
+    "trust"
+   ],
+   "answers": []
+  },
+  "a_mobile": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "+mobile",
+    "-keter"
+   ],
+   "do": [
+    "smirk"
+   ],
+   "answers": [
+    {
+     "to": "mob_hey"
+    },
+    {
+     "to": "mob_how"
+    },
+    {
+     "to": "mob_like"
+    }
+   ],
+   "prio": 9,
+   "q": true,
+   "stems": [
+    [
+     "крова",
+     "мобил",
+     "спал"
+    ],
+    [
+     "crib",
+     "mobil",
+     "slept"
+    ]
+   ]
+  },
+  "mob_hey": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "mob_how": {
+   "lines": [
+    "NN"
+   ],
+   "if": [],
+   "do": [],
+   "answers": []
+  },
+  "mob_like": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "happy",
+    "trust"
+   ],
+   "answers": []
+  },
+  "a_crib": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "+crib",
+    "!teddy",
+    "-keter"
+   ],
+   "do": [
+    "giggle"
+   ],
+   "answers": [],
+   "prio": 5,
+   "q": true,
+   "stems": [
+    [
+     "борти",
+     "крова",
+     "мален",
+     "ней"
+    ],
+    [
+     "baby",
+     "crib",
+     "rails"
+    ]
+   ]
+  },
+  "a_read": {
+   "lines": [
+    "NN"
+   ],
+   "if": [
+    "+read",
+    "-keter"
+   ],
+   "do": [],
+   "answers": [],
+   "prio": 7,
+   "q": true,
+   "stems": [
+    [
+     "все",
+     "вчера",
+     "закон",
+     "чем",
+     "читал"
+    ],
+    [
+     "all",
+     "did",
+     "end",
+     "read"
+    ]
+   ]
+  },
+  "a_patted": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "+patted",
+    "-keter"
+   ],
+   "do": [
+    "happy"
+   ],
+   "answers": [
+    {
+     "to": "patted_more"
+    },
+    {
+     "to": "patted_shh"
+    }
+   ],
+   "prio": 6,
+   "q": true,
+   "stems": [
+    [
+     "болет",
+     "все",
+     "когда",
+     "магия",
+     "перес",
+     "погла"
+    ],
+    [
+     "every",
+     "head",
+     "hurti",
+     "magic",
+     "patte",
+     "stopp",
+     "when"
+    ]
+   ]
+  },
+  "patted_more": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "pat",
+    "happy"
+   ],
+   "answers": []
+  },
+  "patted_shh": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "a_snack": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "+snack",
+    "-keter"
+   ],
+   "do": [],
+   "answers": [],
+   "prio": 5,
+   "q": true,
+   "stems": [
+    [
+     "был",
+     "надо",
+     "пекла",
+     "сама",
+     "тот",
+     "хлеб"
+    ],
+    [
+     "bake",
+     "bread",
+     "did",
+     "just",
+     "right",
+     "was",
+     "yours"
+    ]
+   ]
+  },
+  "a_golem": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "+fight",
+    "-keter"
+   ],
+   "do": [],
+   "answers": [],
+   "q": true,
+   "stems": [
+    [
+     "голем",
+     "ними",
+     "обиде",
+     "разоб",
+     "раньш"
+    ],
+    [
+     "befor",
+     "dealt",
+     "did",
+     "didn",
+     "golem",
+     "mind",
+     "them"
+    ]
+   ]
+  },
+  "a_nerves": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "pal",
+    "-keter"
+   ],
+   "do": [],
+   "answers": [],
+   "q": true,
+   "stems": [
+    [
+     "вообщ",
+     "всегд",
+     "серди",
+     "споко",
+     "такая"
+    ],
+    [
+     "alway",
+     "angry",
+     "calm",
+     "ever",
+     "get"
+    ]
+   ]
+  },
+  "a_secret": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "close",
+    "-keter"
+   ],
+   "do": [
+    "happy"
+   ],
+   "answers": [
+    {
+     "to": "a_secret_yes"
+    },
+    {
+     "to": "a_secret_lump"
+    }
+   ],
+   "q": true,
+   "stems": [
+    [
+     "давно",
+     "дружи",
+     "расск",
+     "секре",
+     "так",
+     "уже"
+    ],
+    [
+     "been",
+     "frien",
+     "long",
+     "secre",
+     "tell",
+     "will"
+    ]
+   ]
+  },
+  "a_secret_yes": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "happy"
+   ],
+   "answers": []
+  },
+  "a_secret_lump": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "pat"
+   ],
+   "answers": []
+  },
+  "a_tired": {
+   "lines": [
+    "NN"
+   ],
+   "if": [
+    "friend",
+    "-keter"
+   ],
+   "do": [
+    "happy",
+    "trust"
+   ],
+   "answers": [],
+   "q": true,
+   "stems": [
+    [
+     "всех",
+     "забот",
+     "кто",
+     "обо"
+    ],
+    [
+     "care",
+     "every",
+     "take",
+     "takes"
+    ]
+   ]
+  },
+  "a_moon": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "evening",
+    "-keter"
+   ],
+   "do": [],
+   "answers": [],
+   "q": true,
+   "stems": [
+    [
+     "все",
+     "небо",
+     "погля",
+     "там"
+    ],
+    [
+     "glanc",
+     "keep",
+     "sky",
+     "there"
+    ]
+   ]
+  },
+  "how": {
+   "lines": [
+    "N",
+    "N",
+    "N",
+    "N",
+    "N"
+   ],
+   "if": [
+    "-keter"
+   ],
+   "do": [],
+   "answers": [],
+   "rep": true,
+   "q": true,
+   "stems": [
+    [
+     "дела"
+    ],
+    [
+     "thing"
+    ]
+   ]
+  },
+  "joke": {
+   "lines": [
+    "N",
+    "N",
+    "N",
+    "N",
+    "N",
+    "N",
+    "N",
+    "N"
+   ],
+   "if": [
+    "-keter"
+   ],
+   "do": [
+    "giggle"
+   ],
+   "answers": [],
+   "rep": true,
+   "q": true,
+   "stems": [
+    [
+     "рассм"
+    ],
+    [
+     "laugh",
+     "make"
+    ]
+   ]
+  },
+  "tip": {
+   "lines": [
+    "N",
+    "N",
+    "N",
+    "N",
+    "N",
+    "N"
+   ],
+   "if": [
+    "-keter"
+   ],
+   "do": [],
+   "answers": [],
+   "rep": true,
+   "q": true,
+   "stems": [
+    [
+     "нибуд",
+     "подск",
+     "полез"
+    ],
+    [
+     "advic",
+     "any",
+     "usefu"
+    ]
+   ]
+  },
+  "q_travel": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [],
+   "answers": [
+    {},
+    {},
+    {}
+   ],
+   "ask": true
+  },
+  "q_brave": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "acq"
+   ],
+   "do": [],
+   "answers": [
+    {},
+    {},
+    {}
+   ],
+   "ask": true
+  },
+  "q_monster": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [],
+   "answers": [
+    {},
+    {},
+    {}
+   ],
+   "ask": true
+  },
+  "q_sleepy": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [],
+   "answers": [
+    {},
+    {},
+    {}
+   ],
+   "ask": true
+  },
+  "q_power": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "acq"
+   ],
+   "do": [],
+   "answers": [
+    {},
+    {},
+    {}
+   ],
+   "ask": true
+  },
+  "q_sorry": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "pal"
+   ],
+   "do": [],
+   "answers": [
+    {},
+    {},
+    {}
+   ],
+   "ask": true
+  },
+  "q_star": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "pal"
+   ],
+   "do": [],
+   "answers": [
+    {},
+    {},
+    {}
+   ],
+   "ask": true
+  },
+  "q_grown": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "acq"
+   ],
+   "do": [],
+   "answers": [
+    {},
+    {},
+    {}
+   ],
+   "ask": true
+  },
+  "q_robot": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "friend"
+   ],
+   "do": [],
+   "answers": [
+    {},
+    {},
+    {}
+   ],
+   "ask": true
+  },
+  "q_gift": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "friend"
+   ],
+   "do": [],
+   "answers": [
+    {},
+    {},
+    {}
+   ],
+   "ask": true
+  },
+  "morning": {
+   "lines": [
+    "N",
+    "N"
+   ],
+   "if": [],
+   "do": [],
+   "answers": [
+    {
+     "to": "dream_toon",
+     "if": [
+      "dream1"
+     ]
+    },
+    {
+     "to": "dream_sheep",
+     "if": [
+      "dream2"
+     ]
+    },
+    {
+     "to": "dream_music",
+     "if": [
+      "dream3"
+     ]
+    },
+    {
+     "to": "dream_land",
+     "if": [
+      "dream4"
+     ]
+    },
+    {
+     "to": "dream_none",
+     "if": [
+      "dream0"
+     ]
+    },
+    {
+     "to": "dream_forgot"
+    },
+    {
+     "to": "dream_you"
+    }
+   ],
+   "wake": true
+  },
+  "evening_wake": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [],
+   "answers": [
+    {
+     "to": "dream_toon",
+     "if": [
+      "dream1"
+     ]
+    },
+    {
+     "to": "dream_sheep",
+     "if": [
+      "dream2"
+     ]
+    },
+    {
+     "to": "dream_music",
+     "if": [
+      "dream3"
+     ]
+    },
+    {
+     "to": "dream_land",
+     "if": [
+      "dream4"
+     ]
+    },
+    {
+     "to": "dream_none",
+     "if": [
+      "dream0"
+     ]
+    },
+    {
+     "to": "dream_you"
+    }
+   ],
+   "wake": true
+  },
+  "dream_toon": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "happy"
+   ],
+   "answers": []
+  },
+  "dream_sheep": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "dream_music": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "happy"
+   ],
+   "answers": []
+  },
+  "dream_land": {
+   "lines": [
+    "N",
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "happy",
+    "giggle"
+   ],
+   "answers": []
+  },
+  "dream_none": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [],
+   "answers": []
+  },
+  "dream_forgot": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [],
+   "answers": []
+  },
+  "dream_you": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "surprised",
+    "trust"
+   ],
+   "answers": []
+  },
+  "bedtime": {
+   "lines": [
+    "N",
+    "N"
+   ],
+   "if": [],
+   "do": [],
+   "answers": [
+    {
+     "to": "bed_yes"
+    },
+    {
+     "to": "bed_five"
+    },
+    {
+     "to": "bed_no"
+    }
+   ],
+   "wake": true
+  },
+  "bedtime_again": {
+   "lines": [
+    "N",
+    "N"
+   ],
+   "if": [],
+   "do": [],
+   "answers": [
+    {
+     "to": "bed_yes"
+    },
+    {
+     "to": "bed_five2"
+    },
+    {
+     "to": "bed_no"
+    }
+   ],
+   "wake": true
+  },
+  "bed_yes": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "bed_go"
+   ],
+   "answers": []
+  },
+  "bed_five": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "bed_wait"
+   ],
+   "answers": []
+  },
+  "bed_five2": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "bed_wait"
+   ],
+   "answers": []
+  },
+  "bed_no": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "bed_go"
+   ],
+   "answers": []
+  },
+  "k_tease_both": {
+   "lines": [
+    "NSN"
+   ],
+   "if": [],
+   "do": [
+    "+teased",
+    "smirk"
+   ],
+   "answers": [
+    {
+     "to": "k_hi"
+    },
+    {
+     "to": "k_shy"
+    },
+    {
+     "to": "k_blush"
+    }
+   ]
+  },
+  "k_tease_diaper": {
+   "lines": [
+    "NSN"
+   ],
+   "if": [],
+   "do": [
+    "+teased",
+    "smirk"
+   ],
+   "answers": [
+    {
+     "to": "k_hi"
+    },
+    {
+     "to": "k_shy"
+    },
+    {
+     "to": "k_blush"
+    }
+   ]
+  },
+  "k_tease_tights": {
+   "lines": [
+    "NSN"
+   ],
+   "if": [],
+   "do": [
+    "+teased",
+    "smirk"
+   ],
+   "answers": [
+    {
+     "to": "k_hi"
+    },
+    {
+     "to": "k_shy"
+    },
+    {
+     "to": "k_blush"
+    }
+   ]
+  },
+  "k_tease": {
+   "lines": [
+    "NSN"
+   ],
+   "if": [],
+   "do": [
+    "+teased",
+    "smirk"
+   ],
+   "answers": [
+    {
+     "to": "k_hi"
+    },
+    {
+     "to": "k_shy"
+    },
+    {
+     "to": "k_blush"
+    }
+   ]
+  },
+  "k_hi": {
+   "lines": [
+    "NSN"
+   ],
+   "if": [],
+   "do": [
+    "blush_off",
+    "happy",
+    "k_intro"
+   ],
+   "answers": []
+  },
+  "k_shy": {
+   "lines": [
+    "NSN"
+   ],
+   "if": [],
+   "do": [
+    "blush_off",
+    "happy",
+    "k_intro"
+   ],
+   "answers": []
+  },
+  "k_blush": {
+   "lines": [
+    "SSN"
+   ],
+   "if": [],
+   "do": [
+    "blush_off",
+    "happy",
+    "k_intro"
+   ],
+   "answers": []
+  },
+  "tights": {
+   "lines": [
+    "N",
+    "N"
+   ],
+   "if": [],
+   "do": [],
+   "answers": [
+    {
+     "to": "tights_yes"
+    },
+    {
+     "to": "tights_ok",
+     "if": [
+      "!snow"
+     ]
+    },
+    {
+     "to": "tights_snow",
+     "if": [
+      "snow"
+     ]
+    },
+    {
+     "to": "tights_away"
+    }
+   ]
+  },
+  "tights_yes": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "tights_on"
+   ],
+   "answers": []
+  },
+  "tights_ok": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "tights_wait"
+   ],
+   "answers": []
+  },
+  "tights_snow": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [],
+   "answers": [
+    {
+     "to": "tights_yes"
+    },
+    {
+     "to": "tights_away"
+    }
+   ]
+  },
+  "tights_away": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "tights_run"
+   ],
+   "answers": []
+  },
+  "o_marathon": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "+tights_ran",
+    "!tights",
+    "-keter"
+   ],
+   "do": [
+    "smirk"
+   ],
+   "answers": [
+    {
+     "to": "omar_no"
+    },
+    {
+     "to": "og_itch"
+    }
+   ],
+   "open": true,
+   "prio": 8
+  },
+  "omar_no": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "o_sundress": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "sundress",
+    "-keter"
+   ],
+   "do": [
+    "happy"
+   ],
+   "answers": [
+    {
+     "to": "os_yes"
+    },
+    {
+     "to": "os_no"
+    }
+   ],
+   "open": true,
+   "prio": 7
+  },
+  "os_yes": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "os_no": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "cookie"
+   ],
+   "answers": []
+  },
+  "o_overalls": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "overalls",
+    "-keter"
+   ],
+   "do": [
+    "smirk"
+   ],
+   "answers": [
+    {
+     "to": "oo_style"
+    }
+   ],
+   "open": true,
+   "prio": 7
+  },
+  "oo_style": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "o_hat": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "hat",
+    "-keter"
+   ],
+   "do": [
+    "happy"
+   ],
+   "answers": [
+    {
+     "to": "oh_boop"
+    },
+    {
+     "to": "oh_no"
+    }
+   ],
+   "open": true,
+   "prio": 6
+  },
+  "oh_boop": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle",
+    "trust"
+   ],
+   "answers": []
+  },
+  "oh_no": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [],
+   "answers": []
+  },
+  "n_pen": {
+   "lines": [
+    "N",
+    "N"
+   ],
+   "if": [
+    "+pen",
+    "-n_pen",
+    "-keter"
+   ],
+   "do": [
+    "+n_pen",
+    "happy"
+   ],
+   "answers": [
+    {
+     "to": "n_pen_word"
+    },
+    {
+     "to": "n_pen_shoes"
+    },
+    {
+     "to": "n_pen_mine"
+    }
+   ],
+   "prio": 7,
+   "q": true,
+   "stems": [
+    [
+     "манеж",
+     "никог",
+     "поста",
+     "пуска",
+     "сижу",
+     "тут"
+    ],
+    [
+     "let",
+     "nobod",
+     "playp",
+     "set",
+     "sit",
+     "there"
+    ]
+   ]
+  },
+  "n_pen_word": {
+   "lines": [
+    "NN"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "n_pen_shoes": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "trust"
+   ],
+   "answers": []
+  },
+  "n_pen_mine": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "smirk"
+   ],
+   "answers": []
+  },
+  "n_jump": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "+jumper",
+    "-n_jump",
+    "-keter"
+   ],
+   "do": [
+    "+n_jump",
+    "happy"
+   ],
+   "answers": [
+    {
+     "to": "n_jump_moon"
+    },
+    {
+     "to": "n_jump_roof"
+    },
+    {
+     "to": "n_jump_you"
+    }
+   ],
+   "prio": 7,
+   "q": true,
+   "stems": [
+    [
+     "высок",
+     "прыга",
+     "прыгу"
+    ],
+    [
+     "bounc",
+     "high",
+     "was",
+     "went"
+    ]
+   ]
+  },
+  "n_jump_moon": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "n_jump_roof": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "trust"
+   ],
+   "answers": []
+  },
+  "n_jump_you": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "n_rock": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "+rocker",
+    "-n_rock",
+    "-keter"
+   ],
+   "do": [
+    "+n_rock",
+    "happy"
+   ],
+   "answers": [
+    {
+     "to": "n_rock_tune"
+    },
+    {
+     "to": "n_rock_toys"
+    },
+    {
+     "to": "n_rock_test"
+    }
+   ],
+   "prio": 8,
+   "q": true,
+   "stems": [
+    [
+     "капюш",
+     "качал"
+    ],
+    [
+     "hood",
+     "one",
+     "rocke",
+     "was"
+    ]
+   ]
+  },
+  "n_rock_tune": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "n_rock_toys": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "trust"
+   ],
+   "answers": []
+  },
+  "n_rock_test": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "smirk"
+   ],
+   "answers": []
+  },
+  "n_rock_fast": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "+rocker_fast",
+    "-n_rock_fast",
+    "-keter"
+   ],
+   "do": [
+    "+n_rock_fast"
+   ],
+   "answers": [
+    {
+     "to": "n_rock_whee"
+    },
+    {
+     "to": "n_rock_dizzy"
+    }
+   ],
+   "prio": 7,
+   "q": true,
+   "stems": [
+    [
+     "включ",
+     "скоро",
+     "треть"
+    ],
+    [
+     "gear",
+     "third",
+     "turne"
+    ]
+   ]
+  },
+  "n_rock_whee": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle",
+    "cookie"
+   ],
+   "answers": []
+  },
+  "n_rock_dizzy": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "trust"
+   ],
+   "answers": []
+  },
+  "k_rock": {
+   "lines": [
+    "NN"
+   ],
+   "if": [
+    "+rocker",
+    "-k_rock",
+    "keter"
+   ],
+   "do": [
+    "+k_rock",
+    "smirk"
+   ],
+   "answers": [],
+   "prio": 6,
+   "q": true,
+   "stems": [
+    [
+     "качае",
+     "качал",
+     "сама",
+     "устро"
+    ],
+    [
+     "itsel",
+     "rocke",
+     "sways",
+     "work"
+    ]
+   ]
+  },
+  "n_stroll": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "+stroll",
+    "-n_stroll",
+    "-keter"
+   ],
+   "do": [
+    "+n_stroll",
+    "happy"
+   ],
+   "answers": [
+    {
+     "to": "n_stroll_where"
+    },
+    {
+     "to": "n_stroll_driver"
+    },
+    {
+     "to": "n_stroll_test"
+    }
+   ],
+   "prio": 8,
+   "q": true,
+   "stems": [
+    [
+     "коляс",
+     "понра"
+    ],
+    [
+     "liked",
+     "ride",
+     "strol"
+    ]
+   ]
+  },
+  "n_stroll_where": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "n_stroll_driver": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "trust"
+   ],
+   "answers": []
+  },
+  "n_stroll_test": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "smirk"
+   ],
+   "answers": []
+  },
+  "n_stroll_won": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "+stroll_won",
+    "-n_stroll_won",
+    "-keter"
+   ],
+   "do": [
+    "+n_stroll_won"
+   ],
+   "answers": [
+    {
+     "to": "n_stroll_sorry"
+    },
+    {
+     "to": "n_stroll_strong"
+    }
+   ],
+   "prio": 8,
+   "q": true,
+   "stems": [
+    [
+     "засну",
+     "колыб",
+     "твою"
+    ],
+    [
+     "aslee",
+     "didn",
+     "fall",
+     "lulla"
+    ]
+   ]
+  },
+  "n_stroll_sorry": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "trust"
+   ],
+   "answers": []
+  },
+  "n_stroll_strong": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "n_stroll_slept": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "+stroll_slept",
+    "-n_stroll_slept",
+    "-keter"
+   ],
+   "do": [
+    "+n_stroll_slept"
+   ],
+   "answers": [
+    {
+     "to": "n_stroll_dream"
+    },
+    {
+     "to": "n_stroll_blink"
+    }
+   ],
+   "prio": 8,
+   "q": true,
+   "stems": [
+    [
+     "долго",
+     "коляс",
+     "уснул"
+    ],
+    [
+     "aslee",
+     "fell",
+     "long",
+     "strol",
+     "was"
+    ]
+   ]
+  },
+  "n_stroll_dream": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "happy",
+    "cookie"
+   ],
+   "answers": []
+  },
+  "n_stroll_blink": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "smirk"
+   ],
+   "answers": []
+  },
+  "n_push": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "+pushed_friend",
+    "-n_push",
+    "-keter"
+   ],
+   "do": [
+    "+n_push",
+    "happy",
+    "cookie"
+   ],
+   "answers": [],
+   "prio": 7,
+   "q": true,
+   "stems": [
+    [
+     "друга",
+     "катал",
+     "коляс"
+    ],
+    [
+     "frien",
+     "pushe",
+     "strol"
+    ]
+   ]
+  },
+  "k_stroll": {
+   "lines": [
+    "NN"
+   ],
+   "if": [
+    "+stroll",
+    "-k_stroll",
+    "keter"
+   ],
+   "do": [
+    "+k_stroll",
+    "smirk"
+   ],
+   "answers": [],
+   "prio": 6,
+   "q": true,
+   "stems": [
+    [
+     "катал",
+     "коляс"
+    ],
+    [
+     "ride",
+     "strol",
+     "went"
+    ]
+   ]
+  },
+  "n_puddle": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "+puddle",
+    "-n_puddle",
+    "-keter"
+   ],
+   "do": [
+    "+n_puddle",
+    "happy"
+   ],
+   "answers": [
+    {
+     "to": "n_puddle_sorry"
+    },
+    {
+     "to": "n_puddle_you"
+    }
+   ],
+   "prio": 7,
+   "q": true,
+   "stems": [
+    [
+     "лужам",
+     "прыга"
+    ],
+    [
+     "jumpe",
+     "puddl"
+    ]
+   ]
+  },
+  "n_puddle_sorry": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "trust"
+   ],
+   "answers": []
+  },
+  "n_puddle_you": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "n_snowman": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "+snowman",
+    "-n_snowman",
+    "-keter"
+   ],
+   "do": [
+    "+n_snowman",
+    "happy"
+   ],
+   "answers": [
+    {
+     "to": "n_snowman_melt"
+    },
+    {
+     "to": "n_snowman_cold"
+    }
+   ],
+   "prio": 7,
+   "q": true,
+   "stems": [
+    [
+     "слепи",
+     "снего"
+    ],
+    [
+     "built",
+     "snowm"
+    ]
+   ]
+  },
+  "n_snowman_melt": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "trust"
+   ],
+   "answers": []
+  },
+  "n_snowman_cold": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "n_sled": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "+sled_pull",
+    "-n_sled",
+    "-keter"
+   ],
+   "do": [
+    "+n_sled",
+    "happy"
+   ],
+   "answers": [
+    {
+     "to": "n_sled_strong"
+    },
+    {
+     "to": "n_sled_horse"
+    }
+   ],
+   "prio": 7,
+   "q": true,
+   "stems": [
+    [
+     "везла",
+     "санка"
+    ],
+    [
+     "pulle",
+     "sled"
+    ]
+   ]
+  },
+  "n_sled_strong": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "trust"
+   ],
+   "answers": []
+  },
+  "n_sled_horse": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "n_carousel": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "+carousel",
+    "-n_carousel",
+    "-keter"
+   ],
+   "do": [
+    "+n_carousel",
+    "happy"
+   ],
+   "answers": [
+    {
+     "to": "n_carousel_best"
+    },
+    {
+     "to": "n_carousel_dizzy"
+    }
+   ],
+   "prio": 7,
+   "q": true,
+   "stems": [
+    [
+     "карус",
+     "катал"
+    ],
+    [
+     "carou",
+     "rode"
+    ]
+   ]
+  },
+  "n_carousel_best": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "n_carousel_dizzy": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "trust"
+   ],
+   "answers": []
+  },
+  "n_kite": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "+kite",
+    "-n_kite",
+    "-keter"
+   ],
+   "do": [
+    "+n_kite",
+    "happy"
+   ],
+   "answers": [],
+   "prio": 7,
+   "q": true,
+   "stems": [
+    [
+     "выше",
+     "домов",
+     "змей",
+     "летал"
+    ],
+    [
+     "flew",
+     "highe",
+     "house",
+     "kite",
+     "than"
+    ]
+   ]
+  },
+  "k_snowman": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "+snowman",
+    "-k_snowman",
+    "keter"
+   ],
+   "do": [
+    "+k_snowman",
+    "smirk"
+   ],
+   "answers": [],
+   "prio": 6,
+   "q": true,
+   "stems": [
+    [
+     "слепи",
+     "снего"
+    ],
+    [
+     "built",
+     "snowm"
+    ]
+   ]
+  },
+  "k_carousel": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "+carousel",
+    "-k_carousel",
+    "keter"
+   ],
+   "do": [
+    "+k_carousel",
+    "smirk"
+   ],
+   "answers": [],
+   "prio": 6,
+   "q": true,
+   "stems": [
+    [
+     "карус",
+     "катал"
+    ],
+    [
+     "carou",
+     "rode"
+    ]
+   ]
+  },
+  "n_star": {
+   "lines": [
+    "NN"
+   ],
+   "if": [
+    "+jumper_star",
+    "-n_star",
+    "-keter"
+   ],
+   "do": [
+    "+n_star",
+    "happy",
+    "cookie"
+   ],
+   "answers": [],
+   "prio": 8,
+   "q": true,
+   "stems": [
+    [
+     "двадц",
+     "подря",
+     "прыжк",
+     "пять"
+    ],
+    [
+     "bounc",
+     "five",
+     "row",
+     "twent"
+    ]
+   ]
+  },
+  "n_chair": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "+chair",
+    "-n_chair",
+    "-keter"
+   ],
+   "do": [
+    "+n_chair",
+    "happy"
+   ],
+   "answers": [
+    {
+     "to": "n_chair_ok"
+    },
+    {
+     "to": "n_chair_roof"
+    }
+   ],
+   "prio": 6,
+   "q": true,
+   "stems": [
+    [
+     "все",
+     "сам",
+     "столи",
+     "съел"
+    ],
+    [
+     "all",
+     "ate",
+     "mysel",
+     "tray"
+    ]
+   ]
+  },
+  "n_chair_ok": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "trust",
+    "giggle"
+   ],
+   "answers": []
+  },
+  "n_chair_roof": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "n_kasha": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "+semolina",
+    "-n_kasha",
+    "-keter"
+   ],
+   "do": [
+    "+n_kasha"
+   ],
+   "answers": [
+    {
+     "to": "n_kasha_win"
+    },
+    {
+     "to": "n_kasha_hide"
+    }
+   ],
+   "prio": 7,
+   "q": true,
+   "stems": [
+    [
+     "был",
+     "комоч",
+     "манку",
+     "там"
+    ],
+    [
+     "had",
+     "lump",
+     "semol",
+     "there",
+     "was"
+    ]
+   ]
+  },
+  "n_kasha_win": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "happy",
+    "trust"
+   ],
+   "answers": []
+  },
+  "n_kasha_hide": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "n_powder": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "+powder",
+    "-n_powder",
+    "-keter"
+   ],
+   "do": [
+    "+n_powder",
+    "happy"
+   ],
+   "answers": [
+    {
+     "to": "n_powder_self"
+    },
+    {
+     "to": "n_powder_achoo"
+    }
+   ],
+   "prio": 6,
+   "q": true,
+   "stems": [
+    [
+     "зомби",
+     "облак",
+     "потер",
+     "присы"
+    ],
+    [
+     "baby",
+     "cloud",
+     "lost",
+     "powde",
+     "zombi"
+    ]
+   ]
+  },
+  "n_powder_self": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle",
+    "trust"
+   ],
+   "answers": []
+  },
+  "n_powder_achoo": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "n_cream": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "creamy",
+    "-keter"
+   ],
+   "do": [
+    "happy"
+   ],
+   "answers": [
+    {
+     "to": "n_cream_self"
+    },
+    {
+     "to": "n_cream_war"
+    }
+   ],
+   "open": true,
+   "prio": 6
+  },
+  "n_cream_self": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "trust"
+   ],
+   "answers": []
+  },
+  "n_cream_war": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "k_pen": {
+   "lines": [
+    "NN"
+   ],
+   "if": [
+    "+pen",
+    "-k_pen",
+    "keter"
+   ],
+   "do": [
+    "+k_pen",
+    "smirk"
+   ],
+   "answers": [],
+   "prio": 6,
+   "q": true,
+   "stems": [
+    [
+     "был",
+     "манеж",
+     "тесен"
+    ],
+    [
+     "playp",
+     "small",
+     "too",
+     "would"
+    ]
+   ]
+  },
+  "n_hide_won": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "+hide_won",
+    "-n_hide_won",
+    "-keter"
+   ],
+   "do": [
+    "+n_hide_won",
+    "happy"
+   ],
+   "answers": [
+    {
+     "to": "n_hide_near"
+    },
+    {
+     "to": "n_hide_teach"
+    }
+   ],
+   "prio": 8,
+   "q": true,
+   "stems": [
+    [
+     "нашла",
+     "так"
+    ],
+    [
+     "found",
+     "never"
+    ]
+   ]
+  },
+  "n_hide_near": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "n_hide_teach": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "smirk"
+   ],
+   "answers": []
+  },
+  "n_hide_found": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "+hide_found",
+    "-n_hide_found",
+    "-keter"
+   ],
+   "do": [
+    "+n_hide_found",
+    "giggle"
+   ],
+   "answers": [
+    {
+     "to": "n_hide_peek"
+    },
+    {
+     "to": "n_hide_next"
+    }
+   ],
+   "prio": 8,
+   "q": true,
+   "stems": [
+    [
+     "нашла"
+    ],
+    [
+     "did",
+     "find"
+    ]
+   ]
+  },
+  "n_hide_peek": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "smirk"
+   ],
+   "answers": []
+  },
+  "n_hide_next": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "trust"
+   ],
+   "answers": []
+  },
+  "n_swing": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "+swing_push",
+    "-n_swing",
+    "-keter"
+   ],
+   "do": [
+    "+n_swing",
+    "happy"
+   ],
+   "answers": [
+    {
+     "to": "n_swing_sky"
+    },
+    {
+     "to": "n_swing_low"
+    }
+   ],
+   "prio": 7,
+   "q": true,
+   "stems": [
+    [
+     "еще",
+     "раска"
+    ],
+    [
+     "again",
+     "push",
+     "will"
+    ]
+   ]
+  },
+  "n_swing_sky": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "n_swing_low": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "trust"
+   ],
+   "answers": []
+  },
+  "n_slide": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "+slide",
+    "-n_slide",
+    "-keter"
+   ],
+   "do": [
+    "+n_slide",
+    "giggle"
+   ],
+   "answers": [],
+   "prio": 6,
+   "q": true,
+   "stems": [
+    [
+     "горки",
+     "съеха"
+    ],
+    [
+     "down",
+     "slide",
+     "went"
+    ]
+   ]
+  },
+  "n_sand": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "+sand",
+    "-n_sand",
+    "-keter"
+   ],
+   "do": [
+    "+n_sand",
+    "happy",
+    "cookie"
+   ],
+   "answers": [],
+   "prio": 6,
+   "q": true,
+   "stems": [
+    [
+     "кулич",
+     "напек"
+    ],
+    [
+     "baked",
+     "cakes",
+     "sand",
+     "some"
+    ]
+   ]
+  },
+  "n_rattled": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "+rattled",
+    "-n_rattled",
+    "-keter"
+   ],
+   "do": [
+    "+n_rattled",
+    "happy"
+   ],
+   "answers": [
+    {
+     "to": "n_rattled_big"
+    },
+    {
+     "to": "n_rattled_more"
+    }
+   ],
+   "prio": 6,
+   "q": true,
+   "stems": [
+    [
+     "греме",
+     "зачем",
+     "погре"
+    ],
+    [
+     "rattl",
+     "shaki",
+     "were"
+    ]
+   ]
+  },
+  "n_rattled_big": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "smirk"
+   ],
+   "answers": []
+  },
+  "n_rattled_more": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "n_photo": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "+photo",
+    "-n_photo",
+    "-keter"
+   ],
+   "do": [
+    "+n_photo",
+    "giggle"
+   ],
+   "answers": [
+    {
+     "to": "n_photo_where"
+    },
+    {
+     "to": "n_photo_sneeze"
+    }
+   ],
+   "prio": 7,
+   "q": true,
+   "stems": [
+    [
+     "покаж",
+     "телеф"
+    ],
+    [
+     "phone",
+     "show",
+     "will"
+    ]
+   ]
+  },
+  "n_photo_where": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "smirk"
+   ],
+   "answers": []
+  },
+  "n_photo_sneeze": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "k_hide": {
+   "lines": [
+    "NN"
+   ],
+   "if": [
+    "+hide",
+    "-k_hide",
+    "keter"
+   ],
+   "do": [
+    "+k_hide",
+    "smirk"
+   ],
+   "answers": [],
+   "prio": 6,
+   "q": true,
+   "stems": [
+    [
+     "мной",
+     "прятк",
+     "сыгра"
+    ],
+    [
+     "hide",
+     "play",
+     "seek",
+     "will"
+    ]
+   ]
+  },
+  "k_photo": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "+photo",
+    "-k_photo",
+    "keter"
+   ],
+   "do": [
+    "+k_photo",
+    "smirk"
+   ],
+   "answers": [],
+   "prio": 6,
+   "q": true,
+   "stems": [
+    [
+     "альбо",
+     "есть",
+     "тепер"
+    ],
+    [
+     "album",
+     "now"
+    ]
+   ]
+  },
+  "n_drawing": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "+art_hung",
+    "-n_drawing",
+    "-keter"
+   ],
+   "do": [
+    "+n_drawing",
+    "giggle"
+   ],
+   "answers": [
+    {
+     "to": "n_drawing_what"
+    },
+    {
+     "to": "n_drawing_more"
+    }
+   ],
+   "prio": 7,
+   "q": true,
+   "stems": [
+    [
+     "висит",
+     "еще",
+     "рисун"
+    ],
+    [
+     "drawi",
+     "still"
+    ]
+   ]
+  },
+  "n_drawing_what": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "smirk"
+   ],
+   "answers": []
+  },
+  "n_drawing_more": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "n_birthday": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "+birthday",
+    "-n_birthday",
+    "-keter"
+   ],
+   "do": [
+    "+n_birthday",
+    "giggle"
+   ],
+   "answers": [
+    {
+     "to": "n_birthday_cake"
+    },
+    {
+     "to": "n_birthday_next"
+    }
+   ],
+   "prio": 7,
+   "q": true,
+   "stems": [
+    [
+     "день",
+     "откуд",
+     "рожде",
+     "узнал"
+    ],
+    [
+     "birth",
+     "did",
+     "know",
+     "was"
+    ]
+   ]
+  },
+  "n_birthday_cake": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "smirk"
+   ],
+   "answers": []
+  },
+  "n_birthday_next": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "n_teddy": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "+teddy_alive",
+    "-n_teddy",
+    "-keter"
+   ],
+   "do": [
+    "+n_teddy",
+    "surprised"
+   ],
+   "answers": [
+    {
+     "to": "n_teddy_guard"
+    },
+    {
+     "to": "n_teddy_secret"
+    }
+   ],
+   "prio": 7,
+   "q": true,
+   "stems": [
+    [
+     "мишка",
+     "ночью",
+     "ходил",
+     "честн"
+    ],
+    [
+     "hones",
+     "last",
+     "night",
+     "teddy",
+     "walki",
+     "was"
+    ]
+   ]
+  },
+  "n_teddy_guard": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "n_teddy_secret": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "smirk"
+   ],
+   "answers": []
+  },
+  "k_drawing": {
+   "lines": [
+    "NN"
+   ],
+   "if": [
+    "+drawing",
+    "-k_drawing",
+    "keter"
+   ],
+   "do": [
+    "+k_drawing",
+    "smirk"
+   ],
+   "answers": [],
+   "prio": 6,
+   "q": true,
+   "stems": [
+    [
+     "рисов",
+     "умееш"
+    ],
+    [
+     "draw"
+    ]
+   ]
+  },
+  "k_birthday": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "+birthday",
+    "-k_birthday",
+    "keter"
+   ],
+   "do": [
+    "+k_birthday"
+   ],
+   "answers": [
+    {
+     "to": "k_birthday_right"
+    },
+    {
+     "to": "k_birthday_age"
+    }
+   ],
+   "prio": 6,
+   "q": true,
+   "stems": [
+    [
+     "носок",
+     "почем"
+    ],
+    [
+     "sock"
+    ]
+   ]
+  },
+  "k_birthday_right": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "smirk"
+   ],
+   "answers": []
+  },
+  "k_birthday_age": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "smirk"
+   ],
+   "answers": []
+  },
+  "k_teddy": {
+   "lines": [
+    "NN"
+   ],
+   "if": [
+    "+teddy_alive",
+    "-k_teddy",
+    "keter"
+   ],
+   "do": [
+    "+k_teddy",
+    "shine"
+   ],
+   "answers": [],
+   "prio": 6,
+   "q": true,
+   "stems": [
+    [
+     "мишку",
+     "оживи"
+    ],
+    [
+     "bring",
+     "did",
+     "life",
+     "teddy"
+    ]
+   ]
+  },
+  "n_fort": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "+fort",
+    "-n_fort",
+    "-keter"
+   ],
+   "do": [
+    "+n_fort",
+    "happy"
+   ],
+   "answers": [
+    {
+     "to": "n_fort_tea"
+    },
+    {
+     "to": "n_fort_monster"
+    }
+   ],
+   "prio": 7,
+   "q": true,
+   "stems": [
+    [
+     "крепо",
+     "подуш",
+     "постр"
+    ],
+    [
+     "built",
+     "fort",
+     "pillo"
+    ]
+   ]
+  },
+  "n_fort_tea": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "n_fort_monster": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "trust"
+   ],
+   "answers": []
+  },
+  "n_pillow_won": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "+pillow_won",
+    "-n_pillow_won",
+    "-keter"
+   ],
+   "do": [
+    "+n_pillow_won",
+    "happy"
+   ],
+   "answers": [
+    {
+     "to": "n_pillow_let"
+    },
+    {
+     "to": "n_pillow_again"
+    }
+   ],
+   "prio": 7,
+   "q": true,
+   "stems": [
+    [
+     "побед",
+     "подуш"
+    ],
+    [
+     "beat",
+     "pillo"
+    ]
+   ]
+  },
+  "n_pillow_let": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "trust"
+   ],
+   "answers": []
+  },
+  "n_pillow_again": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "n_pillow_lost": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "+pillow_lost",
+    "-n_pillow_lost",
+    "-pillow_won",
+    "-keter"
+   ],
+   "do": [
+    "+n_pillow_lost",
+    "smirk"
+   ],
+   "answers": [],
+   "prio": 7,
+   "q": true,
+   "stems": [
+    [
+     "дереш",
+     "подуш",
+     "так"
+    ],
+    [
+     "good",
+     "pillo"
+    ]
+   ]
+  },
+  "q_dream": {
+   "lines": [
+    "NN"
+   ],
+   "if": [
+    "friend",
+    "+sung",
+    "-dreamland",
+    "-q_dream",
+    "-keter"
+   ],
+   "do": [
+    "+q_dream",
+    "whisper"
+   ],
+   "answers": [
+    {},
+    {}
+   ],
+   "prio": 7,
+   "q": true,
+   "stems": [
+    [
+     "попас",
+     "снов",
+     "стран"
+    ],
+    [
+     "dream",
+     "get"
+    ]
+   ]
+  },
+  "n_dollhouse": {
+   "lines": [
+    "N",
+    "N"
+   ],
+   "if": [
+    "+dolls_together",
+    "-n_dollhouse",
+    "-keter"
+   ],
+   "do": [
+    "+n_dollhouse",
+    "giggle"
+   ],
+   "answers": [],
+   "prio": 7,
+   "q": true,
+   "stems": [
+    [
+     "всегд",
+     "кукла",
+     "плиты",
+     "почем",
+     "твоя"
+    ],
+    [
+     "alway",
+     "doll",
+     "stove"
+    ]
+   ]
+  },
+  "k_dollhouse": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "+dollhouse",
+    "-k_dollhouse",
+    "keter"
+   ],
+   "do": [
+    "+k_dollhouse",
+    "smirk"
+   ],
+   "answers": [],
+   "prio": 6,
+   "q": true,
+   "stems": [
+    [
+     "домик",
+     "есть",
+     "кукла",
+     "кукол",
+     "похож"
+    ],
+    [
+     "doll",
+     "dollh",
+     "like",
+     "looks",
+     "there"
+    ]
+   ]
+  },
+  "n_white": {
+   "lines": [
+    "NN"
+   ],
+   "if": [
+    "+boss_won",
+    "+who",
+    "-n_white",
+    "-keter"
+   ],
+   "do": [
+    "+n_white",
+    "happy",
+    "siblings"
+   ],
+   "answers": [
+    {
+     "to": "white_big"
+    },
+    {
+     "to": "white_wings"
+    },
+    {
+     "to": "white_hi"
+    }
+   ],
+   "prio": 11,
+   "q": true,
+   "stems": [
+    [
+     "белые",
+     "босса",
+     "был",
+     "когда",
+     "кто",
+     "побед",
+     "такие",
+     "тобой"
+    ],
+    [
+     "beat",
+     "boss",
+     "ones",
+     "those",
+     "were",
+     "when",
+     "white"
+    ]
+   ]
+  },
+  "white_big": {
+   "lines": [
+    "NN"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "white_wings": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "white_hi": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "n_white_again": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "+boss_won",
+    "+n_white",
+    "friend",
+    "-keter"
+   ],
+   "do": [
+    "happy",
+    "siblings"
+   ],
+   "answers": [],
+   "rep": true,
+   "prio": 3,
+   "q": true,
+   "stems": [
+    [
+     "брати",
+     "еще",
+     "позов",
+     "раз",
+     "сестр"
+    ],
+    [
+     "again",
+     "broth",
+     "call",
+     "siste"
+    ]
+   ]
+  },
+  "k_white": {
+   "lines": [
+    "NN"
+   ],
+   "if": [
+    "keter",
+    "+boss_won",
+    "-k_white"
+   ],
+   "do": [
+    "+k_white",
+    "smirk",
+    "siblings"
+   ],
+   "answers": [],
+   "prio": 8,
+   "q": true,
+   "stems": [
+    [
+     "белые",
+     "босса",
+     "кто",
+     "прихо",
+     "эти"
+    ],
+    [
+     "boss",
+     "came",
+     "ones",
+     "were",
+     "white"
+    ]
+   ]
+  },
+  "k_name": {
+   "lines": [
+    "NN"
+   ],
+   "if": [
+    "keter",
+    "+k_hello",
+    "-k_name"
+   ],
+   "do": [
+    "+k_name",
+    "keter_name",
+    "smirk"
+   ],
+   "answers": [
+    {
+     "to": "k_name_nice"
+    },
+    {
+     "to": "k_name_luci"
+    }
+   ],
+   "prio": 10,
+   "q": true,
+   "stems": [
+    [
+     "ани",
+     "кетер",
+     "маши",
+     "серье",
+     "сестр"
+    ],
+    [
+     "all",
+     "anyas",
+     "keter",
+     "masha",
+     "serio",
+     "siste"
+    ]
+   ]
+  },
+  "k_name_nice": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "k_name_luci": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "smirk"
+   ],
+   "answers": []
+  },
+  "n_whale": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "+dream_whale",
+    "-n_whale",
+    "-keter"
+   ],
+   "do": [
+    "+n_whale",
+    "happy"
+   ],
+   "answers": [
+    {},
+    {}
+   ],
+   "prio": 7,
+   "q": true,
+   "stems": [
+    [
+     "катал",
+     "ките",
+     "сне"
+    ],
+    [
+     "dream",
+     "rode",
+     "whale"
+    ]
+   ]
+  },
+  "n_dream_toy": {
+   "lines": [
+    "NN"
+   ],
+   "if": [
+    "+dream_toy",
+    "-n_dream_toy",
+    "-keter"
+   ],
+   "do": [
+    "+n_dream_toy",
+    "happy"
+   ],
+   "answers": [],
+   "prio": 7,
+   "q": true,
+   "stems": [
+    [
+     "игруш",
+     "прине",
+     "сна"
+    ],
+    [
+     "back",
+     "broug",
+     "dream",
+     "from",
+     "toy"
+    ]
+   ]
+  },
+  "k_whale": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "+dream_whale",
+    "-k_whale",
+    "keter"
+   ],
+   "do": [
+    "+k_whale",
+    "smirk"
+   ],
+   "answers": [],
+   "prio": 6,
+   "q": true,
+   "stems": [
+    [
+     "знаеш",
+     "кита",
+     "облач"
+    ],
+    [
+     "cloud",
+     "know",
+     "whale"
+    ]
+   ]
+  },
+  "n_dreamland": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "+dreamland",
+    "-n_dreamland",
+    "-keter"
+   ],
+   "do": [
+    "+n_dreamland",
+    "happy"
+   ],
+   "answers": [
+    {
+     "to": "n_dreamland_you"
+    },
+    {
+     "to": "n_dreamland_real"
+    }
+   ],
+   "prio": 7,
+   "q": true,
+   "stems": [
+    [
+     "облач",
+     "остро",
+     "снили",
+     "сунду"
+    ],
+    [
+     "chest",
+     "cloud",
+     "dream",
+     "islan",
+     "littl"
+    ]
+   ]
+  },
+  "n_dreamland_you": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "trust"
+   ],
+   "answers": []
+  },
+  "n_dreamland_real": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "k_pillow": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "+pillow_keter",
+    "-k_pillow",
+    "keter"
+   ],
+   "do": [
+    "+k_pillow",
+    "smirk"
+   ],
+   "answers": [],
+   "prio": 6,
+   "q": true,
+   "stems": [
+    [
+     "дереш",
+     "подуш",
+     "почем"
+    ],
+    [
+     "fight",
+     "pillo",
+     "won"
+    ]
+   ]
+  },
+  "k_dreamland": {
+   "lines": [
+    "NN"
+   ],
+   "if": [
+    "+dreamland",
+    "-k_dreamland",
+    "keter"
+   ],
+   "do": [
+    "+k_dreamland",
+    "smirk"
+   ],
+   "answers": [],
+   "prio": 6,
+   "q": true,
+   "stems": [
+    [
+     "насто",
+     "снов",
+     "стран"
+    ],
+    [
+     "dream",
+     "real"
+    ]
+   ]
+  },
+  "k_fort": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "+fort",
+    "-k_fort",
+    "keter"
+   ],
+   "do": [
+    "+k_fort",
+    "smirk"
+   ],
+   "answers": [],
+   "prio": 6,
+   "q": true,
+   "stems": [
+    [
+     "есть",
+     "крепо",
+     "парол",
+     "печен"
+    ],
+    [
+     "cooki",
+     "fort",
+     "passw"
+    ]
+   ]
+  },
+  "e_classic": {
+   "lines": [
+    "NN"
+   ],
+   "if": [
+    "is_classic",
+    "acq",
+    "-e_classic",
+    "-keter"
+   ],
+   "do": [],
+   "answers": [
+    {
+     "to": "e_classic_yes"
+    },
+    {
+     "to": "hub"
+    }
+   ],
+   "prio": 9,
+   "keep": true,
+   "q": true,
+   "stems": [
+    [
+     "нибуд",
+     "помоч",
+     "чем"
+    ],
+    [
+     "anyth",
+     "help"
+    ]
+   ]
+  },
+  "e_classic_yes": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "+e_classic",
+    "happy"
+   ],
+   "answers": []
+  },
+  "e_classic_wait": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "is_classic",
+    "+e_classic",
+    "-b_classic",
+    "!ready"
+   ],
+   "do": [],
+   "answers": [],
+   "prio": 8,
+   "rep": true,
+   "q": true,
+   "stems": [
+    [
+     "венка",
+     "напом",
+     "нужно"
+    ],
+    [
+     "need",
+     "remin",
+     "wreat"
+    ]
+   ]
+  },
+  "e_classic_done": {
+   "lines": [
+    "NN"
+   ],
+   "if": [
+    "is_classic",
+    "+e_classic",
+    "-b_classic",
+    "ready"
+   ],
+   "do": [
+    "take",
+    "bead",
+    "happy",
+    "trust"
+   ],
+   "answers": [],
+   "prio": 9,
+   "q": true,
+   "stems": [
+    [
+     "венка",
+     "вот",
+     "все",
+     "разны",
+     "три",
+     "цветы"
+    ],
+    [
+     "all",
+     "diffe",
+     "flowe",
+     "here",
+     "three",
+     "wreat"
+    ]
+   ]
+  },
+  "e_sunny": {
+   "lines": [
+    "NN"
+   ],
+   "if": [
+    "is_sunny",
+    "acq",
+    "-e_sunny",
+    "-keter"
+   ],
+   "do": [],
+   "answers": [
+    {
+     "to": "e_sunny_yes"
+    },
+    {
+     "to": "hub"
+    }
+   ],
+   "prio": 9,
+   "keep": true,
+   "q": true,
+   "stems": [
+    [
+     "давай",
+     "дел",
+     "помог",
+     "столь"
+    ],
+    [
+     "help",
+     "much",
+     "shall"
+    ]
+   ]
+  },
+  "e_sunny_yes": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "+e_sunny",
+    "happy"
+   ],
+   "answers": []
+  },
+  "e_sunny_wait": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "is_sunny",
+    "+e_sunny",
+    "-b_sunny",
+    "!ready"
+   ],
+   "do": [],
+   "answers": [],
+   "prio": 8,
+   "rep": true,
+   "q": true,
+   "stems": [
+    [
+     "кого",
+     "напом",
+     "покор"
+    ],
+    [
+     "feedi",
+     "needs",
+     "remin"
+    ]
+   ]
+  },
+  "e_sunny_done": {
+   "lines": [
+    "NN"
+   ],
+   "if": [
+    "is_sunny",
+    "+e_sunny",
+    "-b_sunny",
+    "ready"
+   ],
+   "do": [
+    "take",
+    "bead",
+    "happy",
+    "trust"
+   ],
+   "answers": [],
+   "prio": 9,
+   "q": true,
+   "stems": [
+    [
+     "все",
+     "сыты",
+     "трое"
+    ],
+    [
+     "all",
+     "full",
+     "three"
+    ]
+   ]
+  },
+  "e_sakura": {
+   "lines": [
+    "NN"
+   ],
+   "if": [
+    "is_sakura",
+    "acq",
+    "-e_sakura",
+    "-keter"
+   ],
+   "do": [],
+   "answers": [
+    {
+     "to": "e_sakura_yes"
+    },
+    {
+     "to": "hub"
+    }
+   ],
+   "prio": 9,
+   "keep": true,
+   "q": true,
+   "stems": [
+    [
+     "всегд",
+     "может",
+     "помоч",
+     "строг",
+     "такая"
+    ],
+    [
+     "alway",
+     "help",
+     "stric"
+    ]
+   ]
+  },
+  "e_sakura_yes": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "+e_sakura",
+    "smirk"
+   ],
+   "answers": []
+  },
+  "e_sakura_wait": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "is_sakura",
+    "+e_sakura",
+    "-b_sakura",
+    "!ready"
+   ],
+   "do": [],
+   "answers": [],
+   "prio": 8,
+   "rep": true,
+   "q": true,
+   "stems": [
+    [
+     "задан",
+     "мое",
+     "напом"
+    ],
+    [
+     "assig",
+     "remin"
+    ]
+   ]
+  },
+  "e_sakura_done": {
+   "lines": [
+    "NN"
+   ],
+   "if": [
+    "is_sakura",
+    "+e_sakura",
+    "-b_sakura",
+    "ready"
+   ],
+   "do": [
+    "take",
+    "bead",
+    "happy",
+    "trust"
+   ],
+   "answers": [],
+   "prio": 9,
+   "q": true,
+   "stems": [
+    [
+     "всю",
+     "ночь",
+     "просп",
+     "самог",
+     "утра"
+    ],
+    [
+     "all",
+     "morni",
+     "night",
+     "right",
+     "slept",
+     "throu",
+     "till"
+    ]
+   ]
+  },
+  "e_ginger": {
+   "lines": [
+    "NN"
+   ],
+   "if": [
+    "is_ginger",
+    "acq",
+    "-e_ginger",
+    "-keter"
+   ],
+   "do": [],
+   "answers": [
+    {
+     "to": "e_ginger_yes"
+    },
+    {
+     "to": "hub"
+    }
+   ],
+   "prio": 9,
+   "keep": true,
+   "q": true,
+   "stems": [
+    [
+     "задум",
+     "помоч",
+     "такая",
+     "чего"
+    ],
+    [
+     "hand",
+     "need",
+     "thoug"
+    ]
+   ]
+  },
+  "e_ginger_yes": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "+e_ginger",
+    "giggle"
+   ],
+   "answers": []
+  },
+  "e_ginger_wait": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "is_ginger",
+    "+e_ginger",
+    "-b_ginger",
+    "!ready"
+   ],
+   "do": [],
+   "answers": [],
+   "prio": 8,
+   "rep": true,
+   "q": true,
+   "stems": [
+    [
+     "выигр",
+     "напом",
+     "нужно"
+    ],
+    [
+     "remin",
+     "win"
+    ]
+   ]
+  },
+  "e_ginger_done": {
+   "lines": [
+    "NN"
+   ],
+   "if": [
+    "is_ginger",
+    "+e_ginger",
+    "-b_ginger",
+    "ready"
+   ],
+   "do": [
+    "take",
+    "bead",
+    "giggle",
+    "trust"
+   ],
+   "answers": [],
+   "prio": 9,
+   "q": true,
+   "stems": [
+    [
+     "побед",
+     "честн"
+    ],
+    [
+     "fair",
+     "squar",
+     "won"
+    ]
+   ]
+  },
+  "e_chestnut": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "is_chestnut",
+    "acq",
+    "-b_chestnut",
+    "-keter"
+   ],
+   "do": [],
+   "answers": [
+    {
+     "to": "e_chestnut_one"
+    },
+    {
+     "to": "hub"
+    }
+   ],
+   "prio": 9,
+   "rep": true,
+   "q": true,
+   "stems": [
+    [
+     "все",
+     "пишеш",
+     "помоч"
+    ],
+    [
+     "alway",
+     "help",
+     "writi"
+    ]
+   ]
+  },
+  "e_chestnut_one": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "+e_chestnut"
+   ],
+   "answers": [
+    {
+     "to": "e_chestnut_no1"
+    },
+    {
+     "to": "e_chestnut_two"
+    },
+    {
+     "to": "e_chestnut_no1"
+    }
+   ]
+  },
+  "e_chestnut_no1": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [],
+   "answers": [
+    {
+     "to": "e_chestnut_one"
+    }
+   ]
+  },
+  "e_chestnut_two": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [],
+   "answers": [
+    {
+     "to": "e_chestnut_no2"
+    },
+    {
+     "to": "e_chestnut_no2"
+    },
+    {
+     "to": "e_chestnut_three"
+    }
+   ]
+  },
+  "e_chestnut_no2": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [],
+   "answers": [
+    {
+     "to": "e_chestnut_two"
+    }
+   ]
+  },
+  "e_chestnut_three": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [],
+   "answers": [
+    {
+     "to": "e_chestnut_done"
+    },
+    {
+     "to": "e_chestnut_no3"
+    },
+    {
+     "to": "e_chestnut_no3"
+    }
+   ]
+  },
+  "e_chestnut_no3": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [],
+   "answers": [
+    {
+     "to": "e_chestnut_three"
+    }
+   ]
+  },
+  "e_chestnut_done": {
+   "lines": [
+    "NN"
+   ],
+   "if": [],
+   "do": [
+    "bead",
+    "happy",
+    "trust"
+   ],
+   "answers": []
+  },
+  "e_maid": {
+   "lines": [
+    "NN"
+   ],
+   "if": [
+    "is_maid",
+    "acq",
+    "-e_maid",
+    "-keter"
+   ],
+   "do": [],
+   "answers": [
+    {
+     "to": "e_maid_yes"
+    },
+    {
+     "to": "hub"
+    }
+   ],
+   "prio": 9,
+   "keep": true,
+   "q": true,
+   "stems": [
+    [
+     "ищешь",
+     "помоч"
+    ],
+    [
+     "help",
+     "looki",
+     "somet"
+    ]
+   ]
+  },
+  "e_maid_yes": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "+e_maid",
+    "happy"
+   ],
+   "answers": []
+  },
+  "e_maid_wait": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "is_maid",
+    "+e_maid",
+    "-b_maid",
+    "!ready"
+   ],
+   "do": [],
+   "answers": [],
+   "prio": 8,
+   "rep": true,
+   "q": true,
+   "stems": [
+    [
+     "где",
+     "искат",
+     "напом",
+     "пугов"
+    ],
+    [
+     "butto",
+     "look",
+     "remin",
+     "shoul",
+     "where"
+    ]
+   ]
+  },
+  "e_maid_done": {
+   "lines": [
+    "NN"
+   ],
+   "if": [
+    "is_maid",
+    "+e_maid",
+    "-b_maid",
+    "ready"
+   ],
+   "do": [
+    "take",
+    "bead",
+    "shine",
+    "trust"
+   ],
+   "answers": [],
+   "prio": 9,
+   "q": true,
+   "stems": [
+    [
+     "вот",
+     "зайчи",
+     "пугов",
+     "твоя"
+    ],
+    [
+     "bunny",
+     "butto",
+     "here"
+    ]
+   ]
+  },
+  "e_scholar": {
+   "lines": [
+    "NN"
+   ],
+   "if": [
+    "is_scholar",
+    "acq",
+    "-e_scholar",
+    "-keter"
+   ],
+   "do": [],
+   "answers": [
+    {
+     "to": "e_scholar_yes"
+    },
+    {
+     "to": "hub"
+    }
+   ],
+   "prio": 9,
+   "keep": true,
+   "q": true,
+   "stems": [
+    [
+     "думае",
+     "может",
+     "помог",
+     "чем"
+    ],
+    [
+     "about",
+     "help",
+     "maybe",
+     "think"
+    ]
+   ]
+  },
+  "e_scholar_yes": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "+e_scholar",
+    "happy"
+   ],
+   "answers": []
+  },
+  "e_scholar_wait": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "is_scholar",
+    "+e_scholar",
+    "-b_scholar",
+    "!ready"
+   ],
+   "do": [],
+   "answers": [],
+   "prio": 8,
+   "rep": true,
+   "q": true,
+   "stems": [
+    [
+     "звезд",
+     "напом",
+     "счита"
+    ],
+    [
+     "count",
+     "remin",
+     "stars"
+    ]
+   ]
+  },
+  "e_scholar_done": {
+   "lines": [
+    "NN"
+   ],
+   "if": [
+    "is_scholar",
+    "+e_scholar",
+    "-b_scholar",
+    "ready"
+   ],
+   "do": [
+    "take",
+    "bead",
+    "happy",
+    "trust"
+   ],
+   "answers": [],
+   "prio": 9,
+   "q": true,
+   "stems": [
+    [
+     "ровно",
+     "семь"
+    ],
+    [
+     "exact",
+     "seven",
+     "there"
+    ]
+   ]
+  },
+  "e_moon": {
+   "lines": [
+    "NN"
+   ],
+   "if": [
+    "is_moon",
+    "acq",
+    "-e_moon",
+    "-keter"
+   ],
+   "do": [],
+   "answers": [
+    {
+     "to": "e_moon_yes"
+    },
+    {
+     "to": "hub"
+    }
+   ],
+   "prio": 9,
+   "keep": true,
+   "q": true,
+   "stems": [
+    [
+     "груст",
+     "можно",
+     "помог"
+    ],
+    [
+     "help",
+     "may",
+     "sad"
+    ]
+   ]
+  },
+  "e_moon_yes": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "+e_moon",
+    "happy"
+   ],
+   "answers": []
+  },
+  "e_moon_wait": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "is_moon",
+    "+e_moon",
+    "-b_moon",
+    "!ready"
+   ],
+   "do": [],
+   "answers": [],
+   "prio": 8,
+   "rep": true,
+   "q": true,
+   "stems": [
+    [
+     "напом",
+     "прине"
+    ],
+    [
+     "bring",
+     "remin",
+     "shoul"
+    ]
+   ]
+  },
+  "e_moon_done": {
+   "lines": [
+    "NN"
+   ],
+   "if": [
+    "is_moon",
+    "+e_moon",
+    "-b_moon",
+    "ready"
+   ],
+   "do": [
+    "take",
+    "bead",
+    "shine",
+    "trust"
+   ],
+   "answers": [],
+   "prio": 9,
+   "q": true,
+   "stems": [
+    [
+     "вот",
+     "звезд",
+     "присн",
+     "тепер"
+    ],
+    [
+     "dream",
+     "here",
+     "now",
+     "star",
+     "too"
+    ]
+   ]
+  },
+  "e_honey": {
+   "lines": [
+    "NN"
+   ],
+   "if": [
+    "is_honey",
+    "acq",
+    "-e_honey",
+    "-keter"
+   ],
+   "do": [],
+   "answers": [
+    {
+     "to": "e_honey_yes"
+    },
+    {
+     "to": "hub"
+    }
+   ],
+   "prio": 9,
+   "keep": true,
+   "q": true,
+   "stems": [
+    [
+     "какие",
+     "планы",
+     "помог",
+     "сегод"
+    ],
+    [
+     "help",
+     "plan",
+     "today"
+    ]
+   ]
+  },
+  "e_honey_yes": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "+e_honey",
+    "giggle"
+   ],
+   "answers": []
+  },
+  "e_honey_wait": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "is_honey",
+    "+e_honey",
+    "-b_honey",
+    "!ready"
+   ],
+   "do": [],
+   "answers": [],
+   "prio": 8,
+   "rep": true,
+   "q": true,
+   "stems": [
+    [
+     "напом",
+     "посад"
+    ],
+    [
+     "plant",
+     "remin",
+     "shoul"
+    ]
+   ]
+  },
+  "e_honey_done": {
+   "lines": [
+    "NN"
+   ],
+   "if": [
+    "is_honey",
+    "+e_honey",
+    "-b_honey",
+    "ready"
+   ],
+   "do": [
+    "take",
+    "bead",
+    "giggle",
+    "trust"
+   ],
+   "answers": [],
+   "prio": 9,
+   "q": true,
+   "stems": [
+    [
+     "жител",
+     "посаж",
+     "пять",
+     "царст"
+    ],
+    [
+     "five",
+     "kingd",
+     "plant",
+     "subje"
+    ]
+   ]
+  },
+  "e_call": {
+   "lines": [
+    "N",
+    "N"
+   ],
+   "if": [
+    "beads",
+    "-sisters",
+    "-keter"
+   ],
+   "do": [
+    "sister"
+   ],
+   "answers": [],
+   "prio": 4,
+   "rep": true,
+   "q": true,
+   "stems": [
+    [
+     "гости",
+     "можно",
+     "позва",
+     "сестр",
+     "твою"
+    ],
+    [
+     "could",
+     "invit",
+     "one",
+     "over",
+     "siste"
+    ]
+   ]
+  },
+  "e_home": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "visitor",
+    "given",
+    "-keter"
+   ],
+   "do": [],
+   "answers": [
+    {
+     "to": "e_home_stay"
+    },
+    {
+     "to": "e_home_go"
+    }
+   ],
+   "prio": 3,
+   "rep": true,
+   "q": true,
+   "stems": [
+    [
+     "домой",
+     "навер",
+     "пора"
+    ],
+    [
+     "don",
+     "get",
+     "home",
+     "need",
+     "proba"
+    ]
+   ]
+  },
+  "e_home_stay": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "happy"
+   ],
+   "answers": []
+  },
+  "e_home_go": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "home"
+   ],
+   "answers": []
+  },
+  "e_lost": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "beads",
+    "!bracelet"
+   ],
+   "do": [
+    "bracelet"
+   ],
+   "answers": [],
+   "prio": 5,
+   "rep": true,
+   "q": true,
+   "stems": [
+    [
+     "брасл",
+     "потер"
+    ],
+    [
+     "brace",
+     "lost"
+    ]
+   ]
+  },
+  "e_sisters": {
+   "lines": [
+    "NN"
+   ],
+   "if": [
+    "+sisters",
+    "-secret",
+    "-keter"
+   ],
+   "do": [
+    "keter"
+   ],
+   "answers": [],
+   "prio": 9,
+   "rep": true,
+   "q": true,
+   "stems": [
+    [
+     "бусин",
+     "вмест",
+     "все",
+     "девят",
+     "конца",
+     "нет",
+     "песен",
+     "поют"
+    ],
+    [
+     "all",
+     "beads",
+     "but",
+     "endin",
+     "nine",
+     "sing",
+     "song",
+     "toget"
+    ]
+   ]
+  },
+  "k_secret": {
+   "lines": [
+    "NN"
+   ],
+   "if": [
+    "keter",
+    "+sisters",
+    "-secret"
+   ],
+   "do": [],
+   "answers": [
+    {
+     "to": "k_secret_why"
+    },
+    {
+     "to": "k_secret_song"
+    }
+   ],
+   "prio": 9,
+   "keep": true,
+   "q": true,
+   "stems": [
+    [
+     "бусин",
+     "девят",
+     "конча",
+     "обрыв",
+     "песен",
+     "поют",
+     "чем"
+    ],
+    [
+     "beads",
+     "break",
+     "end",
+     "nine",
+     "off",
+     "sing",
+     "song",
+     "then"
+    ]
+   ]
+  },
+  "k_secret_why": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [],
+   "answers": [
+    {
+     "to": "k_secret_song"
+    }
+   ]
+  },
+  "k_secret_song": {
+   "lines": [
+    "NNN"
+   ],
+   "if": [],
+   "do": [],
+   "answers": [
+    {
+     "to": "k_secret_ten"
+    }
+   ]
+  },
+  "k_secret_ten": {
+   "lines": [
+    "NN"
+   ],
+   "if": [],
+   "do": [
+    "bead",
+    "+secret",
+    "shine",
+    "trust"
+   ],
+   "answers": [
+    {
+     "to": "k_secret_sock",
+     "if": [
+      "sock"
+     ]
+    },
+    {
+     "to": "k_secret_end"
+    }
+   ]
+  },
+  "k_secret_sock": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "k_secret_end": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "smirk"
+   ],
+   "answers": []
+  },
+  "n_secret": {
+   "lines": [
+    "NN"
+   ],
+   "if": [
+    "+secret",
+    "-n_secret",
+    "-keter"
+   ],
+   "do": [
+    "+n_secret",
+    "happy",
+    "trust"
+   ],
+   "answers": [],
+   "prio": 8,
+   "q": true,
+   "stems": [
+    [
+     "ваша",
+     "знаю",
+     "конча",
+     "песен",
+     "чем"
+    ],
+    [
+     "ends",
+     "know",
+     "song"
+    ]
+   ]
+  },
+  "y_snowman": {
+   "lines": [
+    "N",
+    "N"
+   ],
+   "if": [
+    "y_snowman",
+    "acq",
+    "-keter"
+   ],
+   "do": [
+    "happy"
+   ],
+   "answers": [
+    {
+     "to": "y_snowman_1"
+    },
+    {
+     "to": "y_snowman_2"
+    }
+   ],
+   "open": true,
+   "prio": 8
+  },
+  "y_snowman_1": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "trust"
+   ],
+   "answers": []
+  },
+  "y_snowman_2": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "y_pillow_won": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "y_pillow_won",
+    "acq",
+    "-keter"
+   ],
+   "do": [
+    "happy"
+   ],
+   "answers": [
+    {
+     "to": "y_pillow_won_1"
+    },
+    {
+     "to": "y_pillow_won_2"
+    }
+   ],
+   "open": true,
+   "prio": 8
+  },
+  "y_pillow_won_1": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "trust"
+   ],
+   "answers": []
+  },
+  "y_pillow_won_2": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "y_pillow_lost": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "y_pillow_lost",
+    "!y_pillow_won",
+    "acq",
+    "-keter"
+   ],
+   "do": [
+    "happy"
+   ],
+   "answers": [
+    {
+     "to": "y_pillow_lost_1"
+    },
+    {
+     "to": "y_pillow_lost_2"
+    }
+   ],
+   "open": true,
+   "prio": 8
+  },
+  "y_pillow_lost_1": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "trust"
+   ],
+   "answers": []
+  },
+  "y_pillow_lost_2": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "y_hide_won": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "y_hide_won",
+    "acq",
+    "-keter"
+   ],
+   "do": [
+    "happy"
+   ],
+   "answers": [
+    {
+     "to": "y_hide_won_1"
+    },
+    {
+     "to": "y_hide_won_2"
+    }
+   ],
+   "open": true,
+   "prio": 8
+  },
+  "y_hide_won_1": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "trust"
+   ],
+   "answers": []
+  },
+  "y_hide_won_2": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "y_hide_found": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "y_hide_found",
+    "!y_hide_won",
+    "acq",
+    "-keter"
+   ],
+   "do": [
+    "happy"
+   ],
+   "answers": [
+    {
+     "to": "y_hide_found_1"
+    },
+    {
+     "to": "y_hide_found_2"
+    }
+   ],
+   "open": true,
+   "prio": 8
+  },
+  "y_hide_found_1": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "trust"
+   ],
+   "answers": []
+  },
+  "y_hide_found_2": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "y_dream": {
+   "lines": [
+    "N",
+    "N"
+   ],
+   "if": [
+    "y_dreamland",
+    "acq",
+    "-keter"
+   ],
+   "do": [
+    "happy"
+   ],
+   "answers": [
+    {
+     "to": "y_dream_1"
+    },
+    {
+     "to": "y_dream_2"
+    }
+   ],
+   "open": true,
+   "prio": 8
+  },
+  "y_dream_1": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "trust"
+   ],
+   "answers": []
+  },
+  "y_dream_2": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "y_whale": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "y_dream_whale",
+    "acq",
+    "-keter"
+   ],
+   "do": [
+    "happy"
+   ],
+   "answers": [
+    {
+     "to": "y_whale_1"
+    },
+    {
+     "to": "y_whale_2"
+    }
+   ],
+   "open": true,
+   "prio": 9
+  },
+  "y_whale_1": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "trust"
+   ],
+   "answers": []
+  },
+  "y_whale_2": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "y_fort": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "y_fort",
+    "acq",
+    "-keter"
+   ],
+   "do": [
+    "happy"
+   ],
+   "answers": [
+    {
+     "to": "y_fort_1"
+    },
+    {
+     "to": "y_fort_2"
+    }
+   ],
+   "open": true,
+   "prio": 8
+  },
+  "y_fort_1": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "trust"
+   ],
+   "answers": []
+  },
+  "y_fort_2": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "y_kite": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "y_kite",
+    "acq",
+    "-keter"
+   ],
+   "do": [
+    "happy"
+   ],
+   "answers": [
+    {
+     "to": "y_kite_1"
+    },
+    {
+     "to": "y_kite_2"
+    }
+   ],
+   "open": true,
+   "prio": 7
+  },
+  "y_kite_1": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "trust"
+   ],
+   "answers": []
+  },
+  "y_kite_2": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "y_sled": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "y_sled",
+    "acq",
+    "-keter"
+   ],
+   "do": [
+    "happy"
+   ],
+   "answers": [
+    {
+     "to": "y_sled_1"
+    },
+    {
+     "to": "y_sled_2"
+    }
+   ],
+   "open": true,
+   "prio": 7
+  },
+  "y_sled_1": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "trust"
+   ],
+   "answers": []
+  },
+  "y_sled_2": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "y_puddle": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "y_puddle",
+    "acq",
+    "-keter"
+   ],
+   "do": [
+    "happy"
+   ],
+   "answers": [
+    {
+     "to": "y_puddle_1"
+    },
+    {
+     "to": "y_puddle_2"
+    }
+   ],
+   "open": true,
+   "prio": 7
+  },
+  "y_puddle_1": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "trust"
+   ],
+   "answers": []
+  },
+  "y_puddle_2": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "y_carousel": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "y_carousel",
+    "acq",
+    "-keter"
+   ],
+   "do": [
+    "happy"
+   ],
+   "answers": [
+    {
+     "to": "y_carousel_1"
+    },
+    {
+     "to": "y_carousel_2"
+    }
+   ],
+   "open": true,
+   "prio": 7
+  },
+  "y_carousel_1": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "trust"
+   ],
+   "answers": []
+  },
+  "y_carousel_2": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "y_drawing": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "y_drawing",
+    "acq",
+    "-keter"
+   ],
+   "do": [
+    "happy"
+   ],
+   "answers": [
+    {
+     "to": "y_drawing_1"
+    },
+    {
+     "to": "y_drawing_2"
+    }
+   ],
+   "open": true,
+   "prio": 7
+  },
+  "y_drawing_1": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "trust"
+   ],
+   "answers": []
+  },
+  "y_drawing_2": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "y_stroll": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "y_stroll",
+    "acq",
+    "-keter"
+   ],
+   "do": [
+    "happy"
+   ],
+   "answers": [
+    {
+     "to": "y_stroll_1"
+    },
+    {
+     "to": "y_stroll_2"
+    }
+   ],
+   "open": true,
+   "prio": 7
+  },
+  "y_stroll_1": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "trust"
+   ],
+   "answers": []
+  },
+  "y_stroll_2": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "y_dolls": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "y_dollhouse",
+    "acq",
+    "-keter"
+   ],
+   "do": [
+    "happy"
+   ],
+   "answers": [
+    {
+     "to": "y_dolls_1"
+    },
+    {
+     "to": "y_dolls_2"
+    }
+   ],
+   "open": true,
+   "prio": 7
+  },
+  "y_dolls_1": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "trust"
+   ],
+   "answers": []
+  },
+  "y_dolls_2": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "y_swing": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "y_swing",
+    "acq",
+    "-keter"
+   ],
+   "do": [
+    "happy"
+   ],
+   "answers": [
+    {
+     "to": "y_swing_1"
+    },
+    {
+     "to": "y_swing_2"
+    }
+   ],
+   "open": true,
+   "prio": 7
+  },
+  "y_swing_1": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "trust"
+   ],
+   "answers": []
+  },
+  "y_swing_2": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "y_walk": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "y_walk",
+    "acq",
+    "-keter"
+   ],
+   "do": [
+    "happy"
+   ],
+   "answers": [
+    {
+     "to": "y_walk_1"
+    },
+    {
+     "to": "y_walk_2"
+    }
+   ],
+   "open": true,
+   "prio": 7
+  },
+  "y_walk_1": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "trust"
+   ],
+   "answers": []
+  },
+  "y_walk_2": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "y_breakfast": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "y_breakfast",
+    "acq",
+    "-keter"
+   ],
+   "do": [
+    "happy"
+   ],
+   "answers": [
+    {
+     "to": "y_breakfast_1"
+    },
+    {
+     "to": "y_breakfast_2"
+    }
+   ],
+   "open": true,
+   "prio": 5
+  },
+  "y_breakfast_1": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "trust"
+   ],
+   "answers": []
+  },
+  "y_breakfast_2": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
+  "play_classic": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "is_classic",
+    "acq",
+    "-keter"
+   ],
+   "do": [
+    "smirk"
+   ],
+   "answers": [],
+   "prio": 3,
+   "q": true,
+   "stems": [
+    [
+     "играе"
+    ],
+    [
+     "play"
+    ]
+   ]
+  },
+  "play_sunny": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "is_sunny",
+    "acq",
+    "-keter"
+   ],
+   "do": [
+    "smirk"
+   ],
+   "answers": [],
+   "prio": 3,
+   "q": true,
+   "stems": [
+    [
+     "играе"
+    ],
+    [
+     "play"
+    ]
+   ]
+  },
+  "play_sakura": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "is_sakura",
+    "acq",
+    "-keter"
+   ],
+   "do": [
+    "smirk"
+   ],
+   "answers": [],
+   "prio": 3,
+   "q": true,
+   "stems": [
+    [
+     "играе"
+    ],
+    [
+     "play"
+    ]
+   ]
+  },
+  "play_ginger": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "is_ginger",
+    "acq",
+    "-keter"
+   ],
+   "do": [
+    "smirk"
+   ],
+   "answers": [],
+   "prio": 3,
+   "q": true,
+   "stems": [
+    [
+     "играе"
+    ],
+    [
+     "play"
+    ]
+   ]
+  },
+  "play_chestnut": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "is_chestnut",
+    "acq",
+    "-keter"
+   ],
+   "do": [
+    "smirk"
+   ],
+   "answers": [],
+   "prio": 3,
+   "q": true,
+   "stems": [
+    [
+     "играе"
+    ],
+    [
+     "play"
+    ]
+   ]
+  },
+  "play_maid": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "is_maid",
+    "acq",
+    "-keter"
+   ],
+   "do": [
+    "smirk"
+   ],
+   "answers": [],
+   "prio": 3,
+   "q": true,
+   "stems": [
+    [
+     "играе"
+    ],
+    [
+     "play"
+    ]
+   ]
+  },
+  "play_scholar": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "is_scholar",
+    "acq",
+    "-keter"
+   ],
+   "do": [
+    "smirk"
+   ],
+   "answers": [],
+   "prio": 3,
+   "q": true,
+   "stems": [
+    [
+     "играе"
+    ],
+    [
+     "play"
+    ]
+   ]
+  },
+  "play_moon": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "is_moon",
+    "acq",
+    "-keter"
+   ],
+   "do": [
+    "smirk"
+   ],
+   "answers": [],
+   "prio": 3,
+   "q": true,
+   "stems": [
+    [
+     "играе"
+    ],
+    [
+     "play"
+    ]
+   ]
+  },
+  "play_honey": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "is_honey",
+    "acq",
+    "-keter"
+   ],
+   "do": [
+    "smirk"
+   ],
+   "answers": [],
+   "prio": 3,
+   "q": true,
+   "stems": [
+    [
+     "играе"
+    ],
+    [
+     "play"
+    ]
+   ]
+  },
+  "n_breakfast": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "+breakfast",
+    "-n_breakfast",
+    "-keter"
+   ],
+   "do": [
+    "+n_breakfast",
+    "happy"
+   ],
+   "answers": [],
+   "prio": 5,
+   "q": true,
+   "stems": [
+    [
+     "готов",
+     "каждо",
+     "утро"
+    ],
+    [
+     "cook",
+     "every",
+     "morni"
+    ]
+   ]
+  },
+  "m_bored": {
+   "lines": [
+    "N",
+    "N"
+   ],
+   "if": [
+    "mood_bored",
+    "acq",
+    "-keter"
+   ],
+   "do": [
+    "giggle"
+   ],
+   "answers": [],
+   "prio": 7,
+   "rep": true,
+   "q": true,
+   "stems": [
+    [
+     "скучн"
+    ],
+    [
+     "bored"
+    ]
+   ]
+  },
+  "m_played": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "mood_played",
+    "acq",
+    "-keter"
+   ],
+   "do": [
+    "happy"
+   ],
+   "answers": [],
+   "prio": 6,
+   "q": true,
+   "stems": [
+    [
+     "было",
+     "весел",
+     "сегод",
+     "так"
+    ],
+    [
+     "fun",
+     "much",
+     "today",
+     "was"
+    ]
+   ]
+  },
+  "m_sleepy": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "mood_sleepy",
+    "acq",
+    "-keter"
+   ],
+   "do": [
+    "smirk"
+   ],
+   "answers": [],
+   "prio": 6,
+   "rep": true,
+   "q": true,
+   "stems": [
+    [
+     "совсе",
+     "сонны"
+    ],
+    [
+     "all",
+     "not",
+     "sleep"
+    ]
+   ]
+  },
+  "m_rested": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "mood_rested",
+    "acq",
+    "-keter"
+   ],
+   "do": [
+    "happy"
+   ],
+   "answers": [],
+   "prio": 3,
+   "q": true,
+   "stems": [
+    [
+     "выспа"
+    ],
+    [
+     "slept",
+     "well"
+    ]
+   ]
+  },
+  "sw_wrap": {
+   "lines": [
+    "N",
+    "N"
+   ],
+   "if": [
+    "pal",
+    "!swaddled",
+    "-keter"
+   ],
+   "do": [
+    "giggle",
+    "swaddle"
+   ],
+   "answers": [],
+   "prio": 4,
+   "rep": true,
+   "q": true,
+   "stems": [
+    [
+     "пелен",
+     "укута"
+    ],
+    [
+     "bundl",
+     "swadd",
+     "will"
+    ]
+   ]
+  },
+  "sw_bow": {
+   "lines": [
+    "N",
+    "N"
+   ],
+   "if": [
+    "pal",
+    "swaddled",
+    "!carried",
+    "-keter"
+   ],
+   "do": [
+    "giggle",
+    "swaddle"
+   ],
+   "answers": [],
+   "prio": 8,
+   "rep": true,
+   "q": true,
+   "stems": [
+    [
+     "банти",
+     "повяж",
+     "ручки"
+    ],
+    [
+     "bow",
+     "pick",
+     "tie",
+     "will"
+    ]
+   ]
+  },
+  "sw_comfy": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [],
+   "answers": [
+    {
+     "to": "sw_fine"
+    },
+    {
+     "to": "sw_tight"
+    },
+    {
+     "to": "sw_long"
+    }
+   ]
+  },
+  "sw_fine": {
+   "lines": [
+    "N",
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "happy",
+    "carry_rock"
+   ],
+   "answers": []
+  },
+  "sw_tight": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle",
+    "carry_rock"
+   ],
+   "answers": []
+  },
+  "sw_long": {
+   "lines": [
+    "N",
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "happy",
+    "carry_long"
+   ],
+   "answers": []
+  },
+  "sw_more": {
+   "lines": [
+    "N",
+    "N"
+   ],
+   "if": [
+    "carried"
+   ],
+   "do": [
+    "happy",
+    "carry_long"
+   ],
+   "answers": [],
+   "prio": 11,
+   "rep": true,
+   "q": true,
+   "stems": [
+    [
+     "еще",
+     "понос"
+    ],
+    [
+     "carry",
+     "more",
+     "some"
+    ]
+   ]
+  },
+  "sw_sleep": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "carried"
+   ],
+   "do": [
+    "happy",
+    "carry_sleep"
+   ],
+   "answers": [],
+   "prio": 10,
+   "rep": true,
+   "q": true,
+   "stems": [
+    [
+     "укача"
+    ],
+    [
+     "rock",
+     "sleep"
+    ]
+   ]
+  },
+  "sw_down": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "carried"
+   ],
+   "do": [
+    "happy",
+    "carry_down"
+   ],
+   "answers": [],
+   "prio": 9,
+   "rep": true,
+   "q": true,
+   "stems": [
+    [
+     "куда",
+     "нибуд",
+     "полож"
+    ],
+    [
+     "down",
+     "lay",
+     "somew"
+    ]
+   ]
+  },
+  "sw_who": {
+   "lines": [
+    "N",
+    "N",
+    "N"
+   ],
+   "if": [
+    "swaddled",
+    "!carried",
+    "acq",
+    "-keter"
+   ],
+   "do": [
+    "giggle"
+   ],
+   "answers": [],
+   "prio": 7,
+   "rep": true,
+   "q": true,
+   "stems": [
+    [
+     "кто",
+     "угада"
+    ],
+    [
+     "guess"
+    ]
+   ]
+  },
+  "sw_keter": {
+   "lines": [
+    "KK"
+   ],
+   "if": [
+    "swaddled",
+    "keter"
+   ],
+   "do": [
+    "shine"
+   ],
+   "answers": [],
+   "prio": 7,
+   "q": true,
+   "stems": [
+    [
+     "кетер",
+     "кокон",
+     "смотр"
+    ],
+    [
+     "cocoo",
+     "keter",
+     "look"
+    ]
+   ]
+  },
+  "diary_new": {
+   "lines": [
+    "N",
+    "N"
+   ],
+   "if": [
+    "+diary:had",
+    "diary_art",
+    "-keter"
+   ],
+   "do": [],
+   "answers": [
+    {
+     "to": "diary_give",
+     "if": [
+      "diary"
+     ]
+    },
+    {
+     "to": "diary_oops",
+     "if": [
+      "!diary"
+     ]
+    },
+    {
+     "to": "hub"
+    }
+   ],
+   "prio": 7,
+   "rep": true,
+   "q": true,
+   "stems": [
+    [
+     "дневн",
+     "изрис",
+     "можно",
+     "новый",
+     "нянь",
+     "свой"
+    ],
+    [
+     "all",
+     "diary",
+     "nanny",
+     "new",
+     "one",
+     "over",
+     "scrib"
+    ]
+   ]
+  },
+  "diary_where": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "+diary:had",
+    "!diary",
+    "!diary_art",
+    "-keter"
+   ],
+   "do": [],
+   "answers": [
+    {
+     "to": "diary_oops"
+    },
+    {
+     "to": "hub"
+    }
+   ],
+   "prio": 7,
+   "rep": true,
+   "q": true,
+   "stems": [
+    [
+     "больш",
+     "дневн",
+     "нет",
+     "нянь"
+    ],
+    [
+     "diary",
+     "gone",
+     "nanny"
+    ]
+   ]
+  },
+  "diary_give": {
+   "lines": [
+    "N",
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "diary_swap",
+    "giggle"
+   ],
+   "answers": []
+  },
+  "diary_oops": {
+   "lines": [
+    "N",
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "blush",
+    "diary_lost"
+   ],
+   "answers": []
+  },
+  "diary_back": {
+   "lines": [
+    "N"
+   ],
+   "if": [
+    "+diary:had",
+    "diary_old",
+    "-keter"
+   ],
+   "do": [],
+   "answers": [
+    {
+     "to": "diary_backed"
+    },
+    {
+     "to": "hub"
+    }
+   ],
+   "prio": 2,
+   "rep": true,
+   "q": true,
+   "stems": [
+    [
+     "дневн",
+     "прежн",
+     "цел"
+    ],
+    [
+     "diary",
+     "old",
+     "safe",
+     "still"
+    ]
+   ]
+  },
+  "diary_backed": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "diary_back",
+    "happy"
+   ],
+   "answers": []
+  }
+ },
+ "books": [
+  {
+   "id": "kitten",
+   "pages": 5
+  },
+  {
+   "id": "star",
+   "pages": 5
+  },
+  {
+   "id": "wave",
+   "pages": 5
+  },
+  {
+   "id": "shepherd",
+   "pages": 5
+  },
+  {
+   "id": "creeper",
+   "pages": 5
+  }
+ ]
+}

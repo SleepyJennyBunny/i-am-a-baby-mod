@@ -1,0 +1,275 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "iamababymod:block/snowman_1"
+      }
+    },
+    {
+      "when": {
+        "balls": "2|3"
+      },
+      "apply": {
+        "model": "iamababymod:block/snowman_2"
+      }
+    },
+    {
+      "when": {
+        "balls": "3"
+      },
+      "apply": {
+        "model": "iamababymod:block/snowman_3"
+      }
+    },
+    {
+      "when": {
+        "coal": "true",
+        "facing": "north"
+      },
+      "apply": {
+        "model": "iamababymod:block/snowman_coal"
+      }
+    },
+    {
+      "when": {
+        "coal": "true",
+        "facing": "east"
+      },
+      "apply": {
+        "model": "iamababymod:block/snowman_coal",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "coal": "true",
+        "facing": "south"
+      },
+      "apply": {
+        "model": "iamababymod:block/snowman_coal",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "coal": "true",
+        "facing": "west"
+      },
+      "apply": {
+        "model": "iamababymod:block/snowman_coal",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "nose": "true",
+        "facing": "north"
+      },
+      "apply": {
+        "model": "iamababymod:block/snowman_nose"
+      }
+    },
+    {
+      "when": {
+        "nose": "true",
+        "facing": "east"
+      },
+      "apply": {
+        "model": "iamababymod:block/snowman_nose",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "nose": "true",
+        "facing": "south"
+      },
+      "apply": {
+        "model": "iamababymod:block/snowman_nose",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "nose": "true",
+        "facing": "west"
+      },
+      "apply": {
+        "model": "iamababymod:block/snowman_nose",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "scarf": "true",
+        "look": "pink",
+        "facing": "north"
+      },
+      "apply": {
+        "model": "iamababymod:block/snowman_scarf_pink"
+      }
+    },
+    {
+      "when": {
+        "scarf": "true",
+        "look": "pink",
+        "facing": "east"
+      },
+      "apply": {
+        "model": "iamababymod:block/snowman_scarf_pink",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "scarf": "true",
+        "look": "pink",
+        "facing": "south"
+      },
+      "apply": {
+        "model": "iamababymod:block/snowman_scarf_pink",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "scarf": "true",
+        "look": "pink",
+        "facing": "west"
+      },
+      "apply": {
+        "model": "iamababymod:block/snowman_scarf_pink",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "scarf": "true",
+        "look": "blue",
+        "facing": "north"
+      },
+      "apply": {
+        "model": "iamababymod:block/snowman_scarf_blue"
+      }
+    },
+    {
+      "when": {
+        "scarf": "true",
+        "look": "blue",
+        "facing": "east"
+      },
+      "apply": {
+        "model": "iamababymod:block/snowman_scarf_blue",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "scarf": "true",
+        "look": "blue",
+        "facing": "south"
+      },
+      "apply": {
+        "model": "iamababymod:block/snowman_scarf_blue",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "scarf": "true",
+        "look": "blue",
+        "facing": "west"
+      },
+      "apply": {
+        "model": "iamababymod:block/snowman_scarf_blue",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "scarf": "true",
+        "look": "mint",
+        "facing": "north"
+      },
+      "apply": {
+        "model": "iamababymod:block/snowman_scarf_mint"
+      }
+    },
+    {
+      "when": {
+        "scarf": "true",
+        "look": "mint",
+        "facing": "east"
+      },
+      "apply": {
+        "model": "iamababymod:block/snowman_scarf_mint",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "scarf": "true",
+        "look": "mint",
+        "facing": "south"
+      },
+      "apply": {
+        "model": "iamababymod:block/snowman_scarf_mint",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "scarf": "true",
+        "look": "mint",
+        "facing": "west"
+      },
+      "apply": {
+        "model": "iamababymod:block/snowman_scarf_mint",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "scarf": "true",
+        "look": "lilac",
+        "facing": "north"
+      },
+      "apply": {
+        "model": "iamababymod:block/snowman_scarf_lilac"
+      }
+    },
+    {
+      "when": {
+        "scarf": "true",
+        "look": "lilac",
+        "facing": "east"
+      },
+      "apply": {
+        "model": "iamababymod:block/snowman_scarf_lilac",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "scarf": "true",
+        "look": "lilac",
+        "facing": "south"
+      },
+      "apply": {
+        "model": "iamababymod:block/snowman_scarf_lilac",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "scarf": "true",
+        "look": "lilac",
+        "facing": "west"
+      },
+      "apply": {
+        "model": "iamababymod:block/snowman_scarf_lilac",
+        "y": 270
+      }
+    }
+  ]
+}

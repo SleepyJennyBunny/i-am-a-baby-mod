@@ -1,0 +1,20 @@
+{
+  "parent": "iamababymod:cozy_night",
+  "display": {
+    "icon": {
+      "id": "iamababymod:teddy_bear"
+    },
+    "title": {
+      "translate": "advancements.iamababymod.teddy_alive"
+    },
+    "description": {
+      "translate": "advancements.iamababymod.teddy_alive.desc"
+    },
+    "frame": "challenge"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "parent": "iamababymod:root",
+  "display": {
+    "icon": {
+      "id": "iamababymod:rattle"
+    },
+    "title": {
+      "translate": "advancements.iamababymod.rattle"
+    },
+    "description": {
+      "translate": "advancements.iamababymod.rattle.desc"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "have": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "iamababymod:rattle"
+          }
+        ]
+      }
+    }
+  }
+}

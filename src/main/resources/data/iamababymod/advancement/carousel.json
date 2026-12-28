@@ -1,0 +1,20 @@
+{
+  "parent": "iamababymod:pen",
+  "display": {
+    "icon": {
+      "id": "iamababymod:carousel"
+    },
+    "title": {
+      "translate": "advancements.iamababymod.carousel"
+    },
+    "description": {
+      "translate": "advancements.iamababymod.carousel.desc"
+    },
+    "frame": "goal"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

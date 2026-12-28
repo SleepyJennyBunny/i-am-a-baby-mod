@@ -1,0 +1,11 @@
+{
+  "parent": "iamababymod:block/teddy_bear",
+  "overrides": [
+    {
+      "predicate": {
+        "iamababymod:squeezed": 0.5
+      },
+      "model": "iamababymod:item/teddy_bear_squeezed"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "parent": "iamababymod:stroll",
+  "display": {
+    "icon": {
+      "id": "iamababymod:stroller_cloud"
+    },
+    "title": {
+      "translate": "advancements.iamababymod.strollers"
+    },
+    "description": {
+      "translate": "advancements.iamababymod.strollers.desc"
+    },
+    "frame": "challenge"
+  },
+  "criteria": {
+    "midnight": {
+      "trigger": "minecraft:impossible"
+    },
+    "cloud": {
+      "trigger": "minecraft:impossible"
+    },
+    "bunny": {
+      "trigger": "minecraft:impossible"
+    },
+    "bear": {
+      "trigger": "minecraft:impossible"
+    },
+    "dino": {
+      "trigger": "minecraft:impossible"
+    },
+    "kitty": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

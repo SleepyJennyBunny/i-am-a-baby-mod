@@ -1,0 +1,364 @@
+{
+  "variants": {
+    "facing=north,lamps=0,look=pink": {
+      "model": "iamababymod:block/dollhouse_pink"
+    },
+    "facing=north,lamps=0,look=blue": {
+      "model": "iamababymod:block/dollhouse_blue"
+    },
+    "facing=north,lamps=0,look=mint": {
+      "model": "iamababymod:block/dollhouse_mint"
+    },
+    "facing=north,lamps=0,look=lilac": {
+      "model": "iamababymod:block/dollhouse_lilac"
+    },
+    "facing=north,lamps=1,look=pink": {
+      "model": "iamababymod:block/dollhouse_pink"
+    },
+    "facing=north,lamps=1,look=blue": {
+      "model": "iamababymod:block/dollhouse_blue"
+    },
+    "facing=north,lamps=1,look=mint": {
+      "model": "iamababymod:block/dollhouse_mint"
+    },
+    "facing=north,lamps=1,look=lilac": {
+      "model": "iamababymod:block/dollhouse_lilac"
+    },
+    "facing=north,lamps=2,look=pink": {
+      "model": "iamababymod:block/dollhouse_pink"
+    },
+    "facing=north,lamps=2,look=blue": {
+      "model": "iamababymod:block/dollhouse_blue"
+    },
+    "facing=north,lamps=2,look=mint": {
+      "model": "iamababymod:block/dollhouse_mint"
+    },
+    "facing=north,lamps=2,look=lilac": {
+      "model": "iamababymod:block/dollhouse_lilac"
+    },
+    "facing=north,lamps=3,look=pink": {
+      "model": "iamababymod:block/dollhouse_pink"
+    },
+    "facing=north,lamps=3,look=blue": {
+      "model": "iamababymod:block/dollhouse_blue"
+    },
+    "facing=north,lamps=3,look=mint": {
+      "model": "iamababymod:block/dollhouse_mint"
+    },
+    "facing=north,lamps=3,look=lilac": {
+      "model": "iamababymod:block/dollhouse_lilac"
+    },
+    "facing=north,lamps=4,look=pink": {
+      "model": "iamababymod:block/dollhouse_pink"
+    },
+    "facing=north,lamps=4,look=blue": {
+      "model": "iamababymod:block/dollhouse_blue"
+    },
+    "facing=north,lamps=4,look=mint": {
+      "model": "iamababymod:block/dollhouse_mint"
+    },
+    "facing=north,lamps=4,look=lilac": {
+      "model": "iamababymod:block/dollhouse_lilac"
+    },
+    "facing=north,lamps=5,look=pink": {
+      "model": "iamababymod:block/dollhouse_pink"
+    },
+    "facing=north,lamps=5,look=blue": {
+      "model": "iamababymod:block/dollhouse_blue"
+    },
+    "facing=north,lamps=5,look=mint": {
+      "model": "iamababymod:block/dollhouse_mint"
+    },
+    "facing=north,lamps=5,look=lilac": {
+      "model": "iamababymod:block/dollhouse_lilac"
+    },
+    "facing=east,lamps=0,look=pink": {
+      "model": "iamababymod:block/dollhouse_pink",
+      "y": 90
+    },
+    "facing=east,lamps=0,look=blue": {
+      "model": "iamababymod:block/dollhouse_blue",
+      "y": 90
+    },
+    "facing=east,lamps=0,look=mint": {
+      "model": "iamababymod:block/dollhouse_mint",
+      "y": 90
+    },
+    "facing=east,lamps=0,look=lilac": {
+      "model": "iamababymod:block/dollhouse_lilac",
+      "y": 90
+    },
+    "facing=east,lamps=1,look=pink": {
+      "model": "iamababymod:block/dollhouse_pink",
+      "y": 90
+    },
+    "facing=east,lamps=1,look=blue": {
+      "model": "iamababymod:block/dollhouse_blue",
+      "y": 90
+    },
+    "facing=east,lamps=1,look=mint": {
+      "model": "iamababymod:block/dollhouse_mint",
+      "y": 90
+    },
+    "facing=east,lamps=1,look=lilac": {
+      "model": "iamababymod:block/dollhouse_lilac",
+      "y": 90
+    },
+    "facing=east,lamps=2,look=pink": {
+      "model": "iamababymod:block/dollhouse_pink",
+      "y": 90
+    },
+    "facing=east,lamps=2,look=blue": {
+      "model": "iamababymod:block/dollhouse_blue",
+      "y": 90
+    },
+    "facing=east,lamps=2,look=mint": {
+      "model": "iamababymod:block/dollhouse_mint",
+      "y": 90
+    },
+    "facing=east,lamps=2,look=lilac": {
+      "model": "iamababymod:block/dollhouse_lilac",
+      "y": 90
+    },
+    "facing=east,lamps=3,look=pink": {
+      "model": "iamababymod:block/dollhouse_pink",
+      "y": 90
+    },
+    "facing=east,lamps=3,look=blue": {
+      "model": "iamababymod:block/dollhouse_blue",
+      "y": 90
+    },
+    "facing=east,lamps=3,look=mint": {
+      "model": "iamababymod:block/dollhouse_mint",
+      "y": 90
+    },
+    "facing=east,lamps=3,look=lilac": {
+      "model": "iamababymod:block/dollhouse_lilac",
+      "y": 90
+    },
+    "facing=east,lamps=4,look=pink": {
+      "model": "iamababymod:block/dollhouse_pink",
+      "y": 90
+    },
+    "facing=east,lamps=4,look=blue": {
+      "model": "iamababymod:block/dollhouse_blue",
+      "y": 90
+    },
+    "facing=east,lamps=4,look=mint": {
+      "model": "iamababymod:block/dollhouse_mint",
+      "y": 90
+    },
+    "facing=east,lamps=4,look=lilac": {
+      "model": "iamababymod:block/dollhouse_lilac",
+      "y": 90
+    },
+    "facing=east,lamps=5,look=pink": {
+      "model": "iamababymod:block/dollhouse_pink",
+      "y": 90
+    },
+    "facing=east,lamps=5,look=blue": {
+      "model": "iamababymod:block/dollhouse_blue",
+      "y": 90
+    },
+    "facing=east,lamps=5,look=mint": {
+      "model": "iamababymod:block/dollhouse_mint",
+      "y": 90
+    },
+    "facing=east,lamps=5,look=lilac": {
+      "model": "iamababymod:block/dollhouse_lilac",
+      "y": 90
+    },
+    "facing=south,lamps=0,look=pink": {
+      "model": "iamababymod:block/dollhouse_pink",
+      "y": 180
+    },
+    "facing=south,lamps=0,look=blue": {
+      "model": "iamababymod:block/dollhouse_blue",
+      "y": 180
+    },
+    "facing=south,lamps=0,look=mint": {
+      "model": "iamababymod:block/dollhouse_mint",
+      "y": 180
+    },
+    "facing=south,lamps=0,look=lilac": {
+      "model": "iamababymod:block/dollhouse_lilac",
+      "y": 180
+    },
+    "facing=south,lamps=1,look=pink": {
+      "model": "iamababymod:block/dollhouse_pink",
+      "y": 180
+    },
+    "facing=south,lamps=1,look=blue": {
+      "model": "iamababymod:block/dollhouse_blue",
+      "y": 180
+    },
+    "facing=south,lamps=1,look=mint": {
+      "model": "iamababymod:block/dollhouse_mint",
+      "y": 180
+    },
+    "facing=south,lamps=1,look=lilac": {
+      "model": "iamababymod:block/dollhouse_lilac",
+      "y": 180
+    },
+    "facing=south,lamps=2,look=pink": {
+      "model": "iamababymod:block/dollhouse_pink",
+      "y": 180
+    },
+    "facing=south,lamps=2,look=blue": {
+      "model": "iamababymod:block/dollhouse_blue",
+      "y": 180
+    },
+    "facing=south,lamps=2,look=mint": {
+      "model": "iamababymod:block/dollhouse_mint",
+      "y": 180
+    },
+    "facing=south,lamps=2,look=lilac": {
+      "model": "iamababymod:block/dollhouse_lilac",
+      "y": 180
+    },
+    "facing=south,lamps=3,look=pink": {
+      "model": "iamababymod:block/dollhouse_pink",
+      "y": 180
+    },
+    "facing=south,lamps=3,look=blue": {
+      "model": "iamababymod:block/dollhouse_blue",
+      "y": 180
+    },
+    "facing=south,lamps=3,look=mint": {
+      "model": "iamababymod:block/dollhouse_mint",
+      "y": 180
+    },
+    "facing=south,lamps=3,look=lilac": {
+      "model": "iamababymod:block/dollhouse_lilac",
+      "y": 180
+    },
+    "facing=south,lamps=4,look=pink": {
+      "model": "iamababymod:block/dollhouse_pink",
+      "y": 180
+    },
+    "facing=south,lamps=4,look=blue": {
+      "model": "iamababymod:block/dollhouse_blue",
+      "y": 180
+    },
+    "facing=south,lamps=4,look=mint": {
+      "model": "iamababymod:block/dollhouse_mint",
+      "y": 180
+    },
+    "facing=south,lamps=4,look=lilac": {
+      "model": "iamababymod:block/dollhouse_lilac",
+      "y": 180
+    },
+    "facing=south,lamps=5,look=pink": {
+      "model": "iamababymod:block/dollhouse_pink",
+      "y": 180
+    },
+    "facing=south,lamps=5,look=blue": {
+      "model": "iamababymod:block/dollhouse_blue",
+      "y": 180
+    },
+    "facing=south,lamps=5,look=mint": {
+      "model": "iamababymod:block/dollhouse_mint",
+      "y": 180
+    },
+    "facing=south,lamps=5,look=lilac": {
+      "model": "iamababymod:block/dollhouse_lilac",
+      "y": 180
+    },
+    "facing=west,lamps=0,look=pink": {
+      "model": "iamababymod:block/dollhouse_pink",
+      "y": 270
+    },
+    "facing=west,lamps=0,look=blue": {
+      "model": "iamababymod:block/dollhouse_blue",
+      "y": 270
+    },
+    "facing=west,lamps=0,look=mint": {
+      "model": "iamababymod:block/dollhouse_mint",
+      "y": 270
+    },
+    "facing=west,lamps=0,look=lilac": {
+      "model": "iamababymod:block/dollhouse_lilac",
+      "y": 270
+    },
+    "facing=west,lamps=1,look=pink": {
+      "model": "iamababymod:block/dollhouse_pink",
+      "y": 270
+    },
+    "facing=west,lamps=1,look=blue": {
+      "model": "iamababymod:block/dollhouse_blue",
+      "y": 270
+    },
+    "facing=west,lamps=1,look=mint": {
+      "model": "iamababymod:block/dollhouse_mint",
+      "y": 270
+    },
+    "facing=west,lamps=1,look=lilac": {
+      "model": "iamababymod:block/dollhouse_lilac",
+      "y": 270
+    },
+    "facing=west,lamps=2,look=pink": {
+      "model": "iamababymod:block/dollhouse_pink",
+      "y": 270
+    },
+    "facing=west,lamps=2,look=blue": {
+      "model": "iamababymod:block/dollhouse_blue",
+      "y": 270
+    },
+    "facing=west,lamps=2,look=mint": {
+      "model": "iamababymod:block/dollhouse_mint",
+      "y": 270
+    },
+    "facing=west,lamps=2,look=lilac": {
+      "model": "iamababymod:block/dollhouse_lilac",
+      "y": 270
+    },
+    "facing=west,lamps=3,look=pink": {
+      "model": "iamababymod:block/dollhouse_pink",
+      "y": 270
+    },
+    "facing=west,lamps=3,look=blue": {
+      "model": "iamababymod:block/dollhouse_blue",
+      "y": 270
+    },
+    "facing=west,lamps=3,look=mint": {
+      "model": "iamababymod:block/dollhouse_mint",
+      "y": 270
+    },
+    "facing=west,lamps=3,look=lilac": {
+      "model": "iamababymod:block/dollhouse_lilac",
+      "y": 270
+    },
+    "facing=west,lamps=4,look=pink": {
+      "model": "iamababymod:block/dollhouse_pink",
+      "y": 270
+    },
+    "facing=west,lamps=4,look=blue": {
+      "model": "iamababymod:block/dollhouse_blue",
+      "y": 270
+    },
+    "facing=west,lamps=4,look=mint": {
+      "model": "iamababymod:block/dollhouse_mint",
+      "y": 270
+    },
+    "facing=west,lamps=4,look=lilac": {
+      "model": "iamababymod:block/dollhouse_lilac",
+      "y": 270
+    },
+    "facing=west,lamps=5,look=pink": {
+      "model": "iamababymod:block/dollhouse_pink",
+      "y": 270
+    },
+    "facing=west,lamps=5,look=blue": {
+      "model": "iamababymod:block/dollhouse_blue",
+      "y": 270
+    },
+    "facing=west,lamps=5,look=mint": {
+      "model": "iamababymod:block/dollhouse_mint",
+      "y": 270
+    },
+    "facing=west,lamps=5,look=lilac": {
+      "model": "iamababymod:block/dollhouse_lilac",
+      "y": 270
+    }
+  }
+}

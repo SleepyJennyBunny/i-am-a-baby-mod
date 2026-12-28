@@ -1,0 +1,20 @@
+{
+  "parent": "iamababymod:teddy",
+  "display": {
+    "icon": {
+      "id": "iamababymod:crib_moon"
+    },
+    "title": {
+      "translate": "advancements.iamababymod.crib"
+    },
+    "description": {
+      "translate": "advancements.iamababymod.crib.desc"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

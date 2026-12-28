@@ -1,0 +1,509 @@
+{
+  "parent": "iamababymod:block/diaper_pack_3_clouds",
+  "overrides": [
+    {
+      "predicate": {
+        "iamababymod:pattern": 0,
+        "iamababymod:fill": 1
+      },
+      "model": "iamababymod:block/diaper_pack_1_clouds"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0,
+        "iamababymod:fill": 2
+      },
+      "model": "iamababymod:block/diaper_pack_2_clouds"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0,
+        "iamababymod:fill": 3
+      },
+      "model": "iamababymod:block/diaper_pack_3_clouds"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0,
+        "iamababymod:fill": 4
+      },
+      "model": "iamababymod:block/diaper_pack_4_clouds"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.0538,
+        "iamababymod:fill": 1
+      },
+      "model": "iamababymod:block/diaper_pack_1_hearts"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.0538,
+        "iamababymod:fill": 2
+      },
+      "model": "iamababymod:block/diaper_pack_2_hearts"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.0538,
+        "iamababymod:fill": 3
+      },
+      "model": "iamababymod:block/diaper_pack_3_hearts"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.0538,
+        "iamababymod:fill": 4
+      },
+      "model": "iamababymod:block/diaper_pack_4_hearts"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.1126,
+        "iamababymod:fill": 1
+      },
+      "model": "iamababymod:block/diaper_pack_1_stars"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.1126,
+        "iamababymod:fill": 2
+      },
+      "model": "iamababymod:block/diaper_pack_2_stars"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.1126,
+        "iamababymod:fill": 3
+      },
+      "model": "iamababymod:block/diaper_pack_3_stars"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.1126,
+        "iamababymod:fill": 4
+      },
+      "model": "iamababymod:block/diaper_pack_4_stars"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.1715,
+        "iamababymod:fill": 1
+      },
+      "model": "iamababymod:block/diaper_pack_1_dots"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.1715,
+        "iamababymod:fill": 2
+      },
+      "model": "iamababymod:block/diaper_pack_2_dots"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.1715,
+        "iamababymod:fill": 3
+      },
+      "model": "iamababymod:block/diaper_pack_3_dots"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.1715,
+        "iamababymod:fill": 4
+      },
+      "model": "iamababymod:block/diaper_pack_4_dots"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.2303,
+        "iamababymod:fill": 1
+      },
+      "model": "iamababymod:block/diaper_pack_1_ducks"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.2303,
+        "iamababymod:fill": 2
+      },
+      "model": "iamababymod:block/diaper_pack_2_ducks"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.2303,
+        "iamababymod:fill": 3
+      },
+      "model": "iamababymod:block/diaper_pack_3_ducks"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.2303,
+        "iamababymod:fill": 4
+      },
+      "model": "iamababymod:block/diaper_pack_4_ducks"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.2891,
+        "iamababymod:fill": 1
+      },
+      "model": "iamababymod:block/diaper_pack_1_bears"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.2891,
+        "iamababymod:fill": 2
+      },
+      "model": "iamababymod:block/diaper_pack_2_bears"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.2891,
+        "iamababymod:fill": 3
+      },
+      "model": "iamababymod:block/diaper_pack_3_bears"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.2891,
+        "iamababymod:fill": 4
+      },
+      "model": "iamababymod:block/diaper_pack_4_bears"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.3479,
+        "iamababymod:fill": 1
+      },
+      "model": "iamababymod:block/diaper_pack_1_leaves"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.3479,
+        "iamababymod:fill": 2
+      },
+      "model": "iamababymod:block/diaper_pack_2_leaves"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.3479,
+        "iamababymod:fill": 3
+      },
+      "model": "iamababymod:block/diaper_pack_3_leaves"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.3479,
+        "iamababymod:fill": 4
+      },
+      "model": "iamababymod:block/diaper_pack_4_leaves"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.4068,
+        "iamababymod:fill": 1
+      },
+      "model": "iamababymod:block/diaper_pack_1_moons"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.4068,
+        "iamababymod:fill": 2
+      },
+      "model": "iamababymod:block/diaper_pack_2_moons"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.4068,
+        "iamababymod:fill": 3
+      },
+      "model": "iamababymod:block/diaper_pack_3_moons"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.4068,
+        "iamababymod:fill": 4
+      },
+      "model": "iamababymod:block/diaper_pack_4_moons"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.4656,
+        "iamababymod:fill": 1
+      },
+      "model": "iamababymod:block/diaper_pack_1_bunny"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.4656,
+        "iamababymod:fill": 2
+      },
+      "model": "iamababymod:block/diaper_pack_2_bunny"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.4656,
+        "iamababymod:fill": 3
+      },
+      "model": "iamababymod:block/diaper_pack_3_bunny"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.4656,
+        "iamababymod:fill": 4
+      },
+      "model": "iamababymod:block/diaper_pack_4_bunny"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.5244,
+        "iamababymod:fill": 1
+      },
+      "model": "iamababymod:block/diaper_pack_1_kitty"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.5244,
+        "iamababymod:fill": 2
+      },
+      "model": "iamababymod:block/diaper_pack_2_kitty"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.5244,
+        "iamababymod:fill": 3
+      },
+      "model": "iamababymod:block/diaper_pack_3_kitty"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.5244,
+        "iamababymod:fill": 4
+      },
+      "model": "iamababymod:block/diaper_pack_4_kitty"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.5832,
+        "iamababymod:fill": 1
+      },
+      "model": "iamababymod:block/diaper_pack_1_panda"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.5832,
+        "iamababymod:fill": 2
+      },
+      "model": "iamababymod:block/diaper_pack_2_panda"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.5832,
+        "iamababymod:fill": 3
+      },
+      "model": "iamababymod:block/diaper_pack_3_panda"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.5832,
+        "iamababymod:fill": 4
+      },
+      "model": "iamababymod:block/diaper_pack_4_panda"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.6421,
+        "iamababymod:fill": 1
+      },
+      "model": "iamababymod:block/diaper_pack_1_penguin"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.6421,
+        "iamababymod:fill": 2
+      },
+      "model": "iamababymod:block/diaper_pack_2_penguin"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.6421,
+        "iamababymod:fill": 3
+      },
+      "model": "iamababymod:block/diaper_pack_3_penguin"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.6421,
+        "iamababymod:fill": 4
+      },
+      "model": "iamababymod:block/diaper_pack_4_penguin"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.7009,
+        "iamababymod:fill": 1
+      },
+      "model": "iamababymod:block/diaper_pack_1_whale"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.7009,
+        "iamababymod:fill": 2
+      },
+      "model": "iamababymod:block/diaper_pack_2_whale"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.7009,
+        "iamababymod:fill": 3
+      },
+      "model": "iamababymod:block/diaper_pack_3_whale"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.7009,
+        "iamababymod:fill": 4
+      },
+      "model": "iamababymod:block/diaper_pack_4_whale"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.7597,
+        "iamababymod:fill": 1
+      },
+      "model": "iamababymod:block/diaper_pack_1_unicorn"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.7597,
+        "iamababymod:fill": 2
+      },
+      "model": "iamababymod:block/diaper_pack_2_unicorn"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.7597,
+        "iamababymod:fill": 3
+      },
+      "model": "iamababymod:block/diaper_pack_3_unicorn"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.7597,
+        "iamababymod:fill": 4
+      },
+      "model": "iamababymod:block/diaper_pack_4_unicorn"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.8185,
+        "iamababymod:fill": 1
+      },
+      "model": "iamababymod:block/diaper_pack_1_dino"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.8185,
+        "iamababymod:fill": 2
+      },
+      "model": "iamababymod:block/diaper_pack_2_dino"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.8185,
+        "iamababymod:fill": 3
+      },
+      "model": "iamababymod:block/diaper_pack_3_dino"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.8185,
+        "iamababymod:fill": 4
+      },
+      "model": "iamababymod:block/diaper_pack_4_dino"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.8774,
+        "iamababymod:fill": 1
+      },
+      "model": "iamababymod:block/diaper_pack_1_astro"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.8774,
+        "iamababymod:fill": 2
+      },
+      "model": "iamababymod:block/diaper_pack_2_astro"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.8774,
+        "iamababymod:fill": 3
+      },
+      "model": "iamababymod:block/diaper_pack_3_astro"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.8774,
+        "iamababymod:fill": 4
+      },
+      "model": "iamababymod:block/diaper_pack_4_astro"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.9362,
+        "iamababymod:fill": 1
+      },
+      "model": "iamababymod:block/diaper_pack_1_strawberry"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.9362,
+        "iamababymod:fill": 2
+      },
+      "model": "iamababymod:block/diaper_pack_2_strawberry"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.9362,
+        "iamababymod:fill": 3
+      },
+      "model": "iamababymod:block/diaper_pack_3_strawberry"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.9362,
+        "iamababymod:fill": 4
+      },
+      "model": "iamababymod:block/diaper_pack_4_strawberry"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.995,
+        "iamababymod:fill": 1
+      },
+      "model": "iamababymod:block/diaper_pack_1_octopus"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.995,
+        "iamababymod:fill": 2
+      },
+      "model": "iamababymod:block/diaper_pack_2_octopus"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.995,
+        "iamababymod:fill": 3
+      },
+      "model": "iamababymod:block/diaper_pack_3_octopus"
+    },
+    {
+      "predicate": {
+        "iamababymod:pattern": 0.995,
+        "iamababymod:fill": 4
+      },
+      "model": "iamababymod:block/diaper_pack_4_octopus"
+    }
+  ]
+}

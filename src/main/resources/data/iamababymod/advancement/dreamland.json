@@ -1,0 +1,20 @@
+{
+  "parent": "iamababymod:cozy_night",
+  "display": {
+    "icon": {
+      "id": "iamababymod:dream_cloud"
+    },
+    "title": {
+      "translate": "advancements.iamababymod.dreamland"
+    },
+    "description": {
+      "translate": "advancements.iamababymod.dreamland.desc"
+    },
+    "frame": "goal"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

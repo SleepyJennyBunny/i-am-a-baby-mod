@@ -1,0 +1,20 @@
+{
+  "parent": "iamababymod:drawing",
+  "display": {
+    "icon": {
+      "id": "iamababymod:fridge"
+    },
+    "title": {
+      "translate": "advancements.iamababymod.drawing_gift"
+    },
+    "description": {
+      "translate": "advancements.iamababymod.drawing_gift.desc"
+    },
+    "frame": "goal"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

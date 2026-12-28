@@ -1,0 +1,27 @@
+{
+  "parent": "iamababymod:root",
+  "display": {
+    "icon": {
+      "id": "iamababymod:pacifier"
+    },
+    "title": {
+      "translate": "advancements.iamababymod.pacifier"
+    },
+    "description": {
+      "translate": "advancements.iamababymod.pacifier.desc"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "have": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "iamababymod:pacifier"
+          }
+        ]
+      }
+    }
+  }
+}

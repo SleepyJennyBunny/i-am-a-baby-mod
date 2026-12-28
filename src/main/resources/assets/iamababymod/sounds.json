@@ -1,0 +1,871 @@
+{
+  "diaper_crinkle": {
+    "subtitle": "subtitles.iamababymod.diaper_crinkle",
+    "sounds": [
+      {
+        "name": "iamababymod:diaper_crinkle1",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:diaper_crinkle2",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:diaper_crinkle3",
+        "volume": 1.0
+      }
+    ]
+  },
+  "diaper_used": {
+    "subtitle": "subtitles.iamababymod.diaper_used",
+    "sounds": [
+      {
+        "name": "iamababymod:diaper_used1",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:diaper_used2",
+        "volume": 1.0
+      }
+    ]
+  },
+  "pacifier_in": {
+    "subtitle": "subtitles.iamababymod.pacifier_in",
+    "sounds": [
+      {
+        "name": "minecraft:random/pop",
+        "pitch": 1.0,
+        "volume": 1.0
+      }
+    ]
+  },
+  "pacifier_out": {
+    "subtitle": "subtitles.iamababymod.pacifier_out",
+    "sounds": [
+      {
+        "name": "minecraft:random/pop",
+        "pitch": 1.0,
+        "volume": 1.0
+      }
+    ]
+  },
+  "pacifier_suck": {
+    "subtitle": "subtitles.iamababymod.pacifier_suck",
+    "sounds": [
+      {
+        "name": "minecraft:entity.axolotl.idle_air",
+        "type": "event",
+        "pitch": 1.5,
+        "volume": 1.0
+      }
+    ]
+  },
+  "toss_turn": {
+    "subtitle": "subtitles.iamababymod.toss_turn",
+    "sounds": [
+      {
+        "name": "minecraft:block.wool.step",
+        "type": "event",
+        "pitch": 1.0,
+        "volume": 1.0
+      },
+      {
+        "name": "minecraft:block.wool.break",
+        "type": "event",
+        "pitch": 1.0,
+        "volume": 0.7
+      }
+    ]
+  },
+  "lullaby": {
+    "subtitle": "subtitles.iamababymod.lullaby",
+    "sounds": [
+      {
+        "name": "minecraft:block.note_block.bell",
+        "type": "event",
+        "pitch": 1.0,
+        "volume": 1.0
+      }
+    ]
+  },
+  "teddy_squeak": {
+    "subtitle": "subtitles.iamababymod.teddy_squeak",
+    "sounds": [
+      {
+        "name": "minecraft:random/pop",
+        "pitch": 1.6,
+        "volume": 1.0
+      },
+      {
+        "name": "minecraft:block.wool.place",
+        "type": "event",
+        "pitch": 1.3,
+        "volume": 1.0
+      }
+    ]
+  },
+  "rattle": {
+    "subtitle": "subtitles.iamababymod.rattle",
+    "sounds": [
+      {
+        "name": "minecraft:block.note_block.hat",
+        "type": "event",
+        "pitch": 1.5,
+        "volume": 1.0
+      },
+      {
+        "name": "minecraft:block.note_block.chime",
+        "type": "event",
+        "pitch": 1.8,
+        "volume": 0.35
+      },
+      {
+        "name": "minecraft:block.note_block.hat",
+        "type": "event",
+        "pitch": 1.8,
+        "volume": 1.0
+      }
+    ]
+  },
+  "sleepy_purr": {
+    "subtitle": "subtitles.iamababymod.sleepy_purr",
+    "sounds": [
+      {
+        "name": "minecraft:entity.cat.purr",
+        "type": "event",
+        "pitch": 1.0,
+        "volume": 1.0
+      }
+    ]
+  },
+  "boing": {
+    "subtitle": "subtitles.iamababymod.boing",
+    "sounds": [
+      {
+        "name": "minecraft:entity.slime.jump_small",
+        "type": "event",
+        "pitch": 1.3,
+        "volume": 1.0
+      },
+      {
+        "name": "minecraft:block.slime_block.step",
+        "type": "event",
+        "pitch": 1.5,
+        "volume": 1.0
+      }
+    ]
+  },
+  "pen_balls": {
+    "subtitle": "subtitles.iamababymod.pen_balls",
+    "sounds": [
+      {
+        "name": "minecraft:random/pop",
+        "pitch": 0.8,
+        "volume": 0.7
+      },
+      {
+        "name": "minecraft:random/pop",
+        "pitch": 1.1,
+        "volume": 0.6
+      },
+      {
+        "name": "minecraft:block.bamboo_wood.hit",
+        "type": "event",
+        "pitch": 1.6,
+        "volume": 0.6
+      }
+    ]
+  },
+  "tray_bang": {
+    "subtitle": "subtitles.iamababymod.tray_bang",
+    "sounds": [
+      {
+        "name": "minecraft:block.wood.hit",
+        "type": "event",
+        "pitch": 1.3,
+        "volume": 1.0
+      },
+      {
+        "name": "minecraft:block.bamboo_wood.hit",
+        "type": "event",
+        "pitch": 1.0,
+        "volume": 1.0
+      }
+    ]
+  },
+  "powder_puff": {
+    "subtitle": "subtitles.iamababymod.powder_puff",
+    "sounds": [
+      {
+        "name": "minecraft:block.wool.break",
+        "type": "event",
+        "pitch": 1.6,
+        "volume": 1.0
+      },
+      {
+        "name": "minecraft:entity.puffer_fish.blow_out",
+        "type": "event",
+        "pitch": 1.5,
+        "volume": 0.6
+      }
+    ]
+  },
+  "hum": {
+    "subtitle": "subtitles.iamababymod.hum",
+    "sounds": [
+      {
+        "name": "iamababymod:hum1",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:hum2",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:hum3",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:hum4",
+        "volume": 1.0
+      }
+    ]
+  },
+  "kiai": {
+    "subtitle": "subtitles.iamababymod.kiai",
+    "sounds": [
+      {
+        "name": "iamababymod:kiai1",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:kiai2",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:kiai3",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:kiai4",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:kiai5",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:kiai6",
+        "volume": 1.0
+      }
+    ]
+  },
+  "mobile": {
+    "subtitle": "subtitles.iamababymod.mobile",
+    "sounds": [
+      {
+        "name": "iamababymod:mobile1",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:mobile2",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:mobile3",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:mobile4",
+        "volume": 1.0
+      }
+    ]
+  },
+  "fuss": {
+    "subtitle": "subtitles.iamababymod.fuss",
+    "sounds": [
+      {
+        "name": "iamababymod:fuss1",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:fuss2",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:fuss3",
+        "volume": 1.0
+      }
+    ]
+  },
+  "blades": {
+    "subtitle": "subtitles.iamababymod.blades",
+    "sounds": [
+      {
+        "name": "iamababymod:blades1",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:blades2",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:blades3",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:blades4",
+        "volume": 1.0
+      }
+    ]
+  },
+  "rescue": {
+    "subtitle": "subtitles.iamababymod.rescue",
+    "sounds": [
+      {
+        "name": "iamababymod:rescue1",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:rescue2",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:rescue3",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:rescue4",
+        "volume": 1.0
+      }
+    ]
+  },
+  "nanny_oh": {
+    "subtitle": "subtitles.iamababymod.nanny_oh",
+    "sounds": [
+      {
+        "name": "iamababymod:nanny_oh1",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:nanny_oh2",
+        "volume": 1.0
+      }
+    ]
+  },
+  "nanny_hey": {
+    "subtitle": "subtitles.iamababymod.nanny_hey",
+    "sounds": [
+      {
+        "name": "iamababymod:nanny_hey1",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:nanny_hey2",
+        "volume": 1.0
+      }
+    ]
+  },
+  "nanny_ah": {
+    "subtitle": "subtitles.iamababymod.nanny_ah",
+    "sounds": [
+      {
+        "name": "iamababymod:nanny_ah1",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:nanny_ah2",
+        "volume": 1.0
+      }
+    ]
+  },
+  "nanny_stop": {
+    "subtitle": "subtitles.iamababymod.nanny_stop",
+    "sounds": [
+      {
+        "name": "iamababymod:nanny_stop1",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:nanny_stop2",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:nanny_stop3",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:nanny_stop4",
+        "volume": 1.0
+      }
+    ]
+  },
+  "nanny_got": {
+    "subtitle": "subtitles.iamababymod.nanny_got",
+    "sounds": [
+      {
+        "name": "iamababymod:nanny_got1",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:nanny_got2",
+        "volume": 1.0
+      }
+    ]
+  },
+  "bonk": {
+    "subtitle": "subtitles.iamababymod.bonk",
+    "sounds": [
+      {
+        "name": "iamababymod:bonk1",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:bonk2",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:bonk3",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:bonk4",
+        "volume": 1.0
+      }
+    ]
+  },
+  "wee": {
+    "subtitle": "subtitles.iamababymod.wee",
+    "sounds": [
+      {
+        "name": "iamababymod:wee1",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:wee2",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:wee3",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:wee4",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:wee5",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:wee6",
+        "volume": 1.0
+      }
+    ]
+  },
+  "nanny_seek": {
+    "subtitle": "subtitles.iamababymod.nanny_seek",
+    "sounds": [
+      {
+        "name": "iamababymod:nanny_seek1",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:nanny_seek2",
+        "volume": 1.0
+      }
+    ]
+  },
+  "nanny_found": {
+    "subtitle": "subtitles.iamababymod.nanny_found",
+    "sounds": [
+      {
+        "name": "iamababymod:nanny_found1",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:nanny_found2",
+        "volume": 1.0
+      }
+    ]
+  },
+  "nanny_smile": {
+    "subtitle": "subtitles.iamababymod.nanny_smile",
+    "sounds": [
+      {
+        "name": "iamababymod:nanny_smile1",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:nanny_smile2",
+        "volume": 1.0
+      }
+    ]
+  },
+  "nanny_bday": {
+    "subtitle": "subtitles.iamababymod.nanny_bday",
+    "sounds": [
+      {
+        "name": "iamababymod:nanny_bday1",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:nanny_bday2",
+        "volume": 1.0
+      }
+    ]
+  },
+  "nanny_candles": {
+    "subtitle": "subtitles.iamababymod.nanny_candles",
+    "sounds": [
+      {
+        "name": "iamababymod:nanny_candles1",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:nanny_candles2",
+        "volume": 1.0
+      }
+    ]
+  },
+  "nanny_forme": {
+    "subtitle": "subtitles.iamababymod.nanny_forme",
+    "sounds": [
+      {
+        "name": "iamababymod:nanny_forme1",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:nanny_forme2",
+        "volume": 1.0
+      }
+    ]
+  },
+  "nanny_squeal": {
+    "subtitle": "subtitles.iamababymod.nanny_squeal",
+    "sounds": [
+      {
+        "name": "iamababymod:nanny_squeal1",
+        "volume": 1.0
+      }
+    ]
+  },
+  "nanny_sisters": {
+    "subtitle": "subtitles.iamababymod.nanny_sisters",
+    "sounds": [
+      {
+        "name": "iamababymod:nanny_sisters1",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:nanny_sisters2",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:nanny_sisters3",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:nanny_sisters4",
+        "volume": 1.0
+      }
+    ]
+  },
+  "nanny_together": {
+    "subtitle": "subtitles.iamababymod.nanny_together",
+    "sounds": [
+      {
+        "name": "iamababymod:nanny_together1",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:nanny_together2",
+        "volume": 1.0
+      }
+    ]
+  },
+  "en.nanny_oh": {
+    "subtitle": "subtitles.iamababymod.nanny_oh",
+    "sounds": [
+      {
+        "name": "iamababymod:en/nanny_oh1",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:en/nanny_oh2",
+        "volume": 1.0
+      }
+    ]
+  },
+  "en.nanny_hey": {
+    "subtitle": "subtitles.iamababymod.nanny_hey",
+    "sounds": [
+      {
+        "name": "iamababymod:en/nanny_hey1",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:en/nanny_hey2",
+        "volume": 1.0
+      }
+    ]
+  },
+  "en.nanny_ah": {
+    "subtitle": "subtitles.iamababymod.nanny_ah",
+    "sounds": [
+      {
+        "name": "iamababymod:en/nanny_ah1",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:en/nanny_ah2",
+        "volume": 1.0
+      }
+    ]
+  },
+  "en.nanny_stop": {
+    "subtitle": "subtitles.iamababymod.nanny_stop",
+    "sounds": [
+      {
+        "name": "iamababymod:en/nanny_stop1",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:en/nanny_stop2",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:en/nanny_stop3",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:en/nanny_stop4",
+        "volume": 1.0
+      }
+    ]
+  },
+  "en.nanny_got": {
+    "subtitle": "subtitles.iamababymod.nanny_got",
+    "sounds": [
+      {
+        "name": "iamababymod:en/nanny_got1",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:en/nanny_got2",
+        "volume": 1.0
+      }
+    ]
+  },
+  "en.nanny_seek": {
+    "subtitle": "subtitles.iamababymod.nanny_seek",
+    "sounds": [
+      {
+        "name": "iamababymod:en/nanny_seek1",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:en/nanny_seek2",
+        "volume": 1.0
+      }
+    ]
+  },
+  "en.nanny_found": {
+    "subtitle": "subtitles.iamababymod.nanny_found",
+    "sounds": [
+      {
+        "name": "iamababymod:en/nanny_found1",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:en/nanny_found2",
+        "volume": 1.0
+      }
+    ]
+  },
+  "en.nanny_smile": {
+    "subtitle": "subtitles.iamababymod.nanny_smile",
+    "sounds": [
+      {
+        "name": "iamababymod:en/nanny_smile1",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:en/nanny_smile2",
+        "volume": 1.0
+      }
+    ]
+  },
+  "en.nanny_bday": {
+    "subtitle": "subtitles.iamababymod.nanny_bday",
+    "sounds": [
+      {
+        "name": "iamababymod:en/nanny_bday1",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:en/nanny_bday2",
+        "volume": 1.0
+      }
+    ]
+  },
+  "en.nanny_candles": {
+    "subtitle": "subtitles.iamababymod.nanny_candles",
+    "sounds": [
+      {
+        "name": "iamababymod:en/nanny_candles1",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:en/nanny_candles2",
+        "volume": 1.0
+      }
+    ]
+  },
+  "en.nanny_forme": {
+    "subtitle": "subtitles.iamababymod.nanny_forme",
+    "sounds": [
+      {
+        "name": "iamababymod:en/nanny_forme1",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:en/nanny_forme2",
+        "volume": 1.0
+      }
+    ]
+  },
+  "en.nanny_sisters": {
+    "subtitle": "subtitles.iamababymod.nanny_sisters",
+    "sounds": [
+      {
+        "name": "iamababymod:en/nanny_sisters1",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:en/nanny_sisters2",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:en/nanny_sisters3",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:en/nanny_sisters4",
+        "volume": 1.0
+      }
+    ]
+  },
+  "en.nanny_together": {
+    "subtitle": "subtitles.iamababymod.nanny_together",
+    "sounds": [
+      {
+        "name": "iamababymod:en/nanny_together1",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:en/nanny_together2",
+        "volume": 1.0
+      }
+    ]
+  },
+  "diaper_step": {
+    "subtitle": "subtitles.iamababymod.diaper_step",
+    "sounds": [
+      {
+        "name": "iamababymod:diaper_step1",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:diaper_step2",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:diaper_step3",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:diaper_step4",
+        "volume": 1.0
+      }
+    ]
+  },
+  "diaper_squish": {
+    "subtitle": "subtitles.iamababymod.diaper_squish",
+    "sounds": [
+      {
+        "name": "iamababymod:diaper_squish1",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:diaper_squish2",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:diaper_squish3",
+        "volume": 1.0
+      }
+    ]
+  },
+  "velcro": {
+    "subtitle": "subtitles.iamababymod.velcro",
+    "sounds": [
+      {
+        "name": "iamababymod:velcro1",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:velcro2",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:velcro3",
+        "volume": 1.0
+      }
+    ]
+  },
+  "diaper_poof": {
+    "subtitle": "subtitles.iamababymod.diaper_poof",
+    "sounds": [
+      {
+        "name": "iamababymod:diaper_poof1",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:diaper_poof2",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:diaper_poof3",
+        "volume": 1.0
+      }
+    ]
+  },
+  "swaddle_wrap": {
+    "subtitle": "subtitles.iamababymod.swaddle_wrap",
+    "sounds": [
+      {
+        "name": "iamababymod:swaddle_wrap1",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:swaddle_wrap2",
+        "volume": 1.0
+      },
+      {
+        "name": "iamababymod:swaddle_wrap3",
+        "volume": 1.0
+      }
+    ]
+  },
+  "tv": {
+    "subtitle": "subtitles.iamababymod.tv",
+    "sounds": [
+      {
+        "name": "minecraft:random/pop",
+        "stream": true,
+        "attenuation_distance": 24
+      }
+    ]
+  }
+}

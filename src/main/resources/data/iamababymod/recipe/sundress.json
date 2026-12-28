@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "WFW",
+    " W ",
+    "W W"
+  ],
+  "key": {
+    "W": {
+      "tag": "minecraft:wool"
+    },
+    "F": {
+      "item": "minecraft:oxeye_daisy"
+    }
+  },
+  "result": {
+    "id": "iamababymod:sundress",
+    "count": 1
+  }
+}

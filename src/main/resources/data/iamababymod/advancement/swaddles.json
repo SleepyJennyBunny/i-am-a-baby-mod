@@ -1,0 +1,41 @@
+{
+  "parent": "iamababymod:swaddle",
+  "display": {
+    "icon": {
+      "id": "iamababymod:swaddle_whale"
+    },
+    "title": {
+      "translate": "advancements.iamababymod.swaddles"
+    },
+    "description": {
+      "translate": "advancements.iamababymod.swaddles.desc"
+    },
+    "frame": "challenge"
+  },
+  "criteria": {
+    "rose": {
+      "trigger": "minecraft:impossible"
+    },
+    "sky": {
+      "trigger": "minecraft:impossible"
+    },
+    "bunny": {
+      "trigger": "minecraft:impossible"
+    },
+    "kitty": {
+      "trigger": "minecraft:impossible"
+    },
+    "bear": {
+      "trigger": "minecraft:impossible"
+    },
+    "whale": {
+      "trigger": "minecraft:impossible"
+    },
+    "duck": {
+      "trigger": "minecraft:impossible"
+    },
+    "stars": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}
