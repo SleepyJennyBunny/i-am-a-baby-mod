@@ -12,7 +12,7 @@ I am a Baby Mod adds a full nursery, a playground, a world made of dreams and na
 
 ## Download
 
-The first public version, 3.9.3, is being prepared. It will appear on the [Releases](https://github.com/SleepyJennyBunny/i-am-a-baby-mod/releases) page.
+**[Get the latest version](https://github.com/SleepyJennyBunny/i-am-a-baby-mod/releases/latest)**: download the `.jar` file from the Assets list.
 
 ## Nine nannies
 
@@ -86,7 +86,7 @@ The mod itself: © 2026 Sleepy Jenny, MIT License. The cartoons, the elevenlabs.
 
 Теперь ты маленький. В деревне живёт няня, и она тебя уже заметила. За тебя, да и за себя, она постоять умеет.
 
-Уютная комедия про детскую: коляски, качалки, кроватки, площадка с каруселью, Страна снов и девять нянь, с которыми можно дружить, болтать и играть. Мод полностью переведён на русский, ничего взрослого в нём нет. Файл скоро появится в разделе [Releases](https://github.com/SleepyJennyBunny/i-am-a-baby-mod/releases).
+Уютная комедия про детскую: коляски, качалки, кроватки, площадка с каруселью, Страна снов и девять нянь, с которыми можно дружить, болтать и играть. Мод полностью переведён на русский, ничего взрослого в нём нет. [Скачать последнюю версию](https://github.com/SleepyJennyBunny/i-am-a-baby-mod/releases/latest).
 
 Мод проверяли в одиночной игре. Выделенный сервер и игру вдвоём ещё не проверяли, поэтому сначала сделай копию мира.
 
