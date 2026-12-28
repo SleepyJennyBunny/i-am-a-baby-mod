@@ -1,5 +1,7 @@
 # I am a Baby Mod
 
+**Made by [Sleepy Jenny](https://github.com/SleepyJennyBunny)** 🐰
+
 You are the little one now. There is a nanny in the village, and she has already noticed you.
 
 I am a Baby Mod adds a full nursery, a playground, a world made of dreams and nannies you can befriend, talk to and play with. It is a cozy comedy for all ages. There is nothing adult in it.
@@ -56,10 +58,12 @@ The first public version is being prepared. It will appear on the [Releases](htt
 - Voices, lullabies and some effects were made with elevenlabs.io.
 - Video playback: JCodec (FreeBSD license).
 
-The mod itself: All Rights Reserved.
+The mod itself: © Sleepy Jenny, All Rights Reserved.
 
 ## По-русски
 
 Теперь ты маленький. В деревне живёт няня, и она тебя уже заметила. За тебя, да и за себя, она постоять умеет.
 
 Уютная комедия про детскую: коляски, качалки, кроватки, площадка с каруселью, Страна снов и девять нянь, с которыми можно дружить, болтать и играть. Мод полностью переведён на русский, ничего взрослого в нём нет. Файл скоро появится в разделе [Releases](https://github.com/SleepyJennyBunny/i-am-a-baby-mod/releases).
+
+**Автор: Sleepy Jenny**
