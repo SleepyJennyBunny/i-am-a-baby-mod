@@ -1,6 +1,6 @@
 # I am a Baby Mod
 
-You are the little one now. There is a nanny in the village, she has already noticed you, and she has a katana.
+You are the little one now. There is a nanny in the village, and she has already noticed you.
 
 I am a Baby Mod adds a full nursery, a playground, a world made of dreams and nannies you can befriend, talk to and play with. It is a cozy comedy for all ages. There is nothing adult in it.
 
@@ -8,7 +8,7 @@ I am a Baby Mod adds a full nursery, a playground, a world made of dreams and na
 
 ## Download
 
-The first public version is being prepared. It will appear on the [Releases](https://github.com/SleepyJennyMods/i-am-a-baby-mod/releases) page.
+The first public version is being prepared. It will appear on the [Releases](https://github.com/SleepyJennyBunny/i-am-a-baby-mod/releases) page.
 
 ## Nine nannies
 
@@ -39,7 +39,7 @@ The first public version is being prepared. It will appear on the [Releases](htt
 
 ## Not on her shift
 
-- A nanny nearby fights your enemies with a katana, a spear, twin blades or a scythe.
+- A nanny can stand up for you, and for herself too.
 - A deadly hit within 20 blocks of her is not deadly. She gets there in time, rattle in hand.
 - She also recognises bosses from many other mods. If one is really scary, she calls her sisters.
 
@@ -60,6 +60,6 @@ The mod itself: All Rights Reserved.
 
 ## По-русски
 
-Теперь ты маленький. В деревне живёт няня, она тебя уже заметила, и у неё катана.
+Теперь ты маленький. В деревне живёт няня, и она тебя уже заметила. За тебя, да и за себя, она постоять умеет.
 
-Уютная комедия про детскую: коляски, качалки, кроватки, площадка с каруселью, Страна снов и девять нянь, с которыми можно дружить, болтать и играть. Мод полностью переведён на русский, ничего взрослого в нём нет. Файл скоро появится в разделе [Releases](https://github.com/SleepyJennyMods/i-am-a-baby-mod/releases).
+Уютная комедия про детскую: коляски, качалки, кроватки, площадка с каруселью, Страна снов и девять нянь, с которыми можно дружить, болтать и играть. Мод полностью переведён на русский, ничего взрослого в нём нет. Файл скоро появится в разделе [Releases](https://github.com/SleepyJennyBunny/i-am-a-baby-mod/releases).
