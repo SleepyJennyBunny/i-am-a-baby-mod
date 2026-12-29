@@ -1,0 +1,90 @@
+// Мод для Minecraft 1.20.1 (Forge). Своего кода тут мало: port.py переделывает исходники 1.21.1 из корня репозитория.
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev.legacyforge' version '2.0.151'
+}
+
+def main = new Properties()
+file('../../gradle.properties').withInputStream { main.load(it) }
+
+version = "${main.mod_version}+forge-${minecraft_version}"
+group = main.mod_group_id
+base { archivesName = main.mod_id }
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+
+def ported = layout.buildDirectory.dir('ported')
+def port = tasks.register('port', Exec) {
+    inputs.dir('../../src/main')
+    inputs.files('port.py', 'patches.py')
+    inputs.property('version', main.mod_version)
+    inputs.property('tests', System.getenv('PORT_TESTS') ?: '') // только эти проверки, например PORT_TESTS='combo|rescue'
+    outputs.dir(ported)
+    commandLine 'python3', 'port.py', '../../src/main', ported.get().asFile
+}
+
+sourceSets.main {
+    java.srcDirs = ['compat', port.map { new File(ported.get().asFile, 'java') }]
+    resources.srcDirs = [port.map { new File(ported.get().asFile, 'resources') }]
+}
+
+legacyForge {
+    version = forge_version
+    runs {
+        client { client() }
+        // Сам создаёт мир, показывает мод и сохраняет снимки в run-demo/screenshots
+        demo {
+            client()
+            gameDirectory = file('run-demo')
+            systemProperty 'iamababymod.demo', 'true'
+        }
+        server {
+            server()
+            programArgument '--nogui'
+        }
+        gameTestServer {
+            type = 'gameTestServer'
+            systemProperty 'forge.enabledGameTestNamespaces', main.mod_id
+        }
+        configureEach { logLevel = org.slf4j.event.Level.INFO }
+    }
+    mods {
+        "${main.mod_id}" { sourceSet sourceSets.main }
+    }
+}
+
+dependencies {
+    // Разбирает видео для телевизора; едет внутри мода
+    jarJar(implementation('org.jcodec:jcodec')) {
+        version {
+            strictly '[0.2.5,0.3)'
+            prefer '0.2.5'
+        }
+    }
+    additionalRuntimeClasspath 'org.jcodec:jcodec:0.2.5'
+}
+
+processResources {
+    def values = [mod_id: main.mod_id, mod_name: main.mod_name, mod_license: main.mod_license, mod_version: main.mod_version]
+    // подпись и описание общие с версией 1.21.1
+    def toml = file('../../src/main/templates/META-INF/neoforge.mods.toml').getText('UTF-8')
+    values.about = [/(?m)^credits=.*$/, /(?m)^authors=.*$/, /(?s)description='''.*?'''/].collect { (toml =~ it)[0] }.join('\n')
+    inputs.properties values
+    from('resources') { expand values }
+}
+
+tasks.named('jar') {
+    from('../../LICENSE')
+    exclude 'com/iamababymod/gametest/**', 'data/iamababymod/structures/floor.nbt'
+}
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.compilerArgs += ['-Xmaxerrs', '3000', '-proc:none']
+}
+
+// Проверки рассчитаны на плоский мир; Forge 1.20.1 берёт его вид из server.properties
+tasks.named('runGameTestServer') {
+    doFirst {
+        file('run').mkdirs()
+        file('run/server.properties').text = 'level-type=minecraft\\:flat\ngenerate-structures=false\nspawn-monsters=false\n'
+    }
+}
