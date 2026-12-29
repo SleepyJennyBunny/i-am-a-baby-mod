@@ -71,6 +71,10 @@ This mod is made by a small team of friends and enthusiasts, and most of the cod
 
 So the mod is free to share, change and build on, under the MIT License. Send a pull request, invent a new scenario, or just come and talk to us in [Issues](https://github.com/SleepyJennyBunny/i-am-a-baby-mod/issues). New friends are always welcome!
 
+## Say thank you
+
+The mod is free and always will be. If you want to say thank you, there is a [Patreon page](https://www.patreon.com/cw/sleepyjenny). Nothing in the mod is locked behind it.
+
 ## Credits
 
 - Cartoons: *Caminandes: Llama Drama*, *Gran Dillama*, *Llamigos* (CC BY 3.0), *WING IT!* and *Glass Half* (CC BY 4.0), by Blender Studio / Blender Institute and their authors. Resized to 240p.
@@ -91,6 +95,8 @@ The mod itself: © 2026 Sleepy Jenny, MIT License. The cartoons, the elevenlabs.
 Мод проверяли в одиночной игре. Выделенный сервер и игру вдвоём ещё не проверяли, поэтому сначала сделай копию мира.
 
 Мод сделала команда друзей-энтузиастов, а большую часть кода написал Claude. Поэтому мод свободен: его можно распространять, менять и дополнять по лицензии MIT, иначе няня бы нас пожурила. Присылайте свои изменения, придумывайте новые сценарии и пишите нам в [Issues](https://github.com/SleepyJennyBunny/i-am-a-baby-mod/issues). Мы рады новым друзьям!
+
+Мод бесплатный и таким останется. Если хочется сказать спасибо, есть [страница на Patreon](https://www.patreon.com/cw/sleepyjenny).
 
 **Автор: Sleepy Jenny**
 
