@@ -2667,4 +2667,103 @@ public class ModTests {
             h.assertTrue(nanny.getMainHandItem().isEmpty(), "миску убрала");
         });
     }
+
+    private static com.iamababymod.diaper.SheepGame sheep(java.util.List<com.iamababymod.diaper.SheepGame.Event> heard) {
+        return new com.iamababymod.diaper.SheepGame(heard::add);
+    }
+
+    /** Нажатие у самой земли не пропадает: овечка прыгает в тот же такт, что и приземляется. */
+    @GameTest(template = FLOOR)
+    public static void sheepJumpsAtOnce(GameTestHelper h) {
+        int air = 0;
+        var plain = sheep(new java.util.ArrayList<>());
+        plain.press();
+        do {
+            plain.tick();
+            air++;
+        } while (plain.y > 0);
+        plain.press();
+        plain.tick();
+        h.assertTrue(plain.y > 3, "сразу после приземления прыгает во всю силу: " + plain.y);
+        for (int early = 1; early <= 2; early++) { // чуть раньше земли
+            var game = sheep(new java.util.ArrayList<>());
+            game.press();
+            for (int i = 0; i < air - early; i++) {
+                game.tick();
+            }
+            h.assertTrue(game.y > 0, "ещё в воздухе");
+            game.press();
+            for (int i = 0; i < early + 6; i++) {
+                game.tick();
+            }
+            h.assertTrue(game.y > 10, "нажали за " + early + " до земли, прыжок полный: " + game.y);
+        }
+        var twice = sheep(new java.util.ArrayList<>());
+        twice.press();
+        for (int i = 0; i < 10; i++) {
+            twice.tick();
+        }
+        twice.press();
+        while (twice.y + 4 * twice.vy > 0 || twice.vy > 0) {
+            twice.tick();
+        }
+        twice.press(); // оба прыжка потрачены, земля совсем рядом
+        for (int i = 0; i < 9; i++) {
+            twice.tick();
+        }
+        h.assertTrue(twice.y > 10, "после двойного прыжка тоже: " + twice.y);
+        h.succeed();
+    }
+
+    /** Три сердечка: три задетых заборчика, отдых, новый забег. Кувырок прыгать не мешает. */
+    @GameTest(template = FLOOR)
+    public static void sheepThreeLives(GameTestHelper h) {
+        var heard = new java.util.ArrayList<com.iamababymod.diaper.SheepGame.Event>();
+        var game = sheep(heard);
+        while (game.score < 2) {
+            if (game.jumpTime()) {
+                game.press();
+            }
+            game.tick();
+        }
+        for (int left = 2; left >= 0; left--) {
+            for (int i = 0; i < 400 && game.lives > left; i++) {
+                game.tick();
+            }
+            h.assertTrue(game.lives == left, "осталось " + left + ", а в игре " + game.lives);
+            h.assertTrue(game.resting() == (left == 0), "отдыхает только без сердечек");
+            if (left > 0) {
+                game.press();
+                game.tick();
+                h.assertTrue(game.y > 3, "прыгает и посреди кувырка: " + game.y);
+            }
+        }
+        h.assertTrue(heard.getLast() == com.iamababymod.diaper.SheepGame.Event.REST, "прилегла: " + heard);
+        float run = game.run;
+        game.press();
+        game.tick();
+        h.assertTrue(game.resting() && game.run == run, "случайное нажатие новый забег не начинает");
+        for (int i = 0; i < com.iamababymod.diaper.SheepGame.BREATH; i++) {
+            game.tick();
+        }
+        game.press();
+        h.assertTrue(game.lives == 3 && game.score == 0 && game.best == 2, "новый забег, а лучший счёт помним: " + game.best);
+        h.succeed();
+    }
+
+    /** Кто прыгает вовремя, бежит долго: нажатие на светлой полоске всегда выручает. */
+    @GameTest(template = FLOOR)
+    public static void sheepIsFair(GameTestHelper h) {
+        for (int round = 0; round < 20; round++) {
+            var game = sheep(new java.util.ArrayList<>());
+            for (int i = 0; i < 4000; i++) {
+                if (game.jumpTime()) {
+                    game.press();
+                }
+                game.tick();
+            }
+            h.assertTrue(game.lives == 3 && game.score > 50, "сердечек " + game.lives + ", заборчиков " + game.score);
+        }
+        h.succeed();
+    }
 }

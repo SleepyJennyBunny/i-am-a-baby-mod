@@ -135,8 +135,8 @@ public final class SleepyClient {
     private static void dream(LocalPlayer player) {
         DiaperData d = player.getData(MyMod.DIAPER_DATA);
         if (!player.isSleeping() || !d.asleep) {
-            if (dreamTicks > Eyes.SPAN && d.lastDream == 2 && Dreams.score > 0) {
-                player.displayClientMessage(Component.translatable("message.iamababymod.sheep_result", Dreams.score), false);
+            if (dreamTicks > Eyes.SPAN && d.lastDream == 2 && Dreams.game.best > 0) {
+                player.displayClientMessage(Component.translatable("message.iamababymod.sheep_result", Dreams.game.best), false);
             }
             dreamTicks = 0;
             return;
@@ -148,7 +148,7 @@ public final class SleepyClient {
             Dreams.startSheep();
         }
         if (d.dream == 2 && dreamTicks > Eyes.SPAN) {
-            Dreams.tickSheep();
+            Dreams.game.tick();
         }
         if (d.dream == 3 && (dreamTicks - Eyes.SPAN) % 310 == 1 && dreamTicks > Eyes.SPAN) {
             player.playSound(MyMod.SOUND_MOBILE.get(), 0.7F, 1);
@@ -183,7 +183,7 @@ public final class SleepyClient {
             return;
         }
         if (event.getScreen() instanceof InBedChatScreen && event.getKeyCode() == GLFW.GLFW_KEY_SPACE && countingSheep()) {
-            Dreams.jump();
+            Dreams.game.press();
             event.setCanceled(true);
         }
     }
@@ -198,7 +198,7 @@ public final class SleepyClient {
     private static void onMouse(ScreenEvent.MouseButtonPressed.Pre event) {
         if (event.getScreen() instanceof InBedChatScreen screen && countingSheep()
                 && screen.children().stream().noneMatch(c -> c.isMouseOver(event.getMouseX(), event.getMouseY()))) {
-            Dreams.jump();
+            Dreams.game.press();
             event.setCanceled(true);
         }
     }
@@ -454,12 +454,19 @@ public final class SleepyClient {
         }
         if (d.dream == 2 && alpha > 0.5F) {
             var font = Minecraft.getInstance().font;
-            g.drawCenteredString(font, Component.translatable("message.iamababymod.sheep_score", Dreams.score), w / 2, 14, 0xFFFFFF);
-            if (Dreams.stars > 0) {
-                g.drawCenteredString(font, Component.translatable("message.iamababymod.sheep_stars", Dreams.stars), w / 2, 26, 0xFFE48A);
+            g.drawCenteredString(font, Component.translatable("message.iamababymod.sheep_score", Dreams.game.score), w / 2, 14, 0xFFFFFF);
+            Dreams.hearts(g, time, w / 2, 32, alpha);
+            if (Dreams.game.stars > 0) {
+                g.drawCenteredString(font, Component.translatable("message.iamababymod.sheep_stars", Dreams.game.stars), w / 2, 42, 0xFFE48A);
             }
-            if (Dreams.score < 3) {
-                g.drawCenteredString(font, Component.translatable("message.iamababymod.wake_hint"), w / 2, h / 5, 0xD6E4FF);
+            int below = Math.max(h / 5, 56);
+            if (Dreams.game.resting()) {
+                g.drawCenteredString(font, Component.translatable("message.iamababymod.sheep_rest", Dreams.game.best), w / 2, below, 0xFFFFFF);
+                if (Dreams.game.mayRestart()) {
+                    g.drawCenteredString(font, Component.translatable("message.iamababymod.sheep_again"), w / 2, below + 14, 0xD6E4FF);
+                }
+            } else if (Dreams.game.score < 3) {
+                g.drawCenteredString(font, Component.translatable("message.iamababymod.wake_hint"), w / 2, below, 0xD6E4FF);
             }
         }
     }
@@ -494,6 +501,6 @@ public final class SleepyClient {
 
     /** Для показа в gradlew runDemo. */
     public static boolean demoJumpTime() {
-        return Dreams.jumpTime();
+        return Dreams.game.jumpTime();
     }
 }

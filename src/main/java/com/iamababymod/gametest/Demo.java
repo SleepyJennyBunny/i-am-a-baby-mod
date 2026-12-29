@@ -2863,7 +2863,36 @@ public class Demo {
         d.theme = theme;
     }
 
+    /** Тридцатая часть, DEMO_PART=30: овечка прыгает, теряет три сердечка, отдыхает и бежит снова. */
+    private static void planSheep(Minecraft mc) {
+        cmd(mc, "time set 14000", "gamemode survival", "kill @e[type=!player]", "setblock 0 -60 4 pink_bed[facing=south,part=foot]", "setblock 0 -60 5 pink_bed[facing=south,part=head]", "setblock 1 -60 5 iamababymod:teddy_bear", "tp @s 0.5 -60 2.5");
+        server(mc, (n, p) -> p.startSleepInBed(new BlockPos(0, -60, 5)));
+        step(40, () -> mc.getSingleplayerServer().execute(() -> {
+            DiaperData d = mc.getSingleplayerServer().getPlayerList().getPlayers().getFirst().getData(MyMod.DIAPER_DATA);
+            d.calm = 100;
+            d.dreamTicks = 6000;
+        }));
+        step(30, () -> dream(mc, 2, 0));
+        step(4, () -> mc.getSingleplayerServer().execute(() -> mc.getSingleplayerServer().getPlayerList().getPlayers().getFirst().getData(MyMod.DIAPER_DATA).dreamTicks = 6000));
+        for (int i = 0; i < 640; i++) {
+            int n = i;
+            step(1, () -> { // сначала играем, потом ловим все заборчики, отдыхаем и начинаем снова
+                if (com.iamababymod.client.SleepyClient.demoJumpTime() && (n < 230 || n > 560) || n == 540) {
+                    mc.keyboardHandler.keyPress(mc.getWindow().getWindow(), 32, 0, 1, 0);
+                }
+            });
+            if (i % 20 == 19) {
+                step(1, () -> Screenshot.grab(mc.gameDirectory, "300_sheep_" + (n / 20 + 10) + ".png", mc.getMainRenderTarget(), m -> {}));
+            }
+        }
+        step(20, mc::stop);
+    }
+
     private static void plan(Minecraft mc) {
+        if ("30".equals(System.getenv("DEMO_PART"))) {
+            planSheep(mc);
+            return;
+        }
         if ("2".equals(System.getenv("DEMO_PART"))) {
             planCloseUp(mc);
             return;

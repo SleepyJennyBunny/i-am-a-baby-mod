@@ -2,6 +2,7 @@ package com.iamababymod.client;
 
 import com.mojang.blaze3d.systems.RenderSystem;
 import com.iamababymod.MyMod;
+import com.iamababymod.diaper.SheepGame;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
@@ -250,129 +251,33 @@ final class Dreams {
         act(g, actor("teddy", Move.FLOAT, 0.5F, 0.86F, 3, 0.18F, 2), time, 0, 0, w, h, px, alpha);
     }
 
-    // Мини-игра «овечки»: наша овечка бежит, заборчики едут навстречу. Все размеры в сотых долях высоты экрана.
+    // Мини-игра «овечки»: наша овечка бежит, заборчики едут навстречу. Правила лежат в diaper/SheepGame.
 
-    private static final float GROUND = 80, HOME = 46, GRAVITY = 0.3F, JUMP = 3.35F, CLEAR = 8;
-    private static final int TRAIL = 120;
-
-    private static class Thing {
-        float x;
-        final float y;
-        final boolean star;
-        boolean done, fallen;
-
-        Thing(float x, float y, boolean star) {
-            this.x = x;
-            this.y = y;
-            this.star = star;
-        }
-    }
-
-    static int score, stars;
-    private static final List<Thing> THINGS = new ArrayList<>();
-    /** Высота овечки в прошлые тики: по ней прыгают те, кто бежит следом. */
-    private static final float[] HISTORY = new float[TRAIL];
-    private static float y, oldY, vy, run, oldRun, speed;
-    private static int jumps, tumble, clock, landed, cheer, fences;
-    private static boolean pressed;
+    private static final float GROUND = 80, HOME = SheepGame.HOME;
+    static SheepGame game = new SheepGame(Dreams::sound);
 
     static void startSheep() {
-        THINGS.clear();
-        java.util.Arrays.fill(HISTORY, 0);
-        score = stars = jumps = tumble = clock = cheer = fences = 0;
-        landed = 99;
-        y = oldY = vy = run = oldRun = 0;
-        speed = 1.25F;
-        pressed = false;
-        addFence(HOME + 105);
+        game = new SheepGame(Dreams::sound);
     }
 
-    private static void addFence(float x) {
-        THINGS.add(new Thing(x, 0, false));
-        if (++fences > 2 && fences % 2 == 1) { // звёздочки висят дугой: по ним видно, как прыгать
-            for (int i = -1; i <= 1; i++) {
-                THINGS.add(new Thing(x + i * 9, 25 - Math.abs(i) * 5, true));
-            }
+    private static void sound(SheepGame.Event event) {
+        var player = net.minecraft.client.Minecraft.getInstance().player;
+        if (player == null) {
+            return;
         }
-    }
-
-    /** Заборчик уже близко: самое время прыгать. */
-    public static boolean jumpTime() {
-        return y == 0 && tumble == 0 && THINGS.stream().anyMatch(t -> !t.star && !t.done && t.x > HOME + 8 && t.x < HOME + 24);
-    }
-
-    /** Прыжок, а в воздухе ещё один, поменьше. */
-    static void jump() {
-        pressed = true;
-        hop();
-    }
-
-    private static void hop() {
-        if (tumble == 0 && jumps < 2) {
-            vy = jumps == 0 ? JUMP : JUMP * 0.75F;
-            jumps++;
-            net.minecraft.client.Minecraft mc = net.minecraft.client.Minecraft.getInstance();
-            if (mc.player != null) {
-                mc.player.playSound(MyMod.SOUND_TEDDY.get(), 0.25F, jumps == 1 ? 1.3F : 1.6F);
-            }
-        }
-    }
-
-    static void tickSheep() {
-        clock++;
-        landed++;
-        oldY = y;
-        oldRun = run;
-        cheer = Math.max(0, cheer - 1);
-        tumble = Math.max(0, tumble - 1);
-        run += speed;
-        if (y > 0 || vy > 0) {
-            y = Math.max(0, y + vy);
-            vy -= GRAVITY;
-            if (y == 0) {
-                vy = 0;
-                jumps = 0;
-                landed = 0;
-            }
-        }
-        System.arraycopy(HISTORY, 0, HISTORY, 1, TRAIL - 1);
-        HISTORY[0] = y;
-        float last = 0;
-        for (Thing thing : THINGS) {
-            float before = thing.x;
-            thing.x -= speed;
-            last = Math.max(last, thing.star ? 0 : thing.x);
-            if (thing.star && !thing.done && Math.abs(thing.x - HOME) < 7 && Math.abs(thing.y - y) < 10) {
-                thing.done = true;
-                stars++;
-                net.minecraft.client.Minecraft.getInstance().player.playSound(MyMod.SOUND_LULLABY.get(), 0.4F, 1.2F + stars % 5 * 0.12F);
-            }
-            if (!thing.star && !thing.done) {
-                if (!pressed && score == 0 && thing.x < HOME + 17 && y == 0) {
-                    hop(); // первый прыжок овечка показывает сама
-                }
-                if (before >= HOME && thing.x < HOME) {
-                    thing.done = true;
-                    if (y < CLEAR) { // задела: кувыркнулась и бежит дальше, счёт не пропадает
-                        thing.fallen = true;
-                        tumble = 22;
-                    } else {
-                        score++;
-                        cheer = 24;
-                        speed = Math.min(2.1F, speed + 0.045F);
-                    }
-                }
-            }
-        }
-        THINGS.removeIf(thing -> thing.x < -30);
-        if (last < HOME + 110) {
-            addFence(last + 88 + (float) Math.random() * 40);
+        switch (event) {
+            case HOP -> player.playSound(MyMod.SOUND_TEDDY.get(), 0.25F, 1.3F);
+            case AIR_HOP -> player.playSound(MyMod.SOUND_TEDDY.get(), 0.25F, 1.6F);
+            case STAR -> player.playSound(MyMod.SOUND_LULLABY.get(), 0.4F, 1.2F + game.stars % 5 * 0.12F);
+            case BUMP -> player.playSound(MyMod.SOUND_TEDDY.get(), 0.25F, 0.8F);
+            case REST -> player.playSound(MyMod.SOUND_LULLABY.get(), 0.4F, 0.8F);
         }
     }
 
     static void sheep(GuiGraphics g, float time, float partial, int w, int h, float alpha) {
         int px = pixel(h);
-        float unit = h / 100F, ground = GROUND * unit, moved = Mth.lerp(partial, oldRun, run), ride = speed * partial;
+        boolean rest = game.resting();
+        float unit = h / 100F, ground = GROUND * unit, moved = Mth.lerp(partial, game.oldRun, game.run), ride = rest ? 0 : game.speed * partial;
         draw(g, MEADOW, time, 0, 0, w, h, alpha);
         for (int i = 0; i < w / unit / 95 + 2; i++) { // деревья подальше едут медленнее
             sprite(g, "tree", (i * 95 + 20 - Mth.positiveModulo(moved * 0.5F, 95)) * unit, ground - 17 * unit, px * 2, 0.75F, 0.75F, 0, alpha);
@@ -383,7 +288,7 @@ final class Dreams {
             g.fill((int) at, (int) (ground + 6 * unit), (int) at + 5 * px, (int) (ground + 6 * unit) + px, grass);
             g.fill((int) (at + 11 * unit), (int) (ground + 13 * unit), (int) (at + 11 * unit) + 7 * px, (int) (ground + 13 * unit) + px, grass);
         }
-        for (Thing thing : THINGS) {
+        for (SheepGame.Thing thing : game.things) {
             float at = (thing.x - ride) * unit;
             if (thing.star) {
                 if (!thing.done) {
@@ -397,27 +302,42 @@ final class Dreams {
                 sprite(g, "fence", at, ground - 6 * unit, px, 1, 1, thing.fallen ? 80 : 0, alpha);
             }
         }
-        for (int i = Math.min(score, 5); i >= 1; i--) { // кто уже перепрыгнул, бежит следом
-            int delay = Math.min(TRAIL - 1, Math.round(i * 9 / speed));
-            follower(g, "sheep", (HOME - i * 9) * unit, ground, HISTORY[delay], time + i * 5, unit, px, alpha * 0.92F);
+        for (int i = Math.min(game.score, 5); i >= 1; i--) { // кто уже перепрыгнул, бежит следом
+            int delay = Math.min(SheepGame.TRAIL - 1, Math.round(i * 9 / game.speed));
+            follower(g, "sheep", (HOME - i * 9) * unit, ground, game.history[delay], rest ? 0 : time + i * 5, unit, px, alpha * 0.92F);
         }
-        float high = Mth.lerp(partial, oldY, y);
+        float high = Mth.lerp(partial, game.oldY, game.y);
         shadow(g, HOME * unit, ground, 17 * unit, high / 22, px, alpha);
-        float turn = tumble > 0 ? (22 - tumble + partial) / 22 * 360 : y > 0 ? -vy * 5 : 0;
-        float squash = landed < 6 ? (6 - landed) / 6F * 0.25F : 0, bounce = y > 0 ? 0 : Math.abs(Mth.sin(time * 0.45F)) * 1.6F;
-        float tall = y > 0 ? 1.08F : 1 - squash;
+        float turn = game.tumble > 0 ? (SheepGame.TUMBLE - game.tumble + partial) / SheepGame.TUMBLE * 360 : game.y > 0 ? -game.vy * 5 : 0;
+        boolean lying = rest && game.tumble == 0 && game.y == 0;
+        float squash = lying ? 0.28F + Mth.sin(time * 0.08F) * 0.04F : game.landed < 6 ? (6 - game.landed) / 6F * 0.25F : 0, bounce = game.y > 0 || rest ? 0 : Math.abs(Mth.sin(time * 0.45F)) * 1.6F;
+        float tall = game.y > 0 ? 1.08F : 1 - squash;
         sprite(g, "sheep", HOME * unit, ground - (high + bounce + 7) * unit, px, (2 - tall) * 1.15F, tall * 1.15F, turn, alpha);
         var font = net.minecraft.client.Minecraft.getInstance().font;
         int white = (int) (alpha * 255) << 24 | 0xFFFFFF;
         if (alpha > 0.3F) {
-            if (tumble > 0) {
+            if (lying) {
+                words(g, font, Component.literal("z-z-z"), (HOME + 9) * unit, ground - (25 + Mth.sin(time * 0.08F) * 1.5F) * unit, white);
+            } else if (game.tumble > 0 && !rest) {
                 words(g, font, Component.translatable("message.iamababymod.sheep_oops"), HOME * unit, ground - 32 * unit, white);
-            } else if (cheer > 0) {
-                words(g, font, Component.literal("+1"), HOME * unit, ground - (26 + (24 - cheer) * 0.4F) * unit, (int) (alpha * 255) << 24 | 0xFFE48A);
+            } else if (game.cheer > 0) {
+                words(g, font, Component.literal("+1"), HOME * unit, ground - (26 + (SheepGame.CHEER - game.cheer) * 0.4F) * unit, (int) (alpha * 255) << 24 | 0xFFE48A);
             }
-            if (score < 3 && jumpTime()) {
+            if (game.score < 3 && game.jumpTime()) {
                 words(g, font, Component.translatable("message.iamababymod.sheep_now"), HOME * unit, ground - 30 * unit, (int) (alpha * 255) << 24 | 0xFFE48A);
             }
+        }
+    }
+
+    /** Три сердечка: сколько раз ещё можно задеть заборчик. Только что потерянное мигает. */
+    static void hearts(GuiGraphics g, float time, int cx, int cy, float alpha) {
+        int a = (int) (alpha * 150) << 24 | 0x100A18; // тёмная подложка: сердечки видно и на фоне звёздочек
+        g.fill(cx - 23, cy - 8, cx + 23, cy + 8, a);
+        g.fill(cx - 24, cy - 7, cx - 23, cy + 7, a);
+        g.fill(cx + 23, cy - 7, cx + 24, cy + 7, a);
+        for (int i = 0; i < SheepGame.LIVES; i++) {
+            boolean blink = i == game.lives && game.tumble > 0 && (int) time / 3 % 2 == 0;
+            sprite(g, i < game.lives || blink ? "heart" : "heart_empty", cx + (i - (SheepGame.LIVES - 1) / 2F) * 13, cy, 1, 1, 1, 0, alpha);
         }
     }
 
@@ -425,8 +345,8 @@ final class Dreams {
     static void fan(GuiGraphics g, float time, int w, int h, float alpha) {
         int px = pixel(h);
         float unit = h / 100F, x = w - 34 * unit, ground = GROUND * unit + 9 * unit;
-        float up = cheer > 0 ? Math.abs(Mth.sin((24 - cheer) * 0.4F)) * 7 : Math.abs(Mth.sin(time * 0.12F)) * 1.5F, sway = Mth.sin(time * 0.12F) * 4;
-        String says = tumble > 0 ? "oops" : cheer > 0 ? "hooray" : score < 3 && jumpTime() ? "now" : score >= 10 ? "ten" : (int) time / 90 % 2 == 0 ? "go" : "love";
+        float up = game.cheer > 0 ? Math.abs(Mth.sin((SheepGame.CHEER - game.cheer) * 0.4F)) * 7 : Math.abs(Mth.sin(time * 0.12F)) * 1.5F, sway = Mth.sin(time * 0.12F) * 4;
+        String says = game.resting() ? "again" : game.tumble > 0 ? "oops" : game.cheer > 0 ? "hooray" : game.score < 3 && game.jumpTime() ? "now" : game.score >= 10 ? "ten" : (int) time / 90 % 2 == 0 ? "go" : "love";
         shadow(g, x, ground, 22 * unit, up / 12, px, alpha);
         float feet = ground - up * unit, scale = 2 * px;
         sprite(g, "teddy", x, feet - 17 * scale / 2, 2 * px, 1, 1, sway * 0.6F, alpha);

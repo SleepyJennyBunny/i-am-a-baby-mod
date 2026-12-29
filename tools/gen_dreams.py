@@ -1,6 +1,6 @@
 """Пиксельные герои снов (client/Dreams.java), иконка мобиля и коврик. Запуск из папки iamababymod: python tools/gen_dreams.py"""
 import pathlib
-from PIL import Image, ImageDraw
+from PIL import Image, ImageColor, ImageDraw
 T = pathlib.Path('src/main/resources/assets/iamababymod/textures')
 OUT = T/'gui/dream'; OUT.mkdir(parents=True, exist_ok=True)
 C = dict(w='#fff8f0', k='#3a2c44', p='#f7a8c4', r='#e8637f', o='#f2a154', y='#ffd966', g='#86c98a', G='#4f9462', b='#7fb4ee', B='#4a74c9', l='#b9a5e8', L='#8567c4', n='#a9744f', N='#7a4f36', s='#c9d2e0', S='#8b97ad', c='#ffe9c9', t='#7de0d2')
@@ -70,6 +70,14 @@ art('cake', 21, 21, ('r','p',1,12,19,19), ('r','c',1,15,19,17), ('r','b',4,6,16,
 art('balloon', 13, 22, ('e','r',0,0,12,13), ('g','r',6,12,8,15,4,15), ('p','w',3,3), ('p','w',3,4), ('p','w',4,2), ('l','s',6,16,7,18), ('l','s',7,18,6,21))
 art('drawing', 21, 23, ('r','w',0,1,20,22), ('l','s',0,22,20,22), ('e','y',12,4,17,9), ('r','r',4,12,10,18), ('g','n',2,12,12,12,7,7), ('r','b',6,14,8,18), ('l','g',2,19,18,19), ('l','g',15,14,15,18), ('p','p',15,13), ('p','p',14,14), ('p','p',16,14), ('r','p',9,0,11,2))
 art('cloud', 22, 10, ('e','w',0,3,9,9), ('e','w',5,0,15,9), ('e','w',12,3,21,9))
+for name, edge, fill, light in (('heart', '#c4487c', '#ff8fb8', '#ffe0ec'), ('heart_empty', '#8a7fa8', '#4a3f66', '#4a3f66')): # жизни овечки
+    im = Image.new('RGBA', (11, 10)); shape = ['..XX...XX..', '.XXXX.XXXX.', 'XXXXXXXXXXX', 'XXXXXXXXXXX', 'XXXXXXXXXXX', '.XXXXXXXXX.', '..XXXXXXX..', '...XXXXX...', '....XXX....', '.....X.....']
+    full = lambda x, y: 0 <= x < 11 and 0 <= y < 10 and shape[y][x] == 'X'
+    for y in range(10):
+        for x in range(11):
+            if full(x, y): im.putpixel((x, y), ImageColor.getrgb(fill if all(full(x+i, y+j) for i, j in ((1,0),(-1,0),(0,1),(0,-1))) else edge) + (255,))
+    for x, y in ((2, 2), (3, 2), (2, 3)): im.putpixel((x, y), ImageColor.getrgb(light) + (255,))
+    im.save(OUT/(name + '.png'))
 print(len(list(OUT.glob('*.png'))), 'героев снов')
 
 # Мобиль в инвентаре: перекладина, нитки, звёздочка, луна и облачко
