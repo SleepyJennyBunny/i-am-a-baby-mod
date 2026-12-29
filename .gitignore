@@ -39,4 +39,5 @@ run/
 repo/
 !**/src/**/repo/
 run-demo
+__pycache__/
 run-check
