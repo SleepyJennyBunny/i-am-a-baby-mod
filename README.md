@@ -2,6 +2,8 @@
 
 # I am a Baby Mod
 
+**🍼 We live here: [imababyofficial.space](https://imababyofficial.space/en/)** Come say hi to the nannies!
+
 **Made by [Sleepy Jenny](https://github.com/SleepyJennyBunny)** 🐰
 
 You are the little one now. There is a nanny in the village, and she has already noticed you.
@@ -87,6 +89,8 @@ The mod is free and always will be. If you want to say thank you, there is a [Pa
 The mod itself: © 2026 Sleepy Jenny, MIT License. The cartoons, the elevenlabs.io recordings, the Freesound sounds and JCodec keep their own terms.
 
 ## По-русски
+
+**🍼 Мы тут: [imababyofficial.space](https://imababyofficial.space)** Заходи к няням в гости!
 
 Теперь ты маленький. В деревне живёт няня, и она тебя уже заметила. За тебя, да и за себя, она постоять умеет.
 
