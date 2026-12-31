@@ -12,6 +12,14 @@ I am a Baby Mod adds a full nursery, a playground, a world made of dreams and na
 
 **Minecraft 1.21.1, NeoForge. English and Russian, both with voices.**
 
+## Play with us online
+
+The nannies have a website, and you can play right there:
+
+- **A game.** Help the little sheep jump over the fences.
+- **[Drawing](https://imababyofficial.space/en/#draw).** Crayons, stickers and an empty page, all yours.
+- **[A letter to your nanny](https://imababyofficial.space/en/#write).** Write it, draw on it and send it.
+
 ## Download
 
 **[Get the latest version](https://github.com/SleepyJennyBunny/i-am-a-baby-mod/releases/latest)**: download the `.jar` file from the Assets list.
@@ -91,6 +99,8 @@ The mod itself: © 2026 Sleepy Jenny, MIT License. The cartoons, the elevenlabs.
 ## По-русски
 
 **🍼 Мы тут: [imababyofficial.space](https://imababyofficial.space)** Заходи к няням в гости!
+
+А ещё на сайте можно поиграть: помоги овечке перепрыгнуть заборчики, порисуй с наклейками в [рисовалке](https://imababyofficial.space/#draw) и отправь [письмо няне](https://imababyofficial.space/#write), прямо на нём тоже можно рисовать.
 
 Теперь ты маленький. В деревне живёт няня, и она тебя уже заметила. За тебя, да и за себя, она постоять умеет.
 
