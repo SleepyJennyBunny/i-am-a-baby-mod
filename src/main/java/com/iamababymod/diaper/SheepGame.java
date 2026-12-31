@@ -10,11 +10,11 @@ public final class SheepGame {
 
     public static final float HOME = 46, CLEAR = 8;
     public static final int TRAIL = 120, LIVES = 3, TUMBLE = 22, CHEER = 24;
-    /** Скорость растёт с каждым заборчиком, но не выше TOP: дальше проигрывают только от невнимательности. */
-    public static final float SLOW = 1.25F, TOP = 2.1F, FASTER = 0.045F;
-    /** Между заборчиками всегда есть время на самый долгий двойной прыжок (около 40 тактов) и ещё почти секунда, чтобы опомниться. */
-    public static final int GAP_TICKS = 58;
-    private static final float GAP = 88;
+    /** Числа те же, что в игре на сайте мода: меняешь здесь, меняй и там. Скорость растёт с каждым заборчиком и к семнадцатому доходит до TOP, но не выше: дальше проигрывают только от невнимательности. */
+    public static final float SLOW = 1.25F, TOP = 3.15F, FASTER = 0.112F;
+    /** Между заборчиками помещается даже самый долгий двойной прыжок (около 40 тактов): приземлилась и сразу можно снова. */
+    public static final int GAP_TICKS = 42;
+    private static final float GAP = 70;
     private static final float GRAVITY = 0.3F, JUMP = 3.35F;
     /** Сколько тактов помним нажатие, пришедшее чуть раньше приземления. */
     private static final int WISH = 6;
@@ -82,9 +82,18 @@ public final class SheepGame {
         return resting() && rest >= BREATH;
     }
 
+    /** Светлая полоска, с которой пора прыгать: чем быстрее бежим, тем она длиннее. */
+    public float stripNear() {
+        return Math.max(8, speed * 3.3F);
+    }
+
+    public float stripFar() {
+        return Math.max(24, speed * 14);
+    }
+
     /** Заборчик уже близко: самое время прыгать. */
     public boolean jumpTime() {
-        return !resting() && y == 0 && things.stream().anyMatch(t -> !t.star && !t.done && t.x > HOME + 8 && t.x < HOME + 24);
+        return !resting() && y == 0 && things.stream().anyMatch(t -> !t.star && !t.done && t.x > HOME + stripNear() && t.x < HOME + stripFar());
     }
 
     /** Прыжок, а в воздухе ещё один, поменьше. Нажатие у самой земли не пропадает: овечка оттолкнётся, как только коснётся её. */

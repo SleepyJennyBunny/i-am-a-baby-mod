@@ -2780,6 +2780,7 @@ public class ModTests {
             stars += (int) game.things.stream().filter(t -> t.star && !t.done && t.x < 30).count();
             game.tick();
             h.assertTrue(game.speed <= com.iamababymod.diaper.SheepGame.TOP, "быстрее предела: " + game.speed);
+            h.assertTrue(game.score < 17 || game.speed > com.iamababymod.diaper.SheepGame.TOP - 0.01F, "к семнадцатому заборчику уже предел: " + game.speed);
         }
         h.assertTrue(stars == 0 && game.lives == 3 && game.speed == com.iamababymod.diaper.SheepGame.TOP && game.stars > 100, "упущено " + stars + ", сердечек " + game.lives + ", поймано " + game.stars);
         h.succeed();
@@ -2812,7 +2813,7 @@ public class ModTests {
             }
             h.assertTrue(game.lives == 3, "заборчик, который нельзя было взять: счёт " + game.score);
         }
-        h.assertTrue(least > 14, "времени после приземления, тактов: " + least);
+        h.assertTrue(least > 2, "времени после приземления, тактов: " + least);
         h.succeed();
     }
 

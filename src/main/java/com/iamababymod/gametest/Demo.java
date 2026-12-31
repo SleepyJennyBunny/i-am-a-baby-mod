@@ -2876,6 +2876,9 @@ public class Demo {
         step(4, () -> mc.getSingleplayerServer().execute(() -> mc.getSingleplayerServer().getPlayerList().getPlayers().getFirst().getData(MyMod.DIAPER_DATA).dreamTicks = 6000));
         for (int i = 0; i < 640; i++) {
             int n = i;
+            if (n == 90) {
+                step(1, com.iamababymod.client.SleepyClient::demoTopSpeed);
+            }
             step(1, () -> { // сначала играем, потом ловим все заборчики, отдыхаем и начинаем снова
                 if (com.iamababymod.client.SleepyClient.demoJumpTime() && (n < 230 || n > 560) || n == 540) {
                     mc.keyboardHandler.keyPress(mc.getWindow().getWindow(), 32, 0, 1, 0);

@@ -296,8 +296,8 @@ final class Dreams {
                 }
             } else {
                 if (!thing.done) { // светлая полоска перед заборчиком: отсюда пора прыгать
-                    float near = 1 - Mth.clamp(Math.abs(thing.x - HOME - 16) / 40, 0, 1);
-                    g.fill((int) (at - 24 * unit), (int) ground, (int) (at - 9 * unit), (int) (ground + 2 * unit), (int) (alpha * (70 + 150 * near)) << 24 | 0xFFE48A);
+                    float near = 1 - Mth.clamp(Math.abs(thing.x - HOME - (game.stripNear() + game.stripFar()) / 2) / 40, 0, 1);
+                    g.fill((int) (at - game.stripFar() * unit), (int) ground, (int) (at - (game.stripNear() + 1) * unit), (int) (ground + 2 * unit), (int) (alpha * (70 + 150 * near)) << 24 | 0xFFE48A);
                 }
                 sprite(g, "fence", at, ground - 6 * unit, px, 1, 1, thing.fallen ? 80 : 0, alpha);
             }

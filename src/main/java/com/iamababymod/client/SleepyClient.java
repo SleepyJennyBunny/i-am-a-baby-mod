@@ -503,4 +503,9 @@ public final class SleepyClient {
     public static boolean demoJumpTime() {
         return Dreams.game.jumpTime();
     }
+
+    /** Для показа: сразу предельная скорость. */
+    public static void demoTopSpeed() {
+        Dreams.game.speed = com.iamababymod.diaper.SheepGame.TOP;
+    }
 }
