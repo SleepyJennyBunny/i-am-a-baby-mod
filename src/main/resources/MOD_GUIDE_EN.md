@@ -39,7 +39,7 @@ The full list with recipes and jokes is in the game: the pink **catalog**. In cr
 | Big snowball | `snowman` | Three balls, coal, a carrot, wool (scarf color). Right-click a finished one to hug it. Melts in hot places and near bright fire |
 | Sleds, four colors | `sled_pink`, `sled_blue`, `sled_mint`, `sled_lilac` | Right-click the ground to place. Forward to push off, back to brake. Hit an empty one to pick it up |
 | Memory album | `album` | Right-click to look at the pictures. A nanny gives you the first one |
-| Crayons | `crayons` | Right-click: a 24×24 sheet, 16 colors, three widths, fill, undo |
+| Crayons | `crayons` | Right-click: a 24×24 sheet, 16 colors, crayon, pencil, marker and watercolors, five widths, eraser, fill, undo |
 | Drawing | `drawing` | Right-click to look. Give it to a nanny and she hangs it on a fridge. Right-click a fridge to hang it yourself |
 | Plasma TV with ears | `tv` | 3 by 2 blocks, a remote, five cartoons and your own videos |
 | Stove, sink, washing machine, ironing board, floor lamp, cabinet | `stove`, `sink`, `washer`, `ironing_board`, `floor_lamp`, `cabinet` | Right-click to use; the nanny does chores with them |

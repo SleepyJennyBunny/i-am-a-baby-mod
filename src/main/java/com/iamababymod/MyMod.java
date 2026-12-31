@@ -533,7 +533,7 @@ public class MyMod {
     }
 
     private static void registerPayloads(RegisterPayloadHandlersEvent event) {
-        PayloadRegistrar registrar = event.registrar("25");
+        PayloadRegistrar registrar = event.registrar("26");
         registrar.playToClient(DiaperSyncPayload.TYPE, DiaperSyncPayload.STREAM_CODEC, DiaperSyncPayload::handle);
         registrar.playToClient(SleepStatePayload.TYPE, SleepStatePayload.STREAM_CODEC, SleepStatePayload::handle);
         registrar.playToClient(NannyDialogPayload.TYPE, NannyDialogPayload.STREAM_CODEC, NannyDialogPayload::handle);

@@ -30,7 +30,7 @@ public class DiaryScreen extends Screen {
     private static final int PAGE = 150, HIGH = 186, ROW = 15;
     private static final int COVER = 0xFF9CCBF2, COVER_DARK = 0xFF6FA4D3, PAPER = 0xFFFFF8EE, INK = 0x5A4460, FAINT = 0xB59AAE;
     private static final int[] TABS = {0xFFFFD75E, 0xFFFF9DBD, 0xFF9ADFA6, 0xFFFFC38A, 0xFF9CCBF2, 0xFFC9A8F0, 0xFF9FE6DA};
-    private static final int UNDO = 40, TOOL = 24;
+    private static final int UNDO = 40, TOOL = 24, WIDTHS = 4;
     private static final byte CLEAN = 0;
 
     private enum Mode { READ, DRAW, STICK }
@@ -45,6 +45,8 @@ public class DiaryScreen extends Screen {
     private NotebookArt.Layer layer;
     private Mode mode = Mode.READ;
     private String tool = "pencil";
+    /** Толщина 1–4, у каждого инструмента своя. */
+    private final java.util.Map<String, Integer> widths = new java.util.HashMap<>(java.util.Map.of("pencil", 1, "crayon", 2, "marker", 2, "eraser", 2));
     private int color = 1, sticker = -1, turn, lastX, lastY;
     private boolean drawing, dirty = true;
 
@@ -139,7 +141,7 @@ public class DiaryScreen extends Screen {
     private List<String> tools() {
         return switch (mode) {
             case READ -> List.of("draw", "stick");
-            case DRAW -> List.of("draw", "stick", "pencil", "crayon", "eraser", "undo", "done");
+            case DRAW -> List.of("draw", "stick", "pencil", "crayon", "marker", "eraser", "undo", "done");
             case STICK -> List.of("draw", "stick", "peel", "done");
         };
     }
@@ -176,9 +178,23 @@ public class DiaryScreen extends Screen {
         }
     }
 
+    /** Пробный штрих, он меняет толщину: последнее место в коробке, сразу за персиковым. */
+    private boolean onWidth(double x, double y) {
+        return mode == Mode.DRAW && x >= sideX() + 25 && x < sideX() + 48 && y >= top + 7 * 23 && y < top + 7 * 23 + 21;
+    }
+
+    private void wider(int by) {
+        widths.put(tool, Math.floorMod(widths.get(tool) - 1 + by, WIDTHS) + 1);
+        sound(SoundEvents.UI_BUTTON_CLICK.value(), 1.2F + widths.get(tool) * 0.1F, 0.15F);
+    }
+
     /** Панель справа: мелки или наклейки. */
     private boolean pick(double x, double y) {
         int sx = sideX();
+        if (onWidth(x, y)) {
+            wider(1);
+            return true;
+        }
         if (mode == Mode.DRAW) {
             for (int c = 1; c < Drawing.COLORS; c++) {
                 int px = sx + (c - 1) % 2 * 25, py = top + (c - 1) / 2 * 23;
@@ -250,10 +266,12 @@ public class DiaryScreen extends Screen {
         return true;
     }
 
-    /** Карандаш тонкий, мелок толстый и с просветами. Правая кнопка тоже стирает. */
+    /** Карандаш тонкий, а толстым штрихует. Мелок с просветами, фломастер ровный. Правая кнопка тоже стирает. */
     private void dab(int x, int y, int button) {
         boolean rub = button == 1 || tool.equals("eraser");
-        float r = rub ? 2.6F : tool.equals("crayon") ? 1.7F : 0.4F;
+        boolean pencil = tool.equals("pencil"), crayon = tool.equals("crayon");
+        int wide = widths.get(rub ? "eraser" : tool);
+        float r = rub ? 0.8F + wide * 0.9F : pencil ? new float[] {0.4F, 1, 1.7F, 2.6F}[wide - 1] : new float[] {1, 1.7F, 2.6F, 3.8F}[wide - 1];
         int edge = Mth.ceil(r);
         for (int dx = -edge; dx <= edge; dx++) {
             for (int dy = -edge; dy <= edge; dy++) {
@@ -263,7 +281,7 @@ public class DiaryScreen extends Screen {
                 }
                 if (rub) {
                     fresh[py * Notebook.WIDE + px] = CLEAN;
-                } else if (r < 1 || ((px * 7919 ^ py * 104729) >>> 3) % 7 != 0) {
+                } else if (pencil ? r < 1 || (px + py) % 3 != 0 : !crayon || ((px * 7919 ^ py * 104729) >>> 3) % 7 != 0) {
                     fresh[py * Notebook.WIDE + px] = (byte) color;
                 }
             }
@@ -331,6 +349,10 @@ public class DiaryScreen extends Screen {
     public boolean mouseScrolled(double x, double y, double dx, double dy) {
         if (mode == Mode.STICK && sticker >= 0) {
             turn = Math.floorMod(turn + (dy < 0 ? 15 : -15), 360);
+            return true;
+        }
+        if (onWidth(x, y)) {
+            wider(dy < 0 ? -1 : 1);
             return true;
         }
         turn(tab + (dy < 0 ? 1 : -1));
@@ -442,6 +464,14 @@ public class DiaryScreen extends Screen {
                 }
             }
         }
+        if (mode == Mode.DRAW) {
+            int x = sx + 25, y = top + 7 * 23, line = widths.get(tool) * 3 - 1;
+            boolean over = onWidth(mouseX, mouseY);
+            card(g, x, y, 23, 21, over ? 0xFFFFFFFF : PAPER);
+            g.fill(x + 4, y + 10 - line / 2, x + 19, y + 10 - line / 2 + line, 0xFF4A3F55); // пробный штрих
+            g.fill(x + 4, y + 18, x + 4 + widths.get(tool) * 15 / WIDTHS, y + 19, 0xFFFF9DC0);
+            tip = over ? Component.translatable("gui.iamababymod.draw.size", widths.get(tool)) : tip;
+        }
         if (mode == Mode.STICK) {
             boolean pack = Notebook.hasStickers(minecraft.player);
             card(g, sx - 1, top - 1, 56, 8 * 23 + 2, 0xFFFFE3EE);
@@ -476,6 +506,10 @@ public class DiaryScreen extends Screen {
         g.fill(x + 1, y + 1, x + w + 1, y + h + 1, 0x40402040);
         g.fill(x, y, x + w, y + h, 0xFFC9A6B8);
         g.fill(x + 1, y + 1, x + w - 1, y + h - 1, color);
+    }
+
+    public void widthForTest(String tool, int width) {
+        widths.put(tool, width);
     }
 
     /** Для показа: режим, наклейка и готовые каракули. */

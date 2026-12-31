@@ -1878,6 +1878,32 @@ public class ModTests {
         return new com.iamababymod.diaper.Drawing(new String(cells), author);
     }
 
+    /** Старые рисунки мелком открываются как раньше, новые помнят, чем нарисованы. */
+    @GameTest(template = FLOOR, batch = "drawing")
+    public static void drawingTools(GameTestHelper h) {
+        String old = "abcdefghijklmnop".repeat(36), mixed;
+        StringBuilder out = new StringBuilder(com.iamababymod.diaper.Drawing.BLANK);
+        for (int medium = 0; medium < 4; medium++) {
+            for (int color = 0; color < 16; color++) {
+                char letter = com.iamababymod.diaper.Drawing.letter(medium, color);
+                h.assertTrue(com.iamababymod.diaper.Drawing.code(letter) == (color == 0 ? 0 : medium * 16 + color), "буква " + letter);
+                out.setCharAt(medium * 24 + color, letter);
+            }
+        }
+        mixed = out.toString();
+        for (int i = 0; i < 16; i++) {
+            h.assertTrue(com.iamababymod.diaper.Drawing.code(old.charAt(i)) == i, "старые буквы на месте");
+        }
+        for (String cells : new String[] {old, mixed}) {
+            var drawing = new com.iamababymod.diaper.Drawing(cells, "tester");
+            var ops = net.minecraft.nbt.NbtOps.INSTANCE;
+            var tag = com.iamababymod.diaper.Drawing.CODEC.encodeStart(ops, drawing).result().orElseThrow();
+            h.assertTrue(com.iamababymod.diaper.Drawing.CODEC.parse(ops, tag).result().orElseThrow().equals(drawing) && !drawing.about().isEmpty(), "сохранилось и открылось");
+        }
+        h.assertFalse(com.iamababymod.diaper.Drawing.valid("A" + old.substring(1)) || com.iamababymod.diaper.Drawing.valid("?" + old.substring(1)), "чужие буквы не принимаются");
+        h.succeed();
+    }
+
     /** Мелки → листок → няня → дверца холодильника; седьмой рисунок уходит внутрь. */
     @GameTest(template = FLOOR, timeoutTicks = 900, batch = "drawing")
     public static void drawingOnFridge(GameTestHelper h) {

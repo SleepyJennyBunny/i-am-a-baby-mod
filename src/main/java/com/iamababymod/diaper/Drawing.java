@@ -16,12 +16,26 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 import net.neoforged.neoforge.network.handling.IPayloadContext;
 
-/** Рисунок мелками: клеточки 24 на 24, каждая — буква от «a» (чистая бумага) до «p», и имя художника. */
+/** Рисунок: клеточки 24 на 24 и имя художника. Клеточка — буква, в ней и цвет, и чем рисовали. Старые рисунки целиком из мелка, это буквы от «a» (чистая бумага) до «p». */
 public record Drawing(String cells, String author) {
     public static final int SIZE = 24, COLORS = 16;
     public static final String BLANK = "a".repeat(SIZE * SIZE);
     /** Мелки: бумага, чёрный, серый, коричневый, красный, оранжевый, жёлтый, салатовый, зелёный, бирюзовый, голубой, синий, сиреневый, розовый, малиновый, персиковый. */
     public static final int[] PALETTE = {0xFFFBF2, 0x4A3F55, 0xA7A3B5, 0xA9744F, 0xEF5B6B, 0xFF9F4A, 0xFFD84D, 0xA8DE62, 0x4DB56A, 0x4FCFC4, 0x82CBFA, 0x4A78DC, 0xB08BE6, 0xFFA3C7, 0xE84F96, 0xFFCFA8};
+
+    /** Чем рисовать, по 16 букв на каждого. Порядок не менять: по нему лежат рисунки в мирах и на сайте (site/js/art.js). */
+    public static final int CRAYON = 0, PENCIL = 1, MARKER = 2, PAINT = 3;
+    public static final String LETTERS = "abcdefghijklmnop" + "ABCDEFGHIJKLMNOP" + "qrstuvwxyzQRSTUV" + "0123456789WXYZ-_";
+
+    /** Чем и каким цветом: medium * 16 + цвет, 0 — бумага, -1 — не наша буква. */
+    public static int code(char letter) {
+        int at = LETTERS.indexOf(letter);
+        return at > 0 && at % COLORS == 0 ? -1 : at; // бумага бывает только «a»
+    }
+
+    public static char letter(int medium, int color) {
+        return LETTERS.charAt(color == 0 ? 0 : medium * COLORS + color);
+    }
 
     public static final Codec<Drawing> CODEC = RecordCodecBuilder.create(i -> i.group(
             Codec.STRING.validate(s -> valid(s) ? DataResult.success(s) : DataResult.error(() -> "Это не рисунок")).fieldOf("cells").forGetter(Drawing::cells),
@@ -47,7 +61,7 @@ public record Drawing(String cells, String author) {
     }
 
     public static boolean valid(String cells) {
-        return cells.length() == SIZE * SIZE && cells.chars().allMatch(c -> c >= 'a' && c < 'a' + COLORS);
+        return cells.length() == SIZE * SIZE && cells.chars().allMatch(c -> code((char) c) >= 0);
     }
 
     public ItemStack stack() {
@@ -59,7 +73,7 @@ public record Drawing(String cells, String author) {
     /** О чём рисунок, если судить по мелкам: няня скажет что-нибудь подходящее. */
     public String about() {
         int[] count = new int[COLORS];
-        cells.chars().forEach(c -> count[c - 'a']++);
+        cells.chars().forEach(c -> count[Math.max(0, code((char) c)) % COLORS]++);
         int used = 0, inked = 0, main = 1;
         for (int i = 1; i < COLORS; i++) {
             inked += count[i];

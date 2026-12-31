@@ -23,7 +23,7 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.ItemDisplayContext;
 import net.minecraft.world.item.ItemStack;
 
-/** Рисунки мелками как текстуры: бумага, зернистый мелок и, если надо, магнитик сердечком. */
+/** Рисунки как текстуры: бумага, зернистый мелок, карандаш, фломастер, краски и, если надо, магнитик сердечком. */
 public final class DrawingArt {
     /** Сторона текстуры: клетка — 4 точки, поля по 8. */
     static final int CELL = 4, EDGE = 8, SIDE = Drawing.SIZE * CELL + EDGE * 2;
@@ -46,12 +46,13 @@ public final class DrawingArt {
         return TEXTURES.computeIfAbsent((magnet ? "+" : "-") + cells, k -> {
             NativeImage image = new NativeImage(SIDE, SIDE, false);
             Random grain = new Random(7);
+            int[] codes = codes(cells);
             for (int x = 0; x < SIDE; x++) {
                 for (int y = 0; y < SIDE; y++) {
                     int cx = Math.floorDiv(x - EDGE, CELL), cy = Math.floorDiv(y - EDGE, CELL);
                     boolean inside = cx >= 0 && cy >= 0 && cx < Drawing.SIZE && cy < Drawing.SIZE;
-                    int c = inside ? cells.charAt(cy * Drawing.SIZE + cx) - 'a' : 0;
-                    image.setPixelRGBA(x, y, abgr(crayon(c, grain, x == 0 || y == 0 || x == SIDE - 1 || y == SIDE - 1)));
+                    int c = inside ? codes[cy * Drawing.SIZE + cx] : 0, ink = c >= Drawing.COLORS ? ink(codes, x - EDGE, y - EDGE) : -1;
+                    image.setPixelRGBA(x, y, abgr(ink >= 0 ? ink : crayon(c >= Drawing.COLORS ? 0 : c, grain, x == 0 || y == 0 || x == SIDE - 1 || y == SIDE - 1)));
                 }
             }
             if (magnet) {
@@ -76,10 +77,21 @@ public final class DrawingArt {
         return TEXTURES.computeIfAbsent("d" + cells, k -> {
             NativeImage image = new NativeImage(512, 256, true);
             Random grain = new Random(7);
+            int[] codes = codes(cells);
             for (int x = 0; x < Drawing.SIZE; x++) {
                 for (int y = 0; y < Drawing.SIZE; y++) {
-                    int c = cells.charAt(y * Drawing.SIZE + x) - 'a';
+                    int c = codes[y * Drawing.SIZE + x];
                     if (c == 0) {
+                        continue;
+                    }
+                    if (c >= Drawing.COLORS) {
+                        for (int i = 0; i < 4; i++) {
+                            int ink = blend(codes, x * CELL + i % 2 * 2, y * CELL + i / 2 * 2, 2);
+                            if (ink >= 0) {
+                                image.setPixelRGBA(264 + x * 2 + i % 2, 208 + y * 2 + i / 2, abgr(ink));
+                            }
+                        }
+                        image.setPixelRGBA(180 + x, 213 + y, abgr(blend(codes, x * CELL, y * CELL, CELL)));
                         continue;
                     }
                     for (int i = 0; i < 4; i++) {
@@ -92,6 +104,63 @@ public final class DrawingArt {
             Minecraft.getInstance().getTextureManager().register(id, new DynamicTexture(image));
             return id;
         });
+    }
+
+    static int[] codes(CharSequence cells) {
+        return cells.chars().map(c -> Math.max(0, Drawing.code((char) c))).toArray();
+    }
+
+    private static boolean same(int[] codes, int cx, int cy, int me) {
+        return cx >= 0 && cy >= 0 && cx < Drawing.SIZE && cy < Drawing.SIZE && codes[cy * Drawing.SIZE + cx] == me;
+    }
+
+    private static boolean full(int[] codes, int cx, int cy, int dx, int dy, int me) {
+        return same(codes, cx + dx, cy, me) && same(codes, cx, cy + dy, me) && same(codes, cx + dx, cy + dy, me);
+    }
+
+    /**
+     * Точка (x, y) всего листа, по 4 на клетку: цвет или -1, если тут бумага. То же, что ink в site/js/art.js.
+     * Карандаш тоненький и соединяется в линию, а большое пятно штрихует. Фломастер ровный, с тёмным краешком. Краски прозрачные, у края гуще.
+     */
+    static int ink(int[] codes, int x, int y) {
+        int cx = x / CELL, cy = y / CELL, u = x % CELL, v = y % CELL, me = codes[cy * Drawing.SIZE + cx], sx = u < 2 ? -1 : 1, sy = v < 2 ? -1 : 1;
+        boolean edgeX = u == 0 || u == 3, edgeY = v == 0 || v == 3, h = same(codes, cx + sx, cy, me), w = same(codes, cx, cy + sy, me), d = same(codes, cx + sx, cy + sy, me);
+        int color = Drawing.PALETTE[me % Drawing.COLORS];
+        if (me / Drawing.COLORS == Drawing.PENCIL) {
+            if (edgeX && edgeY ? !d || h != w : edgeX ? !h : edgeY && !w) {
+                return -1;
+            }
+            boolean gap = (x + y) % 3 == 0 && (full(codes, cx, cy, -1, -1, me) || full(codes, cx, cy, 1, -1, me) || full(codes, cx, cy, -1, 1, me) || full(codes, cx, cy, 1, 1, me));
+            return mix(color, gap ? 0.22F : (x * 31 + y * 17 + x * y % 7) % 5 != 0 ? 0.88F : 0.62F, 1);
+        }
+        if (edgeX && edgeY && !h && !w && !d) {
+            return -1;
+        }
+        boolean rim = edgeX && !h || edgeY && !w;
+        return me / Drawing.COLORS == Drawing.MARKER ? mix(color, 1, rim ? 0.84F : 1) : mix(color, rim ? 0.86F : 0.52F + (x / 3 * 7 + y / 3 * 5) % 4 * 0.05F, 1);
+    }
+
+    private static int mix(int color, float thick, float shade) {
+        int out = 0;
+        for (int s = 0; s <= 16; s += 8) {
+            out |= (int) (((color >> s & 255) * thick + (Drawing.PALETTE[0] >> s & 255) * (1 - thick)) * shade) << s;
+        }
+        return out;
+    }
+
+    /** Средний цвет закрашенных точек квадратика: на подгузнике рисунок мельче. */
+    private static int blend(int[] codes, int x, int y, int side) {
+        int n = 0, r = 0, g = 0, b = 0;
+        for (int i = 0; i < side * side; i++) {
+            int ink = ink(codes, x + i % side, y + i / side);
+            if (ink >= 0) {
+                n++;
+                r += ink >> 16 & 255;
+                g += ink >> 8 & 255;
+                b += ink & 255;
+            }
+        }
+        return n == 0 ? -1 : r / n << 16 | g / n << 8 | b / n;
     }
 
     /** Мелок ложится неровно: где-то проступает бумага. */

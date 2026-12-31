@@ -2914,6 +2914,77 @@ public class Demo {
     }
 
     /** Тридцать вторая часть, DEMO_PART=32: Мила говорит в чате, что вышла новая версия (адрес проверки в gradle.properties). */
+    /** Тридцать третья часть, DEMO_PART=33: мелок, карандаш, фломастер и краски разной толщины, в листочке, на холодильнике, на подгузнике и в дневнике. */
+    private static void planTools(Minecraft mc) {
+        cmd(mc, "time set 6000", "gamerule doDaylightCycle false", "gamerule doMobSpawning false", "gamemode survival", "clear @s", "kill @e[type=!player]", "tp @s 0.5 -60 0.5 0 10",
+                "give @s iamababymod:diary", "give @s iamababymod:crayons", "give @s minecraft:paper 4");
+        step(10, () -> mc.setScreen(new com.iamababymod.client.DrawScreen(null)));
+        int[][] rows = {{1, 1}, {0, 4}, {2, 11}, {3, 13}};
+        for (int r = 0; r < rows.length; r++) {
+            for (int w = 0; w < 4; w++) {
+                int medium = rows[r][0], color = rows[r][1], width = new int[] {1, 2, 3, 5}[w], x = 2 + w * 5 + w / 3, y = 1 + r * 6;
+                step(1, () -> {
+                    var screen = (com.iamababymod.client.DrawScreen) mc.screen;
+                    int cell = Math.clamp((screen.height - 54) / 24, 5, 14), left = (screen.width - cell * 24) / 2, top = (screen.height - cell * 24) / 2 + 4;
+                    screen.mouseClicked(left - 58 + color % 2 * 24 + 3, top + color / 2 * (cell * 3) + 3, 0);
+                    screen.take(medium, width);
+                    double c = cell, px = left + (x + 0.5) * c, py = top + (y + 0.5) * c;
+                    screen.mouseClicked(px, py, 0);
+                    screen.mouseDragged(px + c, py + 2 * c, 0, 0, 0);
+                    screen.mouseDragged(px, py + 3 * c, 0, 0, 0);
+                    screen.mouseReleased(px, py + 3 * c, 0);
+                    kept = screen.cellsForTest();
+                });
+            }
+        }
+        shot(mc, "330_draw");
+        step(2, () -> mc.setScreen(new com.iamababymod.client.DrawScreen(new com.iamababymod.diaper.Drawing(com.iamababymod.diaper.Drawing.HOUSE, "Старый рисунок"))));
+        shot(mc, "330_old");
+        step(2, () -> mc.setScreen(null));
+        cmd(mc, "setblock 0 -60 3 iamababymod:fridge[half=lower]", "setblock 0 -59 3 iamababymod:fridge[half=upper]", "tp @s 0.5 -60 1.4 0 0");
+        server(mc, (n, p) -> {
+            for (int dy = 0; dy < 2; dy++) {
+                if (p.serverLevel().getBlockEntity(new net.minecraft.core.BlockPos(0, -60 + dy, 3)) instanceof com.iamababymod.block.FridgeBlock.Entity fridge) {
+                    fridge.drawings.add(new com.iamababymod.diaper.Drawing(kept, "Jenny"));
+                    fridge.drawings.add(new com.iamababymod.diaper.Drawing(com.iamababymod.diaper.Drawing.HOUSE, "Jenny"));
+                    fridge.setChanged();
+                    p.serverLevel().sendBlockUpdated(fridge.getBlockPos(), fridge.getBlockState(), fridge.getBlockState(), 3);
+                }
+            }
+        });
+        step(20, () -> {});
+        shot(mc, "331_fridge");
+        cmd(mc, "setblock 0 -60 3 air", "setblock 0 -59 3 air", "kill @e[type=item]");
+        fov(mc, 34);
+        server(mc, (n, p) -> {
+            var d = com.iamababymod.diaper.DiaperLogic.data(p);
+            d.worn = true;
+            d.art = kept;
+            com.iamababymod.diaper.DiaperLogic.sync(p);
+        });
+        step(60, () -> mc.options.setCameraType(net.minecraft.client.CameraType.THIRD_PERSON_BACK));
+        shot(mc, "332_diaper");
+        fov(mc, 70);
+        step(2, () -> mc.options.setCameraType(net.minecraft.client.CameraType.FIRST_PERSON));
+        server(mc, (n, p) -> com.iamababymod.diaper.Diary.open(p));
+        String[] tools = {"pencil", "crayon", "marker"};
+        for (int t = 0; t < 3; t++) {
+            for (int w = 0; w < 4; w++) {
+                int tool = t, wide = w;
+                step(t + w == 0 ? 10 : 1, () -> {
+                    var screen = (com.iamababymod.client.DiaryScreen) mc.screen;
+                    screen.widthForTest(tools[tool], wide + 1);
+                    int x = 12 + tool * 45, y = 22 + wide * 17;
+                    screen.showForTest(6, tools[tool], new int[] {11, 4, 8}[tool], new int[] {x, y, x + 12, y + 8, x + 28, y});
+                });
+            }
+        }
+        shot(mc, "333_diary");
+        step(10, mc::stop);
+    }
+
+    private static String kept = com.iamababymod.diaper.Drawing.HOUSE;
+
     private static void planNews(Minecraft mc) {
         step(160, () -> {});
         shot(mc, "320_nanny_news");
@@ -2921,6 +2992,10 @@ public class Demo {
     }
 
     private static void plan(Minecraft mc) {
+        if ("33".equals(System.getenv("DEMO_PART"))) {
+            planTools(mc);
+            return;
+        }
         if ("32".equals(System.getenv("DEMO_PART"))) {
             planNews(mc);
             return;
