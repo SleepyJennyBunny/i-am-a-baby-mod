@@ -398,6 +398,12 @@ public final class Phrases {
         COUNTS.put("semolina_lump", 2);
         COUNTS.put("powder", 3);
         COUNTS.put("cream", 3);
+        COUNTS.put("teether", 4);
+        COUNTS.put("teether_itch", 3);
+        COUNTS.put("teether_all", 2);
+        COUNTS.put("nanny_tooth", 4);
+        COUNTS.put("nanny_tooth_last", 1);
+        COUNTS.put("keter_tooth", 2);
         COUNTS.put("rocker_start", 3);
         COUNTS.put("rocker_low", 1);
         COUNTS.put("rocker_cozy", 3);

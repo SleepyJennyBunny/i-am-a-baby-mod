@@ -81,6 +81,13 @@ public class MyModClient {
         com.iamababymod.item.DrawingItem.viewer = drawing -> Minecraft.getInstance().setScreen(new com.iamababymod.client.DrawScreen(drawing));
         modBus.addListener((net.neoforged.neoforge.client.event.RegisterClientTooltipComponentFactoriesEvent e) ->
                 e.register(com.iamababymod.item.DrawingItem.Picture.class, com.iamababymod.client.DrawingArt.Tooltip::new));
+        // Прорезыватель держат у ротика, как рожок
+        modBus.addListener((net.neoforged.neoforge.client.extensions.common.RegisterClientExtensionsEvent e) -> e.registerItem(new net.neoforged.neoforge.client.extensions.common.IClientItemExtensions() {
+            @Override
+            public net.minecraft.client.model.HumanoidModel.ArmPose getArmPose(net.minecraft.world.entity.LivingEntity who, net.minecraft.world.InteractionHand hand, net.minecraft.world.item.ItemStack stack) {
+                return who.isUsingItem() && who.getUsedItemHand() == hand ? net.minecraft.client.model.HumanoidModel.ArmPose.TOOT_HORN : null;
+            }
+        }, MyMod.TEETHER.get()));
         modBus.addListener((net.neoforged.neoforge.client.extensions.common.RegisterClientExtensionsEvent e) -> e.registerItem(new net.neoforged.neoforge.client.extensions.common.IClientItemExtensions() {
             private com.iamababymod.client.DrawingArt.ItemRenderer renderer;
 
@@ -131,7 +138,7 @@ public class MyModClient {
     private static void onSetup(FMLClientSetupEvent event) {
         event.enqueueWork(() -> {
             for (Item item : new Item[] {MyMod.DIAPER.get(), MyMod.USED_DIAPER.get(), MyMod.PACIFIER.get(), MyMod.DIAPER_PACK.get(),
-                    MyMod.RATTLE.get(), MyMod.BABY_BOTTLE.get(), MyMod.EMPTY_BABY_BOTTLE.get(),
+                    MyMod.RATTLE.get(), MyMod.TEETHER.get(), MyMod.BABY_BOTTLE.get(), MyMod.EMPTY_BABY_BOTTLE.get(),
                     MyMod.BODYSUIT.get(), MyMod.TUTU.get(), MyMod.TIGHTS.get(), MyMod.SUNDRESS.get(), MyMod.WARM_HAT.get(), MyMod.OVERALLS.get(), MyMod.RUBBER_BOOTS.get()}) {
                 ItemProperties.register(item, MyMod.id("pattern"),
                         (stack, level, entity, seed) -> DiaperDesign.pattern(stack).modelValue());
@@ -153,7 +160,7 @@ public class MyModClient {
         event.register((stack, layer) -> {
             DiaperDesign.Pattern hero = DiaperDesign.heroOf(stack);
             return layer == 1 || layer == 2 && (hero != null || !com.iamababymod.diaper.DiaperArt.of(stack).isEmpty()) ? -1 : DiaperDesign.tint(DiaperDesign.colorOf(stack), hero);
-        }, MyMod.DIAPER.get(), MyMod.USED_DIAPER.get(), MyMod.PACIFIER.get(), MyMod.RATTLE.get(), MyMod.BODYSUIT.get(), MyMod.TUTU.get(), MyMod.TIGHTS.get(),
+        }, MyMod.DIAPER.get(), MyMod.USED_DIAPER.get(), MyMod.PACIFIER.get(), MyMod.RATTLE.get(), MyMod.TEETHER.get(), MyMod.BODYSUIT.get(), MyMod.TUTU.get(), MyMod.TIGHTS.get(),
                 MyMod.SUNDRESS.get(), MyMod.WARM_HAT.get(), MyMod.OVERALLS.get(), MyMod.RUBBER_BOOTS.get());
         event.register((stack, layer) -> layer == 0 ? packColor(DiaperDesign.colorOf(stack), DiaperDesign.heroOf(stack)) : -1, MyMod.DIAPER_PACK.get());
     }

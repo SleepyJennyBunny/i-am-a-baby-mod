@@ -19,6 +19,7 @@ The full list with recipes and jokes is in the game: the pink **catalog**. In cr
 | Diaper | `diaper` | Right-click to put on. Gets one mark wetter every 4–7 minutes, four marks in all; drinking speeds it up. See "Diapers" |
 | Diaper pack | `diaper_pack` | Up to 16, can be placed on the ground |
 | Pacifier, bottle, rattle | `pacifier`, `baby_bottle`, `rattle` | The pacifier helps you sleep, milk heals, the rattle cheers you up |
+| Teether | `teether` | Hold right-click to chew; it never runs out. Three chews and a baby tooth comes in: one per game day, 20 in all (`diaper/Teeth.java`). Clears nausea, cheers you up. A pacifier pops out first. Crafting: 4 honeycombs in a cross and a string |
 | Bodysuit, ballet tutu | `bodysuit`, `tutu` | Clothes |
 | Sundress, denim overalls, hat | `sundress`, `overalls`, `warm_hat` | Clothes. With the hat on you chill half as fast |
 | Tights | `tights` | Their own inventory slot above the off hand, so boots and trousers still fit. Right-click to wear, Shift + right-click with an empty hand to take off. Warm, and they soften falls |
@@ -181,7 +182,7 @@ Most items come with ten characters (bunny, kitten, panda, penguin, whale, unico
 
 - Calm builds up in bed. A pacifier, teddy, nanny, drowsiness and a crib soothe you: far less tossing and turning. A wet diaper gets in the way.
 - The nanny sits on the edge of an ordinary bed (stands next to a crib) and sings. The button "A story, please!": she reads one of five books.
-- When your eyes close, a dream starts: a cartoon, jumping sheep (space or click) or music. The sheep runs by itself; jump on the bright strip, and once more in the air. The sheep has three hearts: touching a fence takes one, and with none left it lies down for a rest, then you can run again. The best run is kept until you wake up. Sometimes you simply sleep until morning.
+- When your eyes close, a dream starts: a cartoon, jumping sheep (space or click) or music. The sheep runs by itself; jump on the bright strip, and once more in the air. The sheep has three hearts: touching a fence takes one, and with none left it lies down for a rest, then you can run again. The best run is kept until you wake up. Sometimes you simply sleep until morning. Speed grows up to a cap (2.1), and fences are spaced so there is always time for the next jump (`SheepGame.gap`).
 - From "friend" (three hearts) the nanny calls you to bed at night: "all right", "five more minutes" (two real minutes) or "I don't want to" (will not help). She takes your hand and leads you to a bed within 20 blocks, or puts up a crib if there is none. On the way she notices monsters from 10 blocks; if disturbed a second time, from 30.
 - Two nannies tuck you in together.
 - Chat is hidden in bed: only the last message shows, small and briefly.

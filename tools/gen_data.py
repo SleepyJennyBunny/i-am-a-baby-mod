@@ -18,14 +18,17 @@ def parts(name, p):
     if p in HEROES:
         if name == 'diaper' and CUT[p] != 'tape': return f'diaper_{CUT[p]}'
         if name == 'pacifier': return f'pacifier_{p}'
-        if name == 'rattle': return 'rattle_hero'
+        if name in ('rattle', 'teether'): return f'{name}_hero'
     return name
-for name in ('diaper', 'used_diaper', 'pacifier', 'rattle', 'bodysuit', 'tutu', 'tights', 'sundress', 'overalls', 'warm_hat', 'rubber_boots'):
+# Прорезыватель в руке поменьше, чтобы не закрывал личико
+SMALL = {'display': {'thirdperson_righthand': {'rotation': [0, 0, 0], 'translation': [0, 3, 1], 'scale': [.36, .36, .36]}, 'thirdperson_lefthand': {'rotation': [0, 0, 0], 'translation': [0, 3, 1], 'scale': [.36, .36, .36]},
+    'firstperson_righthand': {'rotation': [0, -90, 25], 'translation': [1.13, 3.2, 1.13], 'scale': [.52, .52, .52]}, 'firstperson_lefthand': {'rotation': [0, 90, -25], 'translation': [1.13, 3.2, 1.13], 'scale': [.52, .52, .52]}}}
+for name in ('diaper', 'used_diaper', 'pacifier', 'rattle', 'teether', 'bodysuit', 'tutu', 'tights', 'sundress', 'overalls', 'warm_hat', 'rubber_boots'):
     tex = lambda p: {'layer0': f'iamababymod:item/{parts(name, p)}_base', 'layer1': f'iamababymod:item/{parts(name, p)}_panel', 'layer2': f'iamababymod:item/{name}_{p}'}
-    put(A/f'models/item/{name}.json', {'parent': 'minecraft:item/handheld' if name == 'rattle' else 'minecraft:item/generated', 'textures': tex('clouds'),
+    put(A/f'models/item/{name}.json', {'parent': 'minecraft:item/handheld' if name == 'rattle' else 'minecraft:item/generated', 'textures': tex('clouds'), **(SMALL if name == 'teether' else {}),
         'overrides': [{'predicate': {'iamababymod:pattern': at(i)}, 'model': f'iamababymod:item/{name}_{p}'} for i, p in enumerate(LOOKS) if i]})
     for p in LOOKS[1:]:
-        put(A/f'models/item/{name}_{p}.json', {'parent': 'minecraft:item/handheld' if name == 'rattle' else 'minecraft:item/generated', 'textures': tex(p)})
+        put(A/f'models/item/{name}_{p}.json', {'parent': 'minecraft:item/handheld' if name == 'rattle' else 'minecraft:item/generated', 'textures': tex(p), **(SMALL if name == 'teether' else {})})
 for name in ('empty_baby_bottle', 'baby_bottle'):
     put(A/f'models/item/{name}.json', {'parent': 'minecraft:item/generated', 'textures': {'layer0': f'iamababymod:item/{name}'},
         'overrides': [{'predicate': {'iamababymod:pattern': at(LOOKS.index(h))}, 'model': f'iamababymod:item/{name}_{h}'} for h in HEROES]})
@@ -700,6 +703,7 @@ put(rec/'pillow.json', shaped(['FWF', 'FWF'], {'W': wool, 'F': item('minecraft:f
 PILLOW = lambda y: {'rotation': [0, y, 45], 'translation': [0, 7, 1], 'scale': [1.05, 1.05, 1.6]}   # плоской стороной вперёд, а не ребром
 put(A/'models/item/pillow.json', {'parent': 'minecraft:item/handheld', 'textures': {'layer0': 'iamababymod:item/pillow'}, 'display': {'thirdperson_righthand': PILLOW(0), 'thirdperson_lefthand': PILLOW(180)}})
 put(rec/'rattle.json', shaped(['W', 'S', 'I'], {'W': wool, 'S': item('minecraft:wheat_seeds'), 'I': item('minecraft:stick')}, 'iamababymod:rattle'))
+put(rec/'teether.json', shaped([' H ', 'HSH', ' H '], {'H': item('minecraft:honeycomb'), 'S': item('minecraft:string')}, 'iamababymod:teether'))
 
 put(D/'iamababymod/loot_table/blocks/diaper_pack.json', {'type': 'minecraft:block', 'pools': [{'rolls': 1,
     'conditions': [{'condition': 'minecraft:survives_explosion'}],
@@ -718,7 +722,7 @@ put(rec/'changing_mat.json', shaped(['WWW', 'PPP'], {'W': wool, 'P': paper}, 'ia
 # Бочонок в домике няни
 gift = lambda name, w, n=(1, 1): {'type': 'minecraft:item', 'name': name, 'weight': w, 'functions': [{'function': 'minecraft:set_count', 'count': {'type': 'minecraft:uniform', 'min': n[0], 'max': n[1]}}]}
 put(D/'iamababymod/loot_table/chests/nanny_house.json', {'type': 'minecraft:chest', 'pools': [{'rolls': {'type': 'minecraft:uniform', 'min': 5, 'max': 8}, 'entries': [
-    gift('iamababymod:diaper', 6, (1, 4)), gift('iamababymod:diaper_pack', 2), gift('iamababymod:pacifier', 3), gift('iamababymod:rattle', 2), gift('iamababymod:empty_baby_bottle', 3, (1, 2)), gift('iamababymod:mobile', 2), gift('iamababymod:catalog', 1),
+    gift('iamababymod:diaper', 6, (1, 4)), gift('iamababymod:diaper_pack', 2), gift('iamababymod:pacifier', 3), gift('iamababymod:rattle', 2), gift('iamababymod:teether', 2), gift('iamababymod:empty_baby_bottle', 3, (1, 2)), gift('iamababymod:mobile', 2), gift('iamababymod:catalog', 1),
     gift('minecraft:cookie', 6, (2, 6)), gift('minecraft:paper', 4, (2, 8)), gift('minecraft:white_wool', 4, (1, 4)), gift('minecraft:book', 3, (1, 2)), gift('minecraft:poppy', 2, (1, 3))]}]})
 put(rec/'playpen.json', shaped(['SPS', 'WWW'], {'S': item('minecraft:stick'), 'P': planks, 'W': wool}, 'iamababymod:playpen', 4))
 put(rec/'jumper.json', shaped(['ISI', 'IWI', 'PSP'], {'I': item('minecraft:iron_ingot'), 'S': item('minecraft:slime_ball'), 'W': wool, 'P': planks}, 'iamababymod:jumper'))
@@ -842,6 +846,9 @@ adv('pack', 'iamababymod:diaper_pack', 'root', have='iamababymod:diaper_pack')
 adv('collector', 'iamababymod:diaper', 'pack', criteria=PATTERNS, frame='challenge', **dye(0xFED83D))
 adv('friends', 'iamababymod:diaper', 'pack', criteria=HEROES, frame='challenge', components={'iamababymod:design': 'bunny'})
 adv('rattle', 'iamababymod:rattle', 'root', have='iamababymod:rattle')
+adv('teether', 'iamababymod:teether', 'root', have='iamababymod:teether')
+adv('tooth', 'iamababymod:teether', 'teether', components={'iamababymod:design': 'bunny'}, frame='goal')
+adv('teeth_all', 'iamababymod:teether', 'tooth', components={'iamababymod:design': 'unicorn'}, frame='challenge')
 adv('pacifier', 'iamababymod:pacifier', 'root', have='iamababymod:pacifier')
 adv('teddy', 'iamababymod:teddy_bear', 'root')
 adv('cozy_night', 'iamababymod:night_light', 'teddy', frame='goal')
@@ -880,7 +887,7 @@ adv('boss', 'minecraft:dragon_head', 'nanny_guard', frame='challenge')
 adv('nanny_war', 'minecraft:totem_of_undying', 'boss', frame='challenge')
 adv('nanny_best', 'minecraft:poppy', 'nanny', frame='challenge')
 
-put(D/'minecraft/tags/item/dyeable.json', {'values': ['iamababymod:diaper', 'iamababymod:diaper_pack', 'iamababymod:pacifier', 'iamababymod:rattle', 'iamababymod:bodysuit', 'iamababymod:tutu', 'iamababymod:tights', 'iamababymod:sundress', 'iamababymod:overalls', 'iamababymod:warm_hat', 'iamababymod:rubber_boots']})
+put(D/'minecraft/tags/item/dyeable.json', {'values': ['iamababymod:diaper', 'iamababymod:diaper_pack', 'iamababymod:pacifier', 'iamababymod:rattle', 'iamababymod:teether', 'iamababymod:bodysuit', 'iamababymod:tutu', 'iamababymod:tights', 'iamababymod:sundress', 'iamababymod:overalls', 'iamababymod:warm_hat', 'iamababymod:rubber_boots']})
 put(D/'neoforge/data_maps/item/compostables.json', {'values': {'iamababymod:used_diaper': {'chance': 0.3}}})
 
 # Звуки самого Minecraft с другой высотой и громкостью
@@ -894,6 +901,8 @@ S = {'diaper_crinkle': [ev('item.book.page_turn', 1.4), ev('item.armor.equip_lea
      'lullaby': [ev('block.note_block.bell')],
      'teddy_squeak': [fl('random/pop', 1.6), ev('block.wool.place', 1.3)],
      'rattle': [ev('block.note_block.hat', 1.5), ev('block.note_block.chime', 1.8, 0.35), ev('block.note_block.hat', 1.8)],
+     'teether': [ev('block.slime_block.step', 1.7, 0.7), ev('block.slime_block.hit', 1.9, 0.7), ev('block.honey_block.step', 1.6, 0.8)],
+     'tooth': [ev('block.amethyst_block.chime', 1.5), ev('block.note_block.chime', 1.6, 0.6)],
      'sleepy_purr': [ev('entity.cat.purr')],
      'boing': [ev('entity.slime.jump_small', 1.3), ev('block.slime_block.step', 1.5)],
      'pen_balls': [fl('random/pop', 0.8, 0.7), fl('random/pop', 1.1, 0.6), ev('block.bamboo_wood.hit', 1.6, 0.6)],

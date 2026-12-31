@@ -83,6 +83,7 @@ final class Ported {
 
     /** iamababymod:diaper[iamababymod:design="kitty"] -> iamababymod:diaper{"iamababymod:design":"kitty"}. */
     static String command(String line) {
+        line = line.replaceAll("\\[dyed_color=(\\d+)]", "{display:{color:$1}}");
         return java.util.regex.Pattern.compile("\\[(iamababymod:\\w+)=([^\\],]+)]").matcher(line).replaceAll("{\"$1\":$2}");
     }
 }

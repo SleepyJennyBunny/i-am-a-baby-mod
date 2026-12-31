@@ -32,7 +32,10 @@ public final class Catalog {
                     looks(MyMod.USED_DIAPER.get(), out::add);
                 }
                 case PACKS -> looks(MyMod.DIAPER_PACK.get(), out::add);
-                case PACIFIERS -> looks(MyMod.PACIFIER.get(), out::add);
+                case PACIFIERS -> {
+                    looks(MyMod.PACIFIER.get(), out::add);
+                    looks(MyMod.TEETHER.get(), out::add);
+                }
                 case BOTTLES -> {
                     heroes(MyMod.BABY_BOTTLE.get(), out::add);
                     heroes(MyMod.EMPTY_BABY_BOTTLE.get(), out::add);

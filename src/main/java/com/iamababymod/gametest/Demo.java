@@ -2888,7 +2888,33 @@ public class Demo {
         step(20, mc::stop);
     }
 
+    /** Тридцать первая часть, DEMO_PART=31: прорезыватели в руке и у ротика, первый зубик, няня радуется, каталог. */
+    private static void planTeether(Minecraft mc) {
+        cmd(mc, "time set 6000", "gamemode creative", "kill @e[type=!player]", "clear @s", "tp @s 0.5 -60 0.5 0 0", "summon iamababymod:nanny -1.6 -60 -0.4 {NoAI:1b}",
+                "give @s iamababymod:teether[iamababymod:design=bunny]", "give @s iamababymod:teether", "give @s iamababymod:teether[dyed_color=15961002]", "give @s iamababymod:teether[dyed_color=3847130]",
+                "give @s iamababymod:teether[iamababymod:design=whale]", "give @s iamababymod:teether[iamababymod:design=dino]", "give @s iamababymod:teether[iamababymod:design=unicorn]", "give @s iamababymod:teether[iamababymod:design=octopus]");
+        step(40, () -> mc.player.getInventory().selected = 0);
+        shot(mc, "310_hand");
+        step(5, () -> mc.options.keyUse.setDown(true));
+        step(20, () -> {});
+        shot(mc, "311_chew");
+        face(mc, CameraType.THIRD_PERSON_FRONT);
+        step(10, () -> {});
+        shot(mc, "312_chew_front");
+        for (int i = 0; i < 8; i++) {
+            step(20, () -> {});
+            shot(mc, "313_nanny_tooth_" + i);
+        }
+        step(1, () -> mc.options.keyUse.setDown(false));
+        face(mc, CameraType.FIRST_PERSON);
+        step(20, mc::stop);
+    }
+
     private static void plan(Minecraft mc) {
+        if ("31".equals(System.getenv("DEMO_PART"))) {
+            planTeether(mc);
+            return;
+        }
         if ("30".equals(System.getenv("DEMO_PART"))) {
             planSheep(mc);
             return;

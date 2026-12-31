@@ -4381,6 +4381,61 @@
    ],
    "answers": []
   },
+  "n_tooth": {
+   "lines": [
+    "NN"
+   ],
+   "if": [
+    "+tooth",
+    "-n_tooth",
+    "-keter"
+   ],
+   "do": [
+    "+n_tooth",
+    "happy"
+   ],
+   "answers": [
+    {
+     "to": "n_tooth_cookie"
+    },
+    {
+     "to": "n_tooth_nanny"
+    }
+   ],
+   "prio": 8,
+   "q": true,
+   "stems": [
+    [
+     "вылез",
+     "зубик"
+    ],
+    [
+     "grew",
+     "tooth"
+    ]
+   ]
+  },
+  "n_tooth_cookie": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "cookie",
+    "trust"
+   ],
+   "answers": []
+  },
+  "n_tooth_nanny": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "giggle"
+   ],
+   "answers": []
+  },
   "n_powder": {
    "lines": [
     "N"

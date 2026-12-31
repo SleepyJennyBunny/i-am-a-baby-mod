@@ -1,0 +1,23 @@
+{
+  "parent": "iamababymod:tooth",
+  "display": {
+    "icon": {
+      "id": "iamababymod:teether",
+      "components": {
+        "iamababymod:design": "unicorn"
+      }
+    },
+    "title": {
+      "translate": "advancements.iamababymod.teeth_all"
+    },
+    "description": {
+      "translate": "advancements.iamababymod.teeth_all.desc"
+    },
+    "frame": "challenge"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

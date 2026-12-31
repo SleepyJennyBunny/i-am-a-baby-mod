@@ -461,7 +461,7 @@ public class ModTests {
         ServerPlayer p = player(h);
         NannyEntity nanny = h.spawnWithNoFreeWill(MyMod.NANNY.get(), new BlockPos(2, 2, 2));
         Merchant shop = nanny.shopFor(p);
-        h.assertTrue(shop.getOffers().size() == 54, "товаров: " + shop.getOffers().size());
+        h.assertTrue(shop.getOffers().size() == 55, "товаров: " + shop.getOffers().size());
         int before = shop.getOffers().get(2).getCostA().getCount();
         for (int i = 0; i < 7; i++) give(nanny, p, Items.CAKE);
         h.assertTrue(nanny.trustOf(p) == 35, "лучший друг");
@@ -2764,6 +2764,96 @@ public class ModTests {
             }
             h.assertTrue(game.lives == 3 && game.score > 50, "сердечек " + game.lives + ", заборчиков " + game.score);
         }
+        h.succeed();
+    }
+
+    /** Скорость не выше предела, и на любой скорости один прыжок берёт и заборчик, и все три звёздочки над ним. */
+    @GameTest(template = FLOOR)
+    public static void sheepTakesEveryStar(GameTestHelper h) {
+        var game = sheep(new java.util.ArrayList<>());
+        int stars = 0;
+        for (int i = 0; i < 12000; i++) {
+            float apex = game.speed * 11; // вершина прыжка точно над заборчиком
+            if (game.y == 0 && game.things.stream().anyMatch(t -> !t.star && !t.done && t.x > 46 && t.x - 46 <= apex)) {
+                game.press();
+            }
+            stars += (int) game.things.stream().filter(t -> t.star && !t.done && t.x < 30).count();
+            game.tick();
+            h.assertTrue(game.speed <= com.iamababymod.diaper.SheepGame.TOP, "быстрее предела: " + game.speed);
+        }
+        h.assertTrue(stars == 0 && game.lives == 3 && game.speed == com.iamababymod.diaper.SheepGame.TOP && game.stars > 100, "упущено " + stars + ", сердечек " + game.lives + ", поймано " + game.stars);
+        h.succeed();
+    }
+
+    /** Даже после самого неудачного двойного прыжка до следующего заборчика остаётся время. */
+    @GameTest(template = FLOOR)
+    public static void sheepAlwaysHasTime(GameTestHelper h) {
+        var random = new java.util.Random(7);
+        double least = 99;
+        for (int round = 0; round < 60; round++) {
+            var game = sheep(new java.util.ArrayList<>());
+            int when = 4, second = 10, air = 0;
+            for (int i = 0; i < 4000; i++) {
+                float ahead = (float) game.things.stream().filter(t -> !t.star && !t.done).mapToDouble(t -> t.x - 46).min().orElse(999);
+                if (game.landed == 0) {
+                    least = Math.min(least, ahead / game.speed);
+                }
+                if (game.y == 0) {
+                    air = 0;
+                    if (ahead <= game.speed * when) {
+                        game.press();
+                        when = 4 + random.nextInt(14);
+                        second = 6 + random.nextInt(15);
+                    }
+                } else if (++air == second) {
+                    game.press();
+                }
+                game.tick();
+            }
+            h.assertTrue(game.lives == 3, "заборчик, который нельзя было взять: счёт " + game.score);
+        }
+        h.assertTrue(least > 14, "времени после приземления, тактов: " + least);
+        h.succeed();
+    }
+
+    /** Прорезыватель: не кончается, три раза пожевал, вылез зубик; в день один, всего двадцать. */
+    @GameTest(template = FLOOR, batch = "teeth")
+    public static void teetherGrowsTeeth(GameTestHelper h) {
+        ServerPlayer p = realPlayer(h);
+        ItemStack ring = new ItemStack(MyMod.TEETHER.get());
+        p.setItemInHand(net.minecraft.world.InteractionHand.MAIN_HAND, ring);
+        ring.use(h.getLevel(), p, net.minecraft.world.InteractionHand.MAIN_HAND);
+        h.assertTrue(p.isUsingItem() && p.getUseItemRemainingTicks() > 0, "жуёт");
+        for (int i = 0; i < 3; i++) {
+            h.assertTrue(com.iamababymod.diaper.Teeth.count(p) == 0, "рано: " + i);
+            ItemStack left = ring.finishUsingItem(h.getLevel(), p);
+            h.assertTrue(left.is(MyMod.TEETHER) && left.getCount() == 1, "колечко цело");
+        }
+        h.assertTrue(com.iamababymod.diaper.Teeth.count(p) == 1 && com.iamababymod.entity.Story.has(p, "tooth"), "первый зубик");
+        long today = h.getLevel().getDayTime() / 24000;
+        for (int i = 0; i < 9; i++) {
+            com.iamababymod.diaper.Teeth.chew(p, today);
+        }
+        h.assertTrue(com.iamababymod.diaper.Teeth.count(p) == 1, "в день один зубик");
+        for (int day = 1; day <= 25; day++) {
+            for (int i = 0; i < 3; i++) {
+                com.iamababymod.diaper.Teeth.chew(p, today + day);
+            }
+        }
+        h.assertTrue(com.iamababymod.diaper.Teeth.count(p) == com.iamababymod.diaper.Teeth.ALL && com.iamababymod.entity.Story.has(p, "teeth_all"), "всего двадцать: " + com.iamababymod.diaper.Teeth.count(p));
+        h.getLevel().getServer().getPlayerList().remove(p);
+        h.succeed();
+    }
+
+    /** С соской жевать нельзя: она выскакивает и остаётся у игрока. */
+    @GameTest(template = FLOOR, batch = "teeth")
+    public static void teetherPopsPacifier(GameTestHelper h) {
+        ServerPlayer p = realPlayer(h);
+        com.iamababymod.diaper.PacifierLogic.putIn(p, new ItemStack(MyMod.PACIFIER.get()));
+        p.setItemInHand(net.minecraft.world.InteractionHand.MAIN_HAND, new ItemStack(MyMod.TEETHER.get()));
+        p.getMainHandItem().use(h.getLevel(), p, net.minecraft.world.InteractionHand.MAIN_HAND);
+        h.assertTrue(!DiaperLogic.data(p).pacifier && has(p, MyMod.PACIFIER) == 1, "соска вынута");
+        h.getLevel().getServer().getPlayerList().remove(p);
         h.succeed();
     }
 }

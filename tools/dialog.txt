@@ -1236,6 +1236,20 @@
 > Под салфетку… Их там уже семейство. Скоро попросят паспорт | Under the napkin… There's a whole family there by now. Soon they'll want passports
 ! giggle
 
+== n_tooth ; if +tooth,-n_tooth,-keter ; prio 8
+? У меня зубик вылез! | I grew a tooth!
+> Зубик! Стой, не двигайся, дай полюбоваться… Настоящий! | A tooth! Hold still, let me admire it… It's a real one!
+> И чем будем кусать первым делом? | So what shall we bite first?
+! +n_tooth,happy
+- Печеньку! | A cookie! -> n_tooth_cookie
+- Няню! | The nanny! -> n_tooth_nanny
+== n_tooth_cookie
+> Правильный ответ. Держи, для первого укуса самая мягкая | Correct answer. Here, the softest ones for the very first bite
+! cookie,trust
+== n_tooth_nanny
+> Ай! Я ещё даже не подошла, а уже боюсь. Для этого есть колечко, хищник! | Ouch! I haven't even come closer and I'm already scared. That's what the ring is for, you little predator!
+! giggle
+
 == n_powder ; if +powder,-n_powder,-keter ; prio 6
 ? Меня зомби потерял в облаке присыпки! | A zombie lost me in a cloud of baby powder!
 > Дымовая завеса с ромашкой! Кто тебя научил? Это же приём нянь третьего уровня! | A smoke screen with daisies! Who taught you? That's a level three nanny technique!

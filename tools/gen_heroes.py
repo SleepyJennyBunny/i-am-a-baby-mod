@@ -286,6 +286,31 @@ save(base, 'item/rattle_hero_base'); save(panel, 'item/rattle_hero_panel')
 for h in HEROES:
     im = new(32); paste(im, head(h, 20), 16, 10); save(im, f'item/rattle_{h}')
 
+# ---------- Прорезыватель: колечко из мягких бусин ----------
+BEADS = ('#FFB3CE', '#A9DBFA', '#FFE58A', '#B9EBCB', '#D9C3F8')
+def bead(x, y, r):
+    return mask(32, 32, ellipse(x - r, y - r, x + r, y + r))
+for kind in ('teether', 'teether_hero'):
+    base, panel = new(32), new(32)
+    for i in range(10):
+        a = math.radians(-90 + 36 * i); cx, cy = 16 + 10 * math.cos(a), 19 + 9.6 * math.sin(a); m = bead(cx, cy, 3.4)
+        for x, y in m:
+            v = 1 - 0.035 * max(0, x - cx + y - cy); rim = (x, y) in edge(m)
+            if i % 2: grey(base, x, y, 0.72 if rim else v)
+            else: px(panel, x, y, mix(BEADS[i // 2], '#7A6A92', 0.3 if rim else 1 - v))
+        px(panel, round(cx - 2), round(cy - 2), '#FFFFFF')
+    if kind == 'teether':
+        disc = bead(16, 8, 7.2)
+        for x, y in disc:
+            grey(base, x, y, 0.72 if (x, y) in edge(disc) else 1)
+            px(panel, x, y, (0, 0, 0, 0))
+        for x, y in bead(16, 8, 5.8): px(panel, x, y, '#FFFFFF')
+    save(base, f'item/{kind}_base'); save(panel, f'item/{kind}_panel')
+for p in MOTIF:
+    im = new(32); motif(im, p, 16, 8, 1); save(im, f'item/teether_{p}')
+for h in HEROES:
+    im = new(32); paste(im, head(h, 18), 16, 9); save(im, f'item/teether_{h}')
+
 # ---------- Каталог ----------
 im = new(32)
 bk = mask(32, 32, R_(4, 3, 28, 30, 3))

@@ -1681,10 +1681,11 @@ public class NannyEntity extends PathfinderMob {
             m.teddyGiven = true;
             gift = new ItemStack(MyMod.TEDDY_ITEM.get());
         } else {
-            gift = switch (random.nextInt(4)) {
+            gift = switch (random.nextInt(5)) {
                 case 0 -> new ItemStack(Items.COOKIE, 4);
                 case 1 -> new ItemStack(Items.HONEY_BOTTLE);
                 case 2 -> NannyShop.hero(random.nextBoolean() ? MyMod.PACIFIER.get() : MyMod.RATTLE.get(), random);
+                case 3 -> NannyShop.hero(MyMod.TEETHER.get(), random);
                 default -> new ItemStack(Items.CORNFLOWER, 2);
             };
         }
@@ -2425,6 +2426,13 @@ public class NannyEntity extends PathfinderMob {
     private void attend(Player player) {
         talkingTo = player;
         talkTicks = 200;
+    }
+
+    /** У малыша рядом вылез зубик. */
+    public void praiseTooth(ServerPlayer player, boolean last) {
+        sayRandom(player, isKeter() ? "keter_tooth" : last ? "nanny_tooth_last" : "nanny_tooth");
+        feel(Mood.HAPPY, 80);
+        particles(net.minecraft.core.particles.ParticleTypes.HEART, 3);
     }
 
     void sayRandom(ServerPlayer player, String key, Object... args) {

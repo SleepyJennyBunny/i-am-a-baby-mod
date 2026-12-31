@@ -1,0 +1,27 @@
+{
+  "parent": "iamababymod:root",
+  "display": {
+    "icon": {
+      "id": "iamababymod:teether"
+    },
+    "title": {
+      "translate": "advancements.iamababymod.teether"
+    },
+    "description": {
+      "translate": "advancements.iamababymod.teether.desc"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "have": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "iamababymod:teether"
+          }
+        ]
+      }
+    }
+  }
+}

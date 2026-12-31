@@ -76,6 +76,7 @@ class NannyShop implements Merchant {
         sell(6, hero(MyMod.DIAPER_PACK.get(), random));
         sell(4, hero(MyMod.PACIFIER.get(), random));
         sell(3, hero(MyMod.RATTLE.get(), random));
+        sell(3, hero(MyMod.TEETHER.get(), random));
         sell(5, hero(MyMod.BODYSUIT.get(), random));
         sell(5, hero(MyMod.TUTU.get(), random));
         sell(4, hero(MyMod.TIGHTS.get(), random));

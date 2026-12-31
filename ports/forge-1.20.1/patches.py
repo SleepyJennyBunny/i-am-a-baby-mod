@@ -101,6 +101,27 @@ PATCHES = {
             }
         }, MyMod.DRAWING_ITEM.get()));
 ''', ''),
+        ('''        modBus.addListener((net.neoforged.neoforge.client.extensions.common.RegisterClientExtensionsEvent e) -> e.registerItem(new net.neoforged.neoforge.client.extensions.common.IClientItemExtensions() {
+            @Override
+            public net.minecraft.client.model.HumanoidModel.ArmPose getArmPose(net.minecraft.world.entity.LivingEntity who, net.minecraft.world.InteractionHand hand, net.minecraft.world.item.ItemStack stack) {
+                return who.isUsingItem() && who.getUsedItemHand() == hand ? net.minecraft.client.model.HumanoidModel.ArmPose.TOOT_HORN : null;
+            }
+        }, MyMod.TEETHER.get()));
+''', ''),
+    ],
+    'TeetherItem.java': [
+        ('getUseDuration(ItemStack stack, LivingEntity entity)', 'getUseDuration(ItemStack stack)'),
+        ('''    /** Как питьё:''', '''    @Override
+    public void initializeClient(java.util.function.Consumer<net.minecraftforge.client.extensions.common.IClientItemExtensions> out) {
+        out.accept(new net.minecraftforge.client.extensions.common.IClientItemExtensions() {
+            @Override
+            public net.minecraft.client.model.HumanoidModel.ArmPose getArmPose(net.minecraft.world.entity.LivingEntity who, net.minecraft.world.InteractionHand hand, net.minecraft.world.item.ItemStack stack) {
+                return who.isUsingItem() && who.getUsedItemHand() == hand ? net.minecraft.client.model.HumanoidModel.ArmPose.TOOT_HORN : null;
+            }
+        });
+    }
+
+    /** Как питьё:'''),
     ],
     'DrawingItem.java': [
         ('''    @Override

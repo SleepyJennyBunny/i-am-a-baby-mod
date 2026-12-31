@@ -17,7 +17,7 @@ public final class LookRecipes {
     private LookRecipes() {}
 
     private static boolean canWear(ItemStack stack) {
-        return stack.is(MyMod.DIAPER) || stack.is(MyMod.DIAPER_PACK) || stack.is(MyMod.PACIFIER) || stack.is(MyMod.RATTLE)
+        return stack.is(MyMod.DIAPER) || stack.is(MyMod.DIAPER_PACK) || stack.is(MyMod.PACIFIER) || stack.is(MyMod.RATTLE) || stack.is(MyMod.TEETHER)
                 || stack.is(MyMod.BODYSUIT) || stack.is(MyMod.TUTU) || stack.is(MyMod.TIGHTS)
                 || stack.is(MyMod.SUNDRESS) || stack.is(MyMod.WARM_HAT) || stack.is(MyMod.OVERALLS) || stack.is(MyMod.RUBBER_BOOTS)
                 || stack.is(MyMod.BABY_BOTTLE) || stack.is(MyMod.EMPTY_BABY_BOTTLE);

@@ -10,6 +10,11 @@ public final class SheepGame {
 
     public static final float HOME = 46, CLEAR = 8;
     public static final int TRAIL = 120, LIVES = 3, TUMBLE = 22, CHEER = 24;
+    /** Скорость растёт с каждым заборчиком, но не выше TOP: дальше проигрывают только от невнимательности. */
+    public static final float SLOW = 1.25F, TOP = 2.1F, FASTER = 0.045F;
+    /** Между заборчиками всегда есть время на самый долгий двойной прыжок (около 40 тактов) и ещё почти секунда, чтобы опомниться. */
+    public static final int GAP_TICKS = 58;
+    private static final float GAP = 88;
     private static final float GRAVITY = 0.3F, JUMP = 3.35F;
     /** Сколько тактов помним нажатие, пришедшее чуть раньше приземления. */
     private static final int WISH = 6;
@@ -50,7 +55,7 @@ public final class SheepGame {
         lives = LIVES;
         landed = 99;
         y = oldY = vy = run = oldRun = 0;
-        speed = 1.25F;
+        speed = SLOW;
         addFence(HOME + 105);
     }
 
@@ -61,6 +66,11 @@ public final class SheepGame {
                 things.add(new Thing(x + i * 9, 25 - Math.abs(i) * 5, true));
             }
         }
+    }
+
+    /** Самое маленькое расстояние между заборчиками; запас на то, что до них овечка ещё разгонится. */
+    public static float gap(float speed) {
+        return Math.max(GAP, Math.min(TOP, speed + 3 * FASTER) * GAP_TICKS);
     }
 
     /** Жизни кончились, овечка прилегла. */
@@ -149,14 +159,14 @@ public final class SheepGame {
                         score++;
                         best = Math.max(best, score);
                         cheer = CHEER;
-                        speed = Math.min(2.1F, speed + 0.045F);
+                        speed = Math.min(TOP, speed + FASTER);
                     }
                 }
             }
         }
         things.removeIf(thing -> thing.x < -30);
         if (last < HOME + 110) {
-            addFence(last + 88 + (float) Math.random() * 40);
+            addFence(last + gap(speed) + (float) Math.random() * 40);
         }
     }
 }

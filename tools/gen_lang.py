@@ -945,6 +945,12 @@ advancements.iamababymod.pack = Запас не помешает | Always Stock 
 advancements.iamababymod.pack.desc = Получи пачку подгузников | Get a diaper pack
 advancements.iamababymod.collector = Все краски радуги | Every Color of the Rainbow
 advancements.iamababymod.collector.desc = Надень подгузники с облачками, сердечками, звёздочками, горошком, утятами, мишками, клевером и лунами | Wear diapers with clouds, hearts, stars, dots, ducks, bears, clovers and moons
+advancements.iamababymod.teether = Кусь! | Nom!
+advancements.iamababymod.teether.desc = Получи прорезыватель | Get a teether
+advancements.iamababymod.tooth = Первый зубик | First Tooth
+advancements.iamababymod.tooth.desc = Жуй прорезыватель, пока не вылезет зубик | Chew a teether until a tooth comes in
+advancements.iamababymod.teeth_all = Улыбка на двадцать | A Smile of Twenty
+advancements.iamababymod.teeth_all.desc = Вырасти все двадцать молочных зубов | Grow all twenty baby teeth
 advancements.iamababymod.pacifier = Чмок! | Mwah!
 advancements.iamababymod.pacifier.desc = Получи соску | Get a pacifier
 advancements.iamababymod.teddy = Обнимашки | Hug Time
@@ -985,6 +991,9 @@ subtitles.iamababymod.lullaby = Звучит колокольчик | Bell chime
 subtitles.iamababymod.sleepy_purr = Сонное сопение | Sleepy purring
 message.iamababymod.still_clean = Подгузник ещё чистый | The diaper is still clean
 message.iamababymod.changed_by = %s поменял тебе подгузник | %s changed your diaper
+message.iamababymod.tooth_first = Дзынь! Первый зубик! Маленький, но уже кусается | Ding! The first tooth! Tiny, but it already bites
+message.iamababymod.tooth = Дзынь! Новый зубик! Уже %s из %s | Ding! A new tooth! That makes %s of %s
+message.iamababymod.tooth_last = Дзынь! Все двадцать зубиков на месте! Берегись, печенье | Ding! All twenty teeth are in! Cookies, beware
 message.iamababymod.pacifier_out = Соска вынута | Pacifier taken out
 message.iamababymod.pacifier_popped = Соска выскочила — сначала покушаем! | The pacifier popped out: food first!
 message.iamababymod.pack_full = В пачке больше нет места | The pack is full
@@ -1021,6 +1030,8 @@ nanny.iamababymod.name.8 = Няня Мила | Nanny Mila
 item.iamababymod.named = %s «%s» | %s "%s"
 item.iamababymod.rattle = Погремушка | Rattle
 item.iamababymod.rattle.desc = ПКМ — погреметь | Right-click to shake
+item.iamababymod.teether = Прорезыватель | Teether
+item.iamababymod.teether.desc = Держи ПКМ и жуй. Три раза пожуёшь, и вылезет молочный зубик, один в день | Hold right-click to chew. Three good chews and a baby tooth comes in, one a day
 item.iamababymod.catalog = Каталог мода | Mod Catalog
 item.iamababymod.catalog.desc = ПКМ — посмотреть все предметы мода и как их получить | Right-click to see every item of the mod and how to get it
 item.iamababymod.bodysuit = Бодик | Bodysuit
@@ -1052,6 +1063,7 @@ catalog.iamababymod.how.empty_baby_bottle = Верстак. Или выпей м
 catalog.iamababymod.how.bodysuit = Верстак: 5 шерсти и нить. Или лавка няни | Crafting table: 5 wool and a string. Or the nanny's shop
 catalog.iamababymod.how.tutu = Верстак: 3 нити, 3 шерсти, 3 бумаги. Или лавка няни | Crafting table: 3 string, 3 wool, 3 paper. Or the nanny's shop
 catalog.iamababymod.how.rattle = Верстак: шерсть, семена, палка. Или лавка няни | Crafting table: wool, seeds, stick. Or the nanny's shop
+catalog.iamababymod.how.teether = Верстак: 4 пчелиных соты крестиком и нить посередине. Или лавка няни | Crafting table: 4 honeycombs in a cross with a string in the middle. Or the nanny's shop
 catalog.iamababymod.how.teddy_bear = Верстак: шерсть, нить, кожа. Лучшему другу дарит няня | Crafting table: wool, string, leather. The nanny gives one to her best friend
 catalog.iamababymod.how.night_light = Верстак или лавка няни | Crafting table or the nanny's shop
 catalog.iamababymod.how.catalog = Верстак: книга и шерсть. Или лавка няни | Crafting table: a book and wool. Or the nanny's shop
@@ -1064,6 +1076,7 @@ joke.iamababymod.baby_bottle = Взболтать, но не смешивать 
 joke.iamababymod.empty_baby_bottle = Кто всё выпил? Не я! | Who drank it all? Not me!
 joke.iamababymod.bodysuit = Застёгивается с третьей попытки | Buttons up on the third try
 joke.iamababymod.tutu = Крипер увидел фуэте и передумал взрываться | A creeper saw the pirouette and decided not to explode
+joke.iamababymod.teether = Единственная вещь в доме, которую грызть можно | The one thing in the house you are allowed to bite
 joke.iamababymod.rattle = Оружие массового умиления | A weapon of mass adorableness
 joke.iamababymod.teddy_bear = Всё слышал. Никому не скажет | Heard everything. Will tell no one
 joke.iamababymod.night_light = Монстры под кроватью просили не выключать | The monsters under the bed asked to leave it on
@@ -1115,6 +1128,8 @@ advancements.iamababymod.nanny_pat = Под крылышком | Under Her Wing
 advancements.iamababymod.nanny_pat.desc = Пусть няня погладит тебя по голове | Get a head pat from the nanny
 advancements.iamababymod.nanny_guard = Крёстная фея с катаной | Fairy Godmother with a Katana
 advancements.iamababymod.nanny_guard.desc = Посмотри, как няня разбирается с врагами | Watch the nanny deal with your enemies
+subtitles.iamababymod.teether = Кто-то жуёт прорезыватель | Someone chews a teether
+subtitles.iamababymod.tooth = Дзынь! Зубик | Ding! A tooth
 subtitles.iamababymod.rattle = Погремушка гремит | Rattle shakes
 message.iamababymod.squeeze = Пожмакать мишку | Squeeze the teddy bear
 nanny.iamababymod.title.secret = %s | %s
@@ -2463,6 +2478,28 @@ PHRASES = '''
 Мазь-мазь! Щёчки к морозу готовы | Dab-dab! Cheeks are ready for the frost
 Точка, точка, носик. Готово! | Dot, dot, nose. Done!
 Холодненько, а потом тепло | Chilly at first, then warm
+# teether
+Жуй-жуй. Бусинки мягкие, а не поддаются | Chew, chew. The beads are soft, but they won't give in
+Кусь! Прорезыватель не обиделся | Nom! The teether didn't mind
+Розовая бусинка вкуснее голубой. Или наоборот | The pink bead tastes better than the blue one. Or the other way around
+На сегодня зубик уже есть. Жую просто так | Today's tooth is already in. This is just for fun
+# teether_itch
+Дёсны чешутся… Ещё немножко пожевать! | My gums itch… Just a little more chewing!
+Кажется, там кто-то лезет | I think someone is coming out in there
+Жуй-жуй. Щекотно! | Chew, chew. It tickles!
+# teether_all
+Все двадцать на месте, а жевать всё равно приятно | All twenty are in, and chewing is still nice
+Двадцать зубиков против одного колечка. Ничья | Twenty teeth against one ring. It's a draw
+# nanny_tooth
+Ой, что это блестит? Зубик! Зай, у тебя новый зубик! | Oh, what's that sparkle? A tooth! Sweetie, you have a new tooth!
+Покажи-покажи! Какой беленький! Умничка | Show me, show me! So white! Good job
+Зубик вылез! Сестрёнкам расскажу, обзавидуются | A tooth came in! I'll tell my sisters, they'll be so jealous
+Вот почему ты сегодня всё жуёшь! Поздравляю, зай | So that's why you've been chewing everything today! Congratulations, sweetie
+# nanny_tooth_last
+Все двадцать! А ведь только вчера улыбка была без единого… Нет, я не плачу, это лук | All twenty! And only yesterday that smile didn't have a single one… No, I'm not crying, it's onions
+# keter_tooth
+Зубик. Я видела, как зажигаются звёзды. Этот ярче | A tooth. I have watched stars light up. This one is brighter
+Поздравляю. Вселенная стала на один зубик веселее | Congratulations. The universe is one tooth merrier
 # rocker_start
 Лёг. Капюшон, ремешки, поехали | Settled in. Hood, straps, off we go
 Ой, как тут мягко! Кто придумал стоять? | Oh, it's so soft! Who invented standing?

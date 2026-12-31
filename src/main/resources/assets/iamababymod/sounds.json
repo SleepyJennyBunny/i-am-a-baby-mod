@@ -3,15 +3,15 @@
     "subtitle": "subtitles.iamababymod.diaper_crinkle",
     "sounds": [
       {
-        "name": "iamababymod:diaper_crinkle1",
+        "name": "minecraft:item.book.page_turn",
+        "type": "event",
+        "pitch": 1.4,
         "volume": 1.0
       },
       {
-        "name": "iamababymod:diaper_crinkle2",
-        "volume": 1.0
-      },
-      {
-        "name": "iamababymod:diaper_crinkle3",
+        "name": "minecraft:item.armor.equip_leather",
+        "type": "event",
+        "pitch": 1.4,
         "volume": 1.0
       }
     ]
@@ -20,12 +20,10 @@
     "subtitle": "subtitles.iamababymod.diaper_used",
     "sounds": [
       {
-        "name": "iamababymod:diaper_used1",
-        "volume": 1.0
-      },
-      {
-        "name": "iamababymod:diaper_used2",
-        "volume": 1.0
+        "name": "minecraft:item.bottle.fill",
+        "type": "event",
+        "pitch": 1.0,
+        "volume": 0.6
       }
     ]
   },
@@ -124,6 +122,46 @@
         "type": "event",
         "pitch": 1.8,
         "volume": 1.0
+      }
+    ]
+  },
+  "teether": {
+    "subtitle": "subtitles.iamababymod.teether",
+    "sounds": [
+      {
+        "name": "minecraft:block.slime_block.step",
+        "type": "event",
+        "pitch": 1.7,
+        "volume": 0.7
+      },
+      {
+        "name": "minecraft:block.slime_block.hit",
+        "type": "event",
+        "pitch": 1.9,
+        "volume": 0.7
+      },
+      {
+        "name": "minecraft:block.honey_block.step",
+        "type": "event",
+        "pitch": 1.6,
+        "volume": 0.8
+      }
+    ]
+  },
+  "tooth": {
+    "subtitle": "subtitles.iamababymod.tooth",
+    "sounds": [
+      {
+        "name": "minecraft:block.amethyst_block.chime",
+        "type": "event",
+        "pitch": 1.5,
+        "volume": 1.0
+      },
+      {
+        "name": "minecraft:block.note_block.chime",
+        "type": "event",
+        "pitch": 1.6,
+        "volume": 0.6
       }
     ]
   },
@@ -766,105 +804,6 @@
       {
         "name": "iamababymod:en/nanny_together2",
         "volume": 1.0
-      }
-    ]
-  },
-  "diaper_step": {
-    "subtitle": "subtitles.iamababymod.diaper_step",
-    "sounds": [
-      {
-        "name": "iamababymod:diaper_step1",
-        "volume": 1.0
-      },
-      {
-        "name": "iamababymod:diaper_step2",
-        "volume": 1.0
-      },
-      {
-        "name": "iamababymod:diaper_step3",
-        "volume": 1.0
-      },
-      {
-        "name": "iamababymod:diaper_step4",
-        "volume": 1.0
-      }
-    ]
-  },
-  "diaper_squish": {
-    "subtitle": "subtitles.iamababymod.diaper_squish",
-    "sounds": [
-      {
-        "name": "iamababymod:diaper_squish1",
-        "volume": 1.0
-      },
-      {
-        "name": "iamababymod:diaper_squish2",
-        "volume": 1.0
-      },
-      {
-        "name": "iamababymod:diaper_squish3",
-        "volume": 1.0
-      }
-    ]
-  },
-  "velcro": {
-    "subtitle": "subtitles.iamababymod.velcro",
-    "sounds": [
-      {
-        "name": "iamababymod:velcro1",
-        "volume": 1.0
-      },
-      {
-        "name": "iamababymod:velcro2",
-        "volume": 1.0
-      },
-      {
-        "name": "iamababymod:velcro3",
-        "volume": 1.0
-      }
-    ]
-  },
-  "diaper_poof": {
-    "subtitle": "subtitles.iamababymod.diaper_poof",
-    "sounds": [
-      {
-        "name": "iamababymod:diaper_poof1",
-        "volume": 1.0
-      },
-      {
-        "name": "iamababymod:diaper_poof2",
-        "volume": 1.0
-      },
-      {
-        "name": "iamababymod:diaper_poof3",
-        "volume": 1.0
-      }
-    ]
-  },
-  "swaddle_wrap": {
-    "subtitle": "subtitles.iamababymod.swaddle_wrap",
-    "sounds": [
-      {
-        "name": "iamababymod:swaddle_wrap1",
-        "volume": 1.0
-      },
-      {
-        "name": "iamababymod:swaddle_wrap2",
-        "volume": 1.0
-      },
-      {
-        "name": "iamababymod:swaddle_wrap3",
-        "volume": 1.0
-      }
-    ]
-  },
-  "tv": {
-    "subtitle": "subtitles.iamababymod.tv",
-    "sounds": [
-      {
-        "name": "minecraft:random/pop",
-        "stream": true,
-        "attenuation_distance": 24
       }
     ]
   }

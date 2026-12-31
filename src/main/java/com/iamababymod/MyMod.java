@@ -185,6 +185,8 @@ public class MyMod {
     public static final Supplier<SoundEvent> SOUND_LULLABY = sound("lullaby");
     public static final Supplier<SoundEvent> SOUND_TEDDY = sound("teddy_squeak");
     public static final Supplier<SoundEvent> SOUND_RATTLE = sound("rattle");
+    public static final Supplier<SoundEvent> SOUND_TEETHER = sound("teether");
+    public static final Supplier<SoundEvent> SOUND_TOOTH = sound("tooth");
     public static final Supplier<SoundEvent> SOUND_PURR = sound("sleepy_purr");
 
     /** Звук телевизора: сама дорожка берётся из видео (client/TvShow). */
@@ -448,6 +450,7 @@ public class MyMod {
     public static final DeferredItem<BottleItem> EMPTY_BABY_BOTTLE = ITEMS.registerItem("empty_baby_bottle", BottleItem::new, new Item.Properties().stacksTo(16));
     public static final DeferredItem<BabyBottleItem> BABY_BOTTLE = ITEMS.registerItem("baby_bottle", BabyBottleItem::new, new Item.Properties().stacksTo(16));
     public static final DeferredItem<RattleItem> RATTLE = ITEMS.registerItem("rattle", RattleItem::new, new Item.Properties().stacksTo(1));
+    public static final DeferredItem<com.iamababymod.item.TeetherItem> TEETHER = ITEMS.registerItem("teether", com.iamababymod.item.TeetherItem::new, new Item.Properties().stacksTo(1));
     public static final DeferredItem<OutfitItem> BODYSUIT = ITEMS.registerItem("bodysuit", p -> new OutfitItem(EquipmentSlot.CHEST, p), new Item.Properties().stacksTo(1));
     public static final DeferredItem<OutfitItem> TUTU = ITEMS.registerItem("tutu", p -> new OutfitItem(EquipmentSlot.LEGS, p), new Item.Properties().stacksTo(1));
     public static final DeferredItem<TightsItem> TIGHTS = ITEMS.registerItem("tights", TightsItem::new, new Item.Properties().stacksTo(1));
