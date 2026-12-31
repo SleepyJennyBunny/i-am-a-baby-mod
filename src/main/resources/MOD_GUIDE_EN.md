@@ -182,11 +182,12 @@ Most items come with ten characters (bunny, kitten, panda, penguin, whale, unico
 
 - Calm builds up in bed. A pacifier, teddy, nanny, drowsiness and a crib soothe you: far less tossing and turning. A wet diaper gets in the way.
 - The nanny sits on the edge of an ordinary bed (stands next to a crib) and sings. The button "A story, please!": she reads one of five books.
-- When your eyes close, a dream starts: a cartoon, jumping sheep (space or click) or music. The sheep runs by itself; jump on the bright strip, and once more in the air. The sheep has three hearts: touching a fence takes one, and with none left it lies down for a rest, then you can run again. The best run is kept until you wake up. Sometimes you simply sleep until morning. By the seventeenth fence speed reaches its cap (3.15), and fences are spaced so there is always time for the next jump (`SheepGame.gap`).
+- When your eyes close, a dream starts: a cartoon, jumping sheep (space or click) or music. The sheep runs by itself; jump on the bright strip, and once more in the air. The sheep has three hearts: touching a fence takes one, and with none left it lies down for a rest, then you can run again. The best run is kept until you wake up. Sometimes you simply sleep until morning. By the seventeenth group of fences speed reaches its cap (4.095); from 5 points two fences may stand in a row, from 12 even three (one jump, one heart), and fences are spaced so there is always time for the next jump (`SheepGame.gap`).
 - From "friend" (three hearts) the nanny calls you to bed at night: "all right", "five more minutes" (two real minutes) or "I don't want to" (will not help). She takes your hand and leads you to a bed within 20 blocks, or puts up a crib if there is none. On the way she notices monsters from 10 blocks; if disturbed a second time, from 30.
 - Two nannies tuck you in together.
 - Chat is hidden in bed: only the last message shows, small and briefly.
-- A teddy near the bed joins the dream: cheers with a sign in the sheep game, plays a part in cartoons.
+- When a new version is out, Mila says so in chat once per launch, with a link to the website. To know that, the game downloads imababyofficial.space/update.json on launch. To turn it off: `versionCheck = false` in `config/fml.toml`.
+- A teddy near the bed joins the dream: now and then (every tenth fence and while the sheep rests) peeks from below with a sign in the sheep game, plays a part in cartoons.
 - `Q` while asleep: wake and get up. Drowsiness from milk is gone after sleep.
 - In the morning the nanny asks what you dreamed about.
 

@@ -8,6 +8,8 @@ version="${mod_version}"
 displayName="${mod_name}"
 logoFile="logo.png"
 logoBlur=false
+updateJSONURL="${mod_update_url}"
+displayURL="https://imababyofficial.space"
 ${about}
 
 [[dependencies.${mod_id}]]

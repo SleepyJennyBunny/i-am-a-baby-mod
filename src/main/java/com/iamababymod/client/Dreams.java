@@ -295,9 +295,9 @@ final class Dreams {
                     sprite(g, "star", at, ground - (thing.y + 7) * unit, px, 1, 1, Mth.sin(time * 0.15F + thing.x) * 12, alpha);
                 }
             } else {
-                if (!thing.done) { // светлая полоска перед заборчиком: отсюда пора прыгать
-                    float near = 1 - Mth.clamp(Math.abs(thing.x - HOME - (game.stripNear() + game.stripFar()) / 2) / 40, 0, 1);
-                    g.fill((int) (at - game.stripFar() * unit), (int) ground, (int) (at - (game.stripNear() + 1) * unit), (int) (ground + 2 * unit), (int) (alpha * (70 + 150 * near)) << 24 | 0xFFE48A);
+                if (!thing.done && thing.index == 0) { // светлая полоска перед заборчиком: отсюда пора прыгать
+                    float near = 1 - Mth.clamp(Math.abs(thing.x - HOME - (game.stripNear() + game.stripFar(thing)) / 2) / 40, 0, 1);
+                    g.fill((int) (at - game.stripFar(thing) * unit), (int) ground, (int) (at - (game.stripNear() + 1) * unit), (int) (ground + 2 * unit), (int) (alpha * (70 + 150 * near)) << 24 | 0xFFE48A);
                 }
                 sprite(g, "fence", at, ground - 6 * unit, px, 1, 1, thing.fallen ? 80 : 0, alpha);
             }
@@ -341,29 +341,32 @@ final class Dreams {
         }
     }
 
-    /** Мишка-болельщик сбоку: подпрыгивает и держит плакат, а слова на нём меняются. */
-    static void fan(GuiGraphics g, float time, int w, int h, float alpha) {
+    private static final String[] CHEERS = {"ten", "hooray", "love", "go"};
+
+    /** Мишка-болельщик выглядывает снизу, ниже травы, где ничего не загораживает: на каждом десятом заборчике и когда овечка отдыхает. */
+    static void fan(GuiGraphics g, float time, float partial, int w, int h, float alpha) {
+        float shown = game.resting() ? game.rest + partial : Math.min(game.fan - partial, SheepGame.FAN - game.fan + partial);
+        if (shown <= 0) {
+            return;
+        }
         int px = pixel(h);
-        float unit = h / 100F, x = w - 34 * unit, ground = GROUND * unit + 9 * unit;
-        float up = game.cheer > 0 ? Math.abs(Mth.sin((SheepGame.CHEER - game.cheer) * 0.4F)) * 7 : Math.abs(Mth.sin(time * 0.12F)) * 1.5F, sway = Mth.sin(time * 0.12F) * 4;
-        String says = game.resting() ? "again" : game.tumble > 0 ? "oops" : game.cheer > 0 ? "hooray" : game.score < 3 && game.jumpTime() ? "now" : game.score >= 10 ? "ten" : (int) time / 90 % 2 == 0 ? "go" : "love";
-        shadow(g, x, ground, 22 * unit, up / 12, px, alpha);
-        float feet = ground - up * unit, scale = 2 * px;
-        sprite(g, "teddy", x, feet - 17 * scale / 2, 2 * px, 1, 1, sway * 0.6F, alpha);
+        float unit = h / 100F, x = w / 2F + 14 * unit, tall = 17 * 2 * px, sway = Mth.sin(time * 0.12F) * 4;
+        float top = (GROUND + 4) * unit + (1 - smooth(shown / 10)) * 20 * unit + Math.abs(Mth.sin(time * 0.12F)) * 1.5F * unit;
+        String says = game.resting() ? "again" : CHEERS[Math.floorMod(game.score / SheepGame.FAN_EVERY - 1, CHEERS.length)];
+        sprite(g, "teddy", x, top + tall / 2, 2 * px, 1, 1, sway * 0.6F, alpha);
         var font = net.minecraft.client.Minecraft.getInstance().font;
         Component text = Component.translatable("dream.iamababymod.fan." + says);
-        g.pose().pushPose(); // плакат на палочке, качается вместе с мишкой
-        g.pose().translate(x - 9 * unit, feet - 12 * unit, 0);
-        g.pose().mulPose(Axis.ZP.rotationDegrees(sway - 6));
-        int a = (int) (alpha * 255) << 24, half = Math.max((int) (15 * unit), font.width(text) / 2 + 5), top = (int) (-37 * unit), bottom = top + Math.max((int) (13 * unit), 16);
-        g.fill(-px, bottom, px, (int) (4 * unit), a | 0x8A5A34);
-        g.fill(-half - px, top - px, half + px, bottom + px, a | 0xF487AC);
-        g.fill(-half, top, half, bottom, a | 0xFFF8EC);
+        int a = (int) (alpha * 255) << 24, half = Math.max((int) (15 * unit), font.width(text) / 2 + 5), high = 14;
+        g.pose().pushPose(); // плакат рядом с мишкой, качается вместе с ним
+        g.pose().translate(x - tall / 2 - half - 2 * px, top + 3 * unit, 0);
+        g.pose().mulPose(Axis.ZP.rotationDegrees(sway * 0.6F - 3));
+        g.fill(-px, high, px, h, a | 0x8A5A34);
+        g.fill(-half - px, -px, half + px, high + px, a | 0xF487AC);
+        g.fill(-half, 0, half, high, a | 0xFFF8EC);
         if (alpha > 0.1F) {
-            g.drawString(font, text, -font.width(text) / 2, (top + bottom) / 2 - 4, a | 0x8A3F66, false);
+            g.drawString(font, text, -font.width(text) / 2, high / 2 - 4, a | 0x8A3F66, false);
         }
         g.pose().popPose();
-        sprite(g, "paw", x - 9 * unit, feet - 11 * unit, 2 * px, alpha); // лапка поверх палочки
     }
 
     /** Где мишка в каждом из пятнадцати мультиков: там, где никого не заслоняет. */

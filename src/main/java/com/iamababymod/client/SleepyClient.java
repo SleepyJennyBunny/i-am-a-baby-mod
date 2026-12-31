@@ -431,9 +431,6 @@ public final class SleepyClient {
             }
         } else if (d.dream == 2) {
             Dreams.sheep(g, time, event.getPartialTick(), w, h, alpha);
-            if (d.teddyNear) {
-                Dreams.fan(g, time, w, h, alpha);
-            }
         } else if (d.dream == 3) {
             Dreams.music(g, time, w, h, alpha);
         }
@@ -441,6 +438,9 @@ public final class SleepyClient {
             int edge = (int) (alpha * 0xE0) << 24 | 0x100A18;
             g.fillGradient(0, 0, w, h / 6, edge, 0x00100A18);
             g.fillGradient(0, h - h / 6, w, h, 0x00100A18, edge);
+        }
+        if (d.dream == 2 && d.teddyNear) {
+            Dreams.fan(g, time, event.getPartialTick(), w, h, alpha);
         }
         if (d.dream > 0 && alpha > 0.5F) { // подсказка в уголке, над самым краем
             var font = Minecraft.getInstance().font;
@@ -504,8 +504,9 @@ public final class SleepyClient {
         return Dreams.game.jumpTime();
     }
 
-    /** Для показа: сразу предельная скорость. */
+    /** Для показа: сразу предельная скорость и тройные заборчики. */
     public static void demoTopSpeed() {
         Dreams.game.speed = com.iamababymod.diaper.SheepGame.TOP;
+        Dreams.game.score = Math.max(12, Dreams.game.score);
     }
 }

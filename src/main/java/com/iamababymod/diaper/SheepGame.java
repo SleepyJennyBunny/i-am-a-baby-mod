@@ -10,8 +10,13 @@ public final class SheepGame {
 
     public static final float HOME = 46, CLEAR = 8;
     public static final int TRAIL = 120, LIVES = 3, TUMBLE = 22, CHEER = 24;
-    /** Числа те же, что в игре на сайте мода: меняешь здесь, меняй и там. Скорость растёт с каждым заборчиком и к семнадцатому доходит до TOP, но не выше: дальше проигрывают только от невнимательности. */
-    public static final float SLOW = 1.25F, TOP = 3.15F, FASTER = 0.112F;
+    /** Мишка с плакатом выглядывает редко: на каждом десятом заборчике, на столько тактов. */
+    public static final int FAN = 70, FAN_EVERY = 10;
+    /** Числа те же, что в игре на сайте мода: меняешь здесь, меняй и там. Скорость растёт с каждой взятой группой заборчиков и к семнадцатой доходит до TOP, но не выше: дальше проигрывают только от невнимательности. */
+    public static final float SLOW = 1.25F, TOP = 4.095F, FASTER = 0.167F;
+    /** Шаг внутри группы; с какого счёта попадаются по два и по три заборчика подряд. */
+    public static final float STEP = 9;
+    private static final int TWO = 5, THREE = 12;
     /** Между заборчиками помещается даже самый долгий двойной прыжок (около 40 тактов): приземлилась и сразу можно снова. */
     public static final int GAP_TICKS = 42;
     private static final float GAP = 70;
@@ -25,19 +30,24 @@ public final class SheepGame {
         public float x;
         public final float y;
         public final boolean star;
+        /** Номер группы, какой это в ней заборчик по счёту и сколько их всего. У звёздочек size = 0. */
+        public final int group, index, size;
         public boolean done, fallen;
 
-        Thing(float x, float y, boolean star) {
+        Thing(float x, float y, int group, int index, int size) {
             this.x = x;
             this.y = y;
-            this.star = star;
+            this.star = size == 0;
+            this.group = group;
+            this.index = index;
+            this.size = size;
         }
     }
 
     public final List<Thing> things = new ArrayList<>();
     /** Высота овечки в прошлые тики: по ней прыгают те, кто бежит следом. */
     public final float[] history = new float[TRAIL];
-    public int score, best, stars, lives, tumble, landed, cheer, rest;
+    public int score, best, stars, lives, tumble, landed, cheer, rest, fan;
     public float y, oldY, vy, run, oldRun, speed;
     private final Consumer<Event> events;
     private int jumps, wish, fences;
@@ -51,7 +61,7 @@ public final class SheepGame {
     private void start() {
         things.clear();
         java.util.Arrays.fill(history, 0);
-        score = stars = jumps = wish = tumble = cheer = fences = rest = 0;
+        score = stars = jumps = wish = tumble = cheer = fences = rest = fan = 0;
         lives = LIVES;
         landed = 99;
         y = oldY = vy = run = oldRun = 0;
@@ -60,10 +70,15 @@ public final class SheepGame {
     }
 
     private void addFence(float x) {
-        things.add(new Thing(x, 0, false));
-        if (++fences > 2 && fences % 2 == 1) { // звёздочки висят дугой: по ним видно, как прыгать
+        double luck = Math.random();
+        int size = score >= THREE && luck < 0.15 ? 3 : score >= TWO && luck < 0.45 ? 2 : 1;
+        fences++;
+        for (int i = 0; i < size; i++) {
+            things.add(new Thing(x + i * STEP, 0, fences, i, size));
+        }
+        if (fences > 2 && fences % 2 == 1) { // звёздочки висят дугой над серединой: по ним видно, как прыгать
             for (int i = -1; i <= 1; i++) {
-                things.add(new Thing(x + i * 9, 25 - Math.abs(i) * 5, true));
+                things.add(new Thing(x + (size - 1) * STEP / 2 + i * 9, 25 - Math.abs(i) * 5, fences, 0, 0));
             }
         }
     }
@@ -87,13 +102,15 @@ public final class SheepGame {
         return Math.max(8, speed * 3.3F);
     }
 
-    public float stripFar() {
-        return Math.max(24, speed * 14);
+    /** Перед группой полоска кончается раньше: иначе овечка опустится прямо на последний заборчик. */
+    public float stripFar(Thing first) {
+        float far = Math.max(24, speed * 14);
+        return first.size > 1 ? Math.min(far, speed * 19 - (first.size - 1) * STEP) : far;
     }
 
     /** Заборчик уже близко: самое время прыгать. */
     public boolean jumpTime() {
-        return !resting() && y == 0 && things.stream().anyMatch(t -> !t.star && !t.done && t.x > HOME + stripNear() && t.x < HOME + stripFar());
+        return !resting() && y == 0 && things.stream().anyMatch(t -> !t.star && !t.done && t.index == 0 && t.x > HOME + stripNear() && t.x < HOME + stripFar(t));
     }
 
     /** Прыжок, а в воздухе ещё один, поменьше. Нажатие у самой земли не пропадает: овечка оттолкнётся, как только коснётся её. */
@@ -122,6 +139,7 @@ public final class SheepGame {
         oldY = y;
         oldRun = run;
         cheer = Math.max(0, cheer - 1);
+        fan = Math.max(0, fan - 1);
         tumble = Math.max(0, tumble - 1);
         if (y > 0 || vy > 0) {
             y = Math.max(0, y + vy);
@@ -159,8 +177,12 @@ public final class SheepGame {
                 }
                 if (before >= HOME && thing.x < HOME) {
                     thing.done = true;
-                    if (y < CLEAR) { // задела: кувыркнулась, минус сердечко
-                        thing.fallen = true;
+                    if (y < CLEAR) { // задела: кувыркнулась, минус одно сердечко за всю группу
+                        for (Thing other : things) {
+                            if (!other.star && other.group == thing.group && other.index >= thing.index) {
+                                other.done = other.fallen = true;
+                            }
+                        }
                         lives--;
                         tumble = TUMBLE;
                         events.accept(resting() ? Event.REST : Event.BUMP);
@@ -168,7 +190,12 @@ public final class SheepGame {
                         score++;
                         best = Math.max(best, score);
                         cheer = CHEER;
-                        speed = Math.min(TOP, speed + FASTER);
+                        if (score % FAN_EVERY == 0) {
+                            fan = FAN;
+                        }
+                        if (thing.index == thing.size - 1) {
+                            speed = Math.min(TOP, speed + FASTER);
+                        }
                     }
                 }
             }

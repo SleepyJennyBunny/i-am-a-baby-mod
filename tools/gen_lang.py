@@ -2,6 +2,8 @@
 import json, pathlib, re, sys
 sys.stdout.reconfigure(encoding='utf-8')
 PLAIN = '''
+news.iamababymod.update = Мила: Ага, новая вышла! Мод %s уже на сайте, а у тебя пока %s | Mila: Aha, a new one is out! Mod %s is on the website, and yours is still %s
+news.iamababymod.link = Посмотреть | Take a look
 entity.iamababymod.seraph = Серафим | Seraph
 entity.iamababymod.heaven_hand = Длань с небес | Hand from Heaven
 entity.iamababymod.sibling = Братик или сестричка няни | Nanny's Sibling
@@ -893,9 +895,7 @@ nanny.iamababymod.omnipresence = Сфира %s: ВЕЗДЕСУЩНОСТЬ! | Se
 nanny.iamababymod.omnipresence_secret = Тайная техника нянь: ВЕЗДЕСУЩНОСТЬ! | Secret nanny technique: OMNIPRESENCE!
 dream.iamababymod.fan.go = Давай-давай! | Go, go!
 dream.iamababymod.fan.love = Я в тебя верю! | I believe in you!
-dream.iamababymod.fan.now = ПРЫГ! | JUMP!
 dream.iamababymod.fan.hooray = УРА! | HOORAY!
-dream.iamababymod.fan.oops = Ничего! | It's OK!
 dream.iamababymod.fan.again = Ещё разок? | One more?
 dream.iamababymod.fan.ten = Чемпион! | Champion!
 effect.iamababymod.chilly = Зуб на зуб не попадает | Chattering Teeth

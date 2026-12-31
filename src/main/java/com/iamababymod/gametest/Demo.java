@@ -2880,7 +2880,7 @@ public class Demo {
                 step(1, com.iamababymod.client.SleepyClient::demoTopSpeed);
             }
             step(1, () -> { // сначала играем, потом ловим все заборчики, отдыхаем и начинаем снова
-                if (com.iamababymod.client.SleepyClient.demoJumpTime() && (n < 230 || n > 560) || n == 540) {
+                if (com.iamababymod.client.SleepyClient.demoJumpTime() && (n < 420 || n > 560) || n == 540) {
                     mc.keyboardHandler.keyPress(mc.getWindow().getWindow(), 32, 0, 1, 0);
                 }
             });
@@ -2913,7 +2913,18 @@ public class Demo {
         step(20, mc::stop);
     }
 
+    /** Тридцать вторая часть, DEMO_PART=32: Мила говорит в чате, что вышла новая версия (адрес проверки в gradle.properties). */
+    private static void planNews(Minecraft mc) {
+        step(160, () -> {});
+        shot(mc, "320_nanny_news");
+        step(20, mc::stop);
+    }
+
     private static void plan(Minecraft mc) {
+        if ("32".equals(System.getenv("DEMO_PART"))) {
+            planNews(mc);
+            return;
+        }
         if ("31".equals(System.getenv("DEMO_PART"))) {
             planTeether(mc);
             return;

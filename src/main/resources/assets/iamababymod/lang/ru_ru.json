@@ -1,4 +1,6 @@
 {
+  "news.iamababymod.update": "Мила: Ага, новая вышла! Мод %s уже на сайте, а у тебя пока %s",
+  "news.iamababymod.link": "Посмотреть",
   "entity.iamababymod.seraph": "Серафим",
   "entity.iamababymod.heaven_hand": "Длань с небес",
   "entity.iamababymod.sibling": "Братик или сестричка няни",
@@ -890,9 +892,7 @@
   "nanny.iamababymod.omnipresence_secret": "Тайная техника нянь: ВЕЗДЕСУЩНОСТЬ!",
   "dream.iamababymod.fan.go": "Давай-давай!",
   "dream.iamababymod.fan.love": "Я в тебя верю!",
-  "dream.iamababymod.fan.now": "ПРЫГ!",
   "dream.iamababymod.fan.hooray": "УРА!",
-  "dream.iamababymod.fan.oops": "Ничего!",
   "dream.iamababymod.fan.again": "Ещё разок?",
   "dream.iamababymod.fan.ten": "Чемпион!",
   "effect.iamababymod.chilly": "Зуб на зуб не попадает",

@@ -64,7 +64,8 @@ dependencies {
 }
 
 processResources {
-    def values = [mod_id: main.mod_id, mod_name: main.mod_name, mod_license: main.mod_license, mod_version: main.mod_version]
+    def values = [mod_id: main.mod_id, mod_name: main.mod_name, mod_license: main.mod_license, mod_version: main.mod_version,
+                  mod_update_url: findProperty('mod_update_url') ?: main.mod_update_url]
     // подпись и описание общие с версией 1.21.1
     def toml = file('../../src/main/templates/META-INF/neoforge.mods.toml').getText('UTF-8')
     values.about = [/(?m)^credits=.*$/, /(?m)^authors=.*$/, /(?s)description='''.*?'''/].collect { (toml =~ it)[0] }.join('\n')

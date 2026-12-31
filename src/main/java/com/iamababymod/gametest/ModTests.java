@@ -2773,17 +2773,50 @@ public class ModTests {
         var game = sheep(new java.util.ArrayList<>());
         int stars = 0;
         for (int i = 0; i < 12000; i++) {
-            float apex = game.speed * 11; // вершина прыжка точно над заборчиком
-            if (game.y == 0 && game.things.stream().anyMatch(t -> !t.star && !t.done && t.x > 46 && t.x - 46 <= apex)) {
+            float apex = game.speed * 11; // вершина прыжка точно над серединой группы
+            if (game.y == 0 && game.things.stream().anyMatch(t -> !t.star && !t.done && t.index == 0 && t.x > 46 && t.x - 46 + (t.size - 1) * com.iamababymod.diaper.SheepGame.STEP / 2 <= apex)) {
                 game.press();
             }
             stars += (int) game.things.stream().filter(t -> t.star && !t.done && t.x < 30).count();
             game.tick();
             h.assertTrue(game.speed <= com.iamababymod.diaper.SheepGame.TOP, "быстрее предела: " + game.speed);
-            h.assertTrue(game.score < 17 || game.speed > com.iamababymod.diaper.SheepGame.TOP - 0.01F, "к семнадцатому заборчику уже предел: " + game.speed);
+            h.assertTrue(game.score < 51 || game.speed > com.iamababymod.diaper.SheepGame.TOP - 0.01F, "к семнадцатой группе уже предел: " + game.speed);
         }
         h.assertTrue(stars == 0 && game.lives == 3 && game.speed == com.iamababymod.diaper.SheepGame.TOP && game.stars > 100, "упущено " + stars + ", сердечек " + game.lives + ", поймано " + game.stars);
         h.succeed();
+    }
+
+    /** Попадаются и по два, и по три подряд; задетая группа отнимает одно сердечко, а не по одному за заборчик. */
+    @GameTest(template = FLOOR)
+    public static void sheepMeetsGroups(GameTestHelper h) {
+        var game = sheep(new java.util.ArrayList<>());
+        var sizes = new java.util.TreeSet<Integer>();
+        for (int i = 0; i < 12000; i++) {
+            if (game.jumpTime()) {
+                game.press();
+            }
+            game.tick();
+            game.things.stream().filter(t -> !t.star).forEach(t -> sizes.add(t.size));
+            h.assertTrue(game.score >= 5 || sizes.stream().allMatch(s -> s == 1), "сначала по одному: " + sizes);
+        }
+        h.assertTrue(sizes.equals(java.util.Set.of(1, 2, 3)) && game.lives == 3, "группы " + sizes + ", сердечек " + game.lives);
+        for (int i = 0; i < 4000; i++) {
+            var next = game.things.stream().filter(t -> !t.star && !t.done).findFirst().orElse(null);
+            if (game.y == 0 && next != null && next.size == 3) {
+                int score = game.score;
+                while (game.things.stream().anyMatch(t -> t.group == next.group && !t.star && t.x > 40)) {
+                    game.tick();
+                }
+                h.assertTrue(game.lives == 2 && game.score == score, "за тройку одно сердечко: " + game.lives);
+                h.succeed();
+                return;
+            }
+            if (game.jumpTime()) {
+                game.press();
+            }
+            game.tick();
+        }
+        h.fail("тройка так и не встретилась");
     }
 
     /** Даже после самого неудачного двойного прыжка до следующего заборчика остаётся время. */
@@ -2801,7 +2834,8 @@ public class ModTests {
                 }
                 if (game.y == 0) {
                     air = 0;
-                    if (ahead <= game.speed * when) {
+                    int size = game.things.stream().filter(t -> !t.star && !t.done).findFirst().map(t -> t.size).orElse(1);
+                    if (ahead <= Math.min(game.speed * when, game.speed * 19 - (size - 1) * com.iamababymod.diaper.SheepGame.STEP)) {
                         game.press();
                         when = 4 + random.nextInt(14);
                         second = 6 + random.nextInt(15);

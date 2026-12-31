@@ -69,6 +69,7 @@ public class MyModClient {
         com.iamababymod.block.TvBlock.starter = com.iamababymod.client.TvClient::start;
         com.iamababymod.block.TvBlock.watcher = com.iamababymod.client.TvClient::watch;
         NeoForge.EVENT_BUS.addListener(com.iamababymod.client.TvClient::onTick);
+        NeoForge.EVENT_BUS.addListener(com.iamababymod.client.News::onTick);
         NeoForge.EVENT_BUS.addListener(com.iamababymod.client.Voice::onPlay);
         NeoForge.EVENT_BUS.addListener((net.neoforged.neoforge.client.event.ClientChatReceivedEvent.System e) -> {
             if (com.iamababymod.entity.OtherMods.speech(e.getMessage()) && net.minecraft.client.Minecraft.getInstance().getConnection() != null) {

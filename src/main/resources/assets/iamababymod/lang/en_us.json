@@ -1,4 +1,6 @@
 {
+  "news.iamababymod.update": "Mila: Aha, a new one is out! Mod %s is on the website, and yours is still %s",
+  "news.iamababymod.link": "Take a look",
   "entity.iamababymod.seraph": "Seraph",
   "entity.iamababymod.heaven_hand": "Hand from Heaven",
   "entity.iamababymod.sibling": "Nanny's Sibling",
@@ -890,9 +892,7 @@
   "nanny.iamababymod.omnipresence_secret": "Secret nanny technique: OMNIPRESENCE!",
   "dream.iamababymod.fan.go": "Go, go!",
   "dream.iamababymod.fan.love": "I believe in you!",
-  "dream.iamababymod.fan.now": "JUMP!",
   "dream.iamababymod.fan.hooray": "HOORAY!",
-  "dream.iamababymod.fan.oops": "It's OK!",
   "dream.iamababymod.fan.again": "One more?",
   "dream.iamababymod.fan.ten": "Champion!",
   "effect.iamababymod.chilly": "Chattering Teeth",
