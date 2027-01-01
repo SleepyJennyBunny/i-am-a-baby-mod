@@ -170,6 +170,9 @@ public class NannyEntity extends PathfinderMob {
         @Nullable
         NannyDialog.Book book;
         int page;
+        /** Подаренный рисунок, про который няня спросила, показать ли его другим деткам. */
+        @Nullable
+        com.iamababymod.diaper.Drawing shown;
 
         Talk(ServerPlayer player) {
             this.player = player;
@@ -1415,7 +1418,12 @@ public class NannyEntity extends PathfinderMob {
         }
         if (player.isSecondaryUseActive() && !isAngryAt(player)) { // Shift + ПКМ — сразу в лавку
             shop.open(player);
-        } else if (!receive(player, stack) && mayClick(player)) {
+        } else if (receive(player, stack)) {
+            Talk talk = talks.get(player.getUUID());
+            if (talk != null && talk.shown != null) {
+                show(player, false);
+            }
+        } else if (mayClick(player)) {
             startTalk(player, true);
         }
         return InteractionResult.CONSUME;
@@ -1449,8 +1457,17 @@ public class NannyEntity extends PathfinderMob {
         if (drawing != null) {
             stack.consume(1, player);
             particles(ParticleTypes.HEART, 7);
+            boolean ask = mayShare(player, drawing);
+            if (ask && !talks.containsKey(player.getUUID())) {
+                openTalk(player);
+            }
             play.receive(player, drawing);
             chatTrust(player, 3);
+            if (ask) {
+                Talk talk = talks.get(player.getUUID());
+                talk.shown = drawing;
+                play(player, talk, NannyDialog.NODES.get("n_share"));
+            }
             return true;
         }
         int treat = treatValue(stack);
@@ -1471,6 +1488,12 @@ public class NannyEntity extends PathfinderMob {
             return true;
         }
         return false;
+    }
+
+    /** Спрашивать ли, показать ли рисунок на сайте: только самого художника и в спокойную минутку. Отказался, значит, сегодня больше не спрашиваем. */
+    private boolean mayShare(ServerPlayer player, com.iamababymod.diaper.Drawing drawing) {
+        return com.iamababymod.Config.SHARE_DRAWINGS.get() && !isKeter() && drawing.author().equals(player.getGameProfile().getName())
+                && memory(player).opened.getOrDefault("n_share", -1L) != day() && !isBusy(player);
     }
 
     private void follow(Player player) {
@@ -1933,6 +1956,16 @@ public class NannyEntity extends PathfinderMob {
                 if (com.iamababymod.diaper.Notebook.restore(player, 0) && !com.iamababymod.diaper.Notebook.hasDiary(player)) {
                     DiaperLogic.give(player, new ItemStack(MyMod.DIARY.get()));
                 }
+            }
+            case "share" -> { // дальше решает экран у игрока, см. Share
+                talk.closing = true;
+                if (talk.shown != null) {
+                    PacketDistributor.sendToPlayer(player, new com.iamababymod.diaper.Share.Ask(talk.shown));
+                }
+            }
+            case "share_no" -> {
+                talk.closing = true;
+                memory(player).opened.put("n_share", day());
             }
             case "blush" -> PacketDistributor.sendToPlayer(player, new BlushPayload(true));
             case "blush_off" -> PacketDistributor.sendToPlayer(player, new BlushPayload(false));

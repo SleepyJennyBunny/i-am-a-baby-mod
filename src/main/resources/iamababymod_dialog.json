@@ -5012,6 +5012,44 @@
    ],
    "answers": []
   },
+  "n_share": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "happy"
+   ],
+   "answers": [
+    {
+     "to": "n_share_yes"
+    },
+    {
+     "to": "n_share_no"
+    }
+   ]
+  },
+  "n_share_yes": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "share"
+   ],
+   "answers": []
+  },
+  "n_share_no": {
+   "lines": [
+    "N"
+   ],
+   "if": [],
+   "do": [
+    "share_no",
+    "giggle"
+   ],
+   "answers": []
+  },
   "n_birthday": {
    "lines": [
     "N"

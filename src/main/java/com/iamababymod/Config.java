@@ -48,6 +48,9 @@ public final class Config {
     /** Сдвиг характера сразу для всех нянь; у каждой есть и свои ползунки в разговоре. */
     public static final ModConfigSpec.IntValue[] NANNY_TRAITS = {
             trait("nannyPlayful", "playfulness", "весёлость"), trait("nannyTalkative", "talkativeness", "разговорчивость"), trait("nannyCaring", "caring", "заботливость"), trait("nannyBold", "boldness", "пафос")};
+    public static final ModConfigSpec.BooleanValue SHARE_DRAWINGS = BUILDER
+            .comment("A nanny who gets your drawing asks whether to show it to other kids on the mod's website. Nothing is sent until the player presses Send", "Спрашивает ли няня, показать ли подаренный рисунок другим деткам на сайте мода. Пока игрок не нажал «Отправить», ничего не уходит")
+            .define("shareDrawings", true);
     public static final ModConfigSpec.BooleanValue DROWSY_EYES = BUILDER
             .comment("Eyes close while the player is drowsy", "Закрываются ли глаза во время сонливости")
             .define("drowsyEyes", true);

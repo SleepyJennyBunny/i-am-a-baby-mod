@@ -41,6 +41,7 @@ The nannies have a website, and you can play right there:
 - Diapers, pacifiers, bottles, rattles, bodysuits, tutus, overalls and swaddles, many of them in ten animal designs.
 - Six strollers, six rockers, four cribs, a playpen, a jumper and a high chair.
 - A dollhouse with five rooms, crayons to draw with, and a fridge to hang the drawings on.
+- Give a nanny your drawing and she will offer to show it to other kids on the mod's website. It is sent only if you press "Send"; the drawing, an optional nickname and letter, your game language and IP address go to imababyofficial.space. You can turn the offer off in the mod settings.
 - A TV with five open cartoons. You can add your own videos too.
 
 ## Go outside!
@@ -101,6 +102,8 @@ The mod itself: © 2026 Sleepy Jenny, MIT License. The cartoons, the elevenlabs.
 **🍼 Мы тут: [imababyofficial.space](https://imababyofficial.space)** Заходи к няням в гости!
 
 А ещё на сайте можно поиграть: помоги овечке перепрыгнуть заборчики, порисуй с наклейками в [рисовалке](https://imababyofficial.space/#draw) и отправь [письмо няне](https://imababyofficial.space/#write), прямо на нём тоже можно рисовать.
+
+Подари няне рисунок, и она предложит показать его другим деткам на сайте мода. Он уходит, только если нажать «Отправить»: рисунок, ник и письмецо по желанию, язык игры и IP-адрес попадут на imababyofficial.space. Предложение выключается в настройках мода.
 
 Теперь ты маленький. В деревне живёт няня, и она тебя уже заметила. За тебя, да и за себя, она постоять умеет.
 

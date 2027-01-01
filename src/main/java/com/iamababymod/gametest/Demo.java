@@ -2991,7 +2991,32 @@ public class Demo {
         step(20, mc::stop);
     }
 
+    /** Тридцать четвёртая часть, DEMO_PART=34: няня зовёт показать рисунок, экран отправки, ответ сайта (адрес пробного сервера в JAVA_TOOL_OPTIONS: -Diamababymod.site=http://127.0.0.1:8138). */
+    private static void planShare(Minecraft mc) {
+        cmd(mc, "time set 6000", "gamerule doDaylightCycle false", "gamerule doMobSpawning false", "gamemode survival", "clear @s", "kill @e[type=!player]", "tp @s 0.5 -60 0.5 0 10", "summon iamababymod:nanny 0.5 -60 2.5 {Style:\"classic\"}");
+        step(20, () -> {});
+        server(mc, (n, p) -> {
+            p.setItemInHand(net.minecraft.world.InteractionHand.MAIN_HAND, new com.iamababymod.diaper.Drawing(com.iamababymod.diaper.Drawing.HOUSE.replace('e', 'u').replace('i', 'I'), p.getGameProfile().getName()).stack());
+            n.interact(p, net.minecraft.world.InteractionHand.MAIN_HAND);
+        });
+        step(160, () -> {});
+        shot(mc, "340_ask");
+        server(mc, (n, p) -> n.onButton(p, "answer", 1));
+        step(25, () -> {});
+        shot(mc, "341_share");
+        step(1, () -> ((com.iamababymod.client.ShareScreen) mc.screen).writeForTest("Стёпа", "Привет, няня! Это наш дом, а внутри живёт кот.\nОн спит, поэтому его не видно."));
+        shot(mc, "341_written");
+        step(1, () -> ((com.iamababymod.client.ShareScreen) mc.screen).sendForTest());
+        step(100, () -> System.out.println("DEMO share " + ((com.iamababymod.client.ShareScreen) mc.screen).stateForTest()));
+        shot(mc, "342_sent");
+        step(10, mc::stop);
+    }
+
     private static void plan(Minecraft mc) {
+        if ("34".equals(System.getenv("DEMO_PART"))) {
+            planShare(mc);
+            return;
+        }
         if ("33".equals(System.getenv("DEMO_PART"))) {
             planTools(mc);
             return;

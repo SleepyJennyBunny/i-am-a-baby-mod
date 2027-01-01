@@ -533,7 +533,7 @@ public class MyMod {
     }
 
     private static void registerPayloads(RegisterPayloadHandlersEvent event) {
-        PayloadRegistrar registrar = event.registrar("26");
+        PayloadRegistrar registrar = event.registrar("27");
         registrar.playToClient(DiaperSyncPayload.TYPE, DiaperSyncPayload.STREAM_CODEC, DiaperSyncPayload::handle);
         registrar.playToClient(SleepStatePayload.TYPE, SleepStatePayload.STREAM_CODEC, SleepStatePayload::handle);
         registrar.playToClient(NannyDialogPayload.TYPE, NannyDialogPayload.STREAM_CODEC, NannyDialogPayload::handle);
@@ -561,6 +561,7 @@ public class MyMod {
         registrar.playToServer(com.iamababymod.diaper.Notebook.Strokes.TYPE, com.iamababymod.diaper.Notebook.Strokes.STREAM_CODEC, com.iamababymod.diaper.Notebook.Strokes::handle);
         registrar.playToServer(com.iamababymod.diaper.Notebook.Stick.TYPE, com.iamababymod.diaper.Notebook.Stick.STREAM_CODEC, com.iamababymod.diaper.Notebook.Stick::handle);
         registrar.playToServer(com.iamababymod.diaper.Drawing.Done.TYPE, com.iamababymod.diaper.Drawing.Done.STREAM_CODEC, com.iamababymod.diaper.Drawing.Done::handle);
+        registrar.playToClient(com.iamababymod.diaper.Share.Ask.TYPE, com.iamababymod.diaper.Share.Ask.STREAM_CODEC, com.iamababymod.diaper.Share.Ask::handle);
         registrar.playToServer(com.iamababymod.entity.OtherMods.BossSaid.TYPE, com.iamababymod.entity.OtherMods.BossSaid.STREAM_CODEC, com.iamababymod.entity.OtherMods.BossSaid::handle);
         registrar.playToServer(RemovePacifierPayload.TYPE, RemovePacifierPayload.STREAM_CODEC, RemovePacifierPayload::handle);
     }

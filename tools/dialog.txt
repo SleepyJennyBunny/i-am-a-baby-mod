@@ -1381,6 +1381,18 @@
 > Рисуй! На дверце шесть мест. Когда кончатся, самый старый рисунок переедет внутрь, к йогуртам | Do! There's room for six on the door. When it's full, the oldest one moves inside, next to the yogurt
 ! giggle
 
+== n_share
+> Ну-ка, что у нас там… Какая красота, малыш! А хочешь, я покажу другим деткам, раз ты у нас такой художник? На нашем сайте, где холодильник для рисунков | Let's see what we have here… How beautiful, little one! Shall I show it to the other kids, since you're such an artist? On our website, where the fridge for drawings is
+! happy
+- Да, покажи! | Yes, show them! -> n_share_yes
+- Нет, пусть висит только у нас | No, let's keep it just for us -> n_share_no
+== n_share_yes
+> Тогда кладём в конвертик! Прочитай, что на нём написано, и решай | Then into the envelope it goes! Read what it says and decide
+! share
+== n_share_no
+> Хорошо! Самые любимые рисунки и должны жить дома | All right! The dearest drawings belong at home
+! share_no,giggle
+
 == n_birthday ; if +birthday,-n_birthday,-keter ; prio 7
 ? Откуда ты узнала про мой день рождения? | How did you know it was my birthday?
 > Мы его высчитали. Старшенькая сказала «примерно тогда», а «примерно» у неё точнее, чем у часов | We worked it out. Our eldest said "roughly then", and her "roughly" beats any clock

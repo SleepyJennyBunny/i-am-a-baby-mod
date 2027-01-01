@@ -80,6 +80,7 @@ public class MyModClient {
         com.iamababymod.diaper.DreamToy.Sync.found = toy -> Minecraft.getInstance().getToasts().addToast(new com.iamababymod.client.ToyArt.Found(toy));
         com.iamababymod.item.CrayonsItem.opener = diaper -> Minecraft.getInstance().setScreen(new com.iamababymod.client.DrawScreen(null, diaper));
         com.iamababymod.item.DrawingItem.viewer = drawing -> Minecraft.getInstance().setScreen(new com.iamababymod.client.DrawScreen(drawing));
+        com.iamababymod.diaper.Share.Ask.opener = com.iamababymod.client.ShareScreen::open;
         modBus.addListener((net.neoforged.neoforge.client.event.RegisterClientTooltipComponentFactoriesEvent e) ->
                 e.register(com.iamababymod.item.DrawingItem.Picture.class, com.iamababymod.client.DrawingArt.Tooltip::new));
         // Прорезыватель держат у ротика, как рожок

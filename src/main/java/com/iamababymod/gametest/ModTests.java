@@ -1904,6 +1904,30 @@ public class ModTests {
         h.succeed();
     }
 
+    /** Няня спрашивает только художника; «нет» закрывает вопрос до завтра; строчка для сайта та же, что у site/js/art.js. */
+    @GameTest(template = FLOOR, batch = "drawing")
+    public static void drawingShare(GameTestHelper h) {
+        ServerPlayer p = player(h);
+        NannyEntity nanny = h.spawn(MyMod.NANNY.get(), new BlockPos(2, 2, 2));
+        befriend(nanny, p);
+        java.util.function.Function<String, java.util.List<com.iamababymod.entity.NannyDialogPayload.Option>> give = author -> {
+            nanny.closeTalks();
+            p.setItemInHand(InteractionHand.MAIN_HAND, sun(author).stack());
+            nanny.interact(p, InteractionHand.MAIN_HAND);
+            return nanny.options(p);
+        };
+        h.assertTrue(give.apply("чужой").isEmpty(), "про чужой рисунок не спрашивает");
+        h.assertTrue(give.apply("tester").size() == 2, "спрашивает художника");
+        h.assertTrue(nanny.onButton(p, "answer", 1) && nanny.options(p).isEmpty(), "«да» закрывает разговор, дальше экран");
+        h.assertTrue(give.apply("tester").size() == 2 && nanny.onButton(p, "answer", 2), "спросила снова, ответ «нет»");
+        h.assertTrue(give.apply("tester").isEmpty(), "сегодня больше не спрашивает");
+        String crayons = "abcdefghijklmnop".repeat(36), mixed = "aBr1" + "a".repeat(572);
+        h.assertTrue(com.iamababymod.diaper.Share.pack(crayons).equals(java.util.Base64.getUrlEncoder().encodeToString(java.util.HexFormat.of().parseHex("0123456789abcdef".repeat(36)))), "мелки по полбайта");
+        h.assertTrue(com.iamababymod.diaper.Share.pack(mixed).equals("ARhx" + "A".repeat(572)), "остальное по знаку");
+        nanny.discard(); // иначе унесёт подарки на чужой холодильник
+        h.succeed();
+    }
+
     /** Мелки → листок → няня → дверца холодильника; седьмой рисунок уходит внутрь. */
     @GameTest(template = FLOOR, timeoutTicks = 900, batch = "drawing")
     public static void drawingOnFridge(GameTestHelper h) {
