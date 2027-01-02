@@ -3012,7 +3012,143 @@ public class Demo {
         step(10, mc::stop);
     }
 
+    /** Тридцать пятая часть, DEMO_PART=35: божественная кара, загородка без крышки, домик с дверью, лодка, поводок, побои и оба вопроса. */
+    private static void planSafety(Minecraft mc) {
+        cmd(mc, "time set 6000", "gamerule doDaylightCycle false", "gamerule doWeatherCycle false", "gamerule sendCommandFeedback false", "gamerule doTileDrops true", "gamemode survival", "tp @s 0.5 -59 -1.5 0 12", "setblock 0 -60 -2 stone");
+        cmd(mc, "summon iamababymod:nanny 7.5 -60 9.5"); // здесь её дом
+        step(20, () -> {});
+        // Клетка из прутьев с крышкой, снаружи 5 на 5; рядом чужая стенка и сундук. Ждём честную минуту
+        cmd(mc, "fill -2 -60 3 2 -58 7 iron_bars hollow", "fill -1 -60 4 1 -58 6 air", "fill -2 -57 3 2 -57 7 oak_planks", "fill -4 -60 3 -4 -57 7 bricks", "setblock 0 -60 7 chest", "item replace block 0 -60 7 container.0 with diamond 5");
+        cmd(mc, "tp @e[type=iamababymod:nanny] 0.5 -60 5.5");
+        quiet(mc);
+        shot(mc, "351_cage_clean");
+        until(mc, "a minute passed", 1500, n -> n.safety().state().startsWith("заперта 1100"));
+        step(45, () -> {});
+        for (int i = 0; i < 130; i++) {
+            String file = String.format("352_kara_nanny_%03d.png", i);
+            step(1, () -> {
+                mc.setScreen(null);
+                Screenshot.grab(mc.gameDirectory, file, mc.getMainRenderTarget(), m -> {});
+            });
+        }
+        until(mc, "punishes", 100, n -> n.level().getBlockState(new BlockPos(0, -57, 5)).isAir());
+        step(30, () -> {});
+        quiet(mc);
+        shot(mc, "353_free_nanny");
+        report(mc, "after kara", new BlockPos(0, -60, 7), new BlockPos(-4, -59, 5), new BlockPos(0, -61, 5), new BlockPos(2, -59, 5), new BlockPos(0, -60, 3), new BlockPos(-2, -57, 3));
+        // Спросить, что это было
+        step(60, () -> {}); // сначала сама подбежит поздороваться
+        quiet(mc);
+        talk(mc);
+        server(mc, (n, p) -> n.onButton(p, "skip", 0));
+        step(15, () -> {});
+        shot(mc, "354_topics_nanny");
+        press(mc, "dlg.iamababymod.kara.q");
+        step(100, () -> {});
+        shot(mc, "355_kara_answer_nanny");
+        server(mc, (n, p) -> System.out.println("DEMO kara again " + n.opensForTest(p, com.iamababymod.entity.NannyDialog.NODES.get("kara"))));
+        // Загородка без крышки
+        quiet(mc);
+        cmd(mc, "fill -5 -60 2 5 -56 8 air", "kill @e[type=item]", "fill -2 -60 3 2 -59 7 iron_bars", "fill -1 -60 4 1 -59 6 air", "tp @s 0.5 -57 -1.5 0 25", "tp @e[type=iamababymod:nanny] 0.5 -60 5.5");
+        quiet(mc);
+        shot(mc, "356_pen_clean");
+        server(mc, (n, p) -> n.safety().hurry());
+        until(mc, "leaves pen", 150, n -> n.getZ() > 8);
+        step(1, () -> mc.setScreen(null));
+        shot(mc, "357_pen_left_nanny");
+        report(mc, "pen", new BlockPos(0, -60, 3), new BlockPos(2, -59, 5), new BlockPos(-2, -60, 5));
+        // Крошечный домик с деревянной дверью
+        quiet(mc);
+        cmd(mc, "fill -2 -60 3 2 -56 7 air", "fill -2 -60 3 2 -57 7 oak_planks hollow", "fill -2 -61 3 2 -61 7 grass_block", "fill -1 -60 4 1 -58 6 air", "setblock 0 -60 3 oak_door[facing=south,half=lower]", "setblock 0 -59 3 oak_door[facing=south,half=upper]",
+                "setblock -1 -59 3 glass", "setblock 1 -59 3 glass", "tp @e[type=iamababymod:nanny] 0.5 -60 5.5");
+        server(mc, (n, p) -> n.safety().hurry());
+        step(60, () -> {});
+        quiet(mc);
+        step(60, () -> {});
+        quiet(mc);
+        shot(mc, "358_house_clean");
+        report(mc, "house", new BlockPos(0, -60, 3), new BlockPos(0, -57, 5), new BlockPos(2, -59, 5), new BlockPos(-1, -59, 3));
+        // Лодка, вагонетка и поводок
+        cmd(mc, "fill -2 -60 3 2 -56 7 air", "kill @e[type=item]", "tp @s 0.5 -60 0.5 0 15", "tp @e[type=iamababymod:nanny] 0.5 -60 3.5");
+        quiet(mc);
+        server(mc, (n, p) -> {
+            var boat = net.minecraft.world.entity.EntityType.BOAT.create(p.serverLevel());
+            boat.moveTo(n.getX(), n.getY(), n.getZ(), 90, 0);
+            p.serverLevel().addFreshEntity(boat);
+            System.out.println("DEMO forced into boat " + n.startRiding(boat, true));
+        });
+        step(30, () -> {});
+        shot(mc, "359_boat_nanny");
+        server(mc, (n, p) -> System.out.println("DEMO riding " + n.isPassenger()));
+        cmd(mc, "kill @e[type=boat]", "item replace entity @s weapon.mainhand with lead");
+        step(200, () -> {});
+        quiet(mc);
+        cmd(mc, "tp @e[type=iamababymod:nanny] 0.5 -60 3.0");
+        interact(mc);
+        step(10, () -> {});
+        shot(mc, "360_lead_nanny");
+        server(mc, (n, p) -> System.out.println("DEMO leashed " + n.isLeashed() + " leads " + p.getMainHandItem().getCount()));
+        // Урон ни от кого
+        cmd(mc, "clear @s", "damage @e[type=iamababymod:nanny,limit=1] 100");
+        step(1, () -> mc.setScreen(null));
+        shot(mc, "361_hurt_nanny");
+        server(mc, (n, p) -> System.out.println("DEMO after 100 damage alive " + n.isAlive() + " " + n.getHealth() + " at " + n.position()));
+        // Команда /kill и вопрос другой няне
+        cmd(mc, "kill @e[type=iamababymod:nanny]");
+        step(30, () -> {});
+        cmd(mc, "summon iamababymod:nanny 0.5 -60 3.0");
+        step(10, () -> {});
+        server(mc, (n, p) -> {
+            for (int i = 0; i < 2; i++) {
+                p.setItemInHand(net.minecraft.world.InteractionHand.MAIN_HAND, new net.minecraft.world.item.ItemStack(net.minecraft.world.item.Items.CAKE));
+                p.interactOn(n, net.minecraft.world.InteractionHand.MAIN_HAND);
+            }
+        });
+        quiet(mc);
+        cmd(mc, "tp @e[type=iamababymod:nanny] 0.5 -60 3.0");
+        talk(mc);
+        server(mc, (n, p) -> n.onButton(p, "skip", 0)); // иногда няня начинает со своего вопроса
+        step(15, () -> {});
+        shot(mc, "362_topics_nanny");
+        press(mc, "dlg.iamababymod.unkillable.q");
+        step(120, () -> {});
+        shot(mc, "363_unkillable_answer_nanny");
+        step(20, mc::stop);
+    }
+
+    /** Закрыть разговор, чтобы окно не заслоняло кадр. */
+    private static void quiet(Minecraft mc) {
+        server(mc, (n, p) -> n.closeTalks());
+        step(3, () -> mc.setScreen(null));
+    }
+
+    private static void interact(Minecraft mc) {
+        step(12, () -> mc.level.getEntitiesOfClass(NannyEntity.class, mc.player.getBoundingBox().inflate(6)).stream().findFirst()
+                .ifPresentOrElse(n -> mc.gameMode.interact(mc.player, n, net.minecraft.world.InteractionHand.MAIN_HAND), () -> System.out.println("DEMO no nanny near")));
+    }
+
+    /** Подойти и заговорить, как обычный игрок. */
+    private static void talk(Minecraft mc) {
+        cmd(mc, "clear @s"); // с бутылочкой в руке разговор не откроется
+        server(mc, (n, p) -> {
+            var at = n.position();
+            p.teleportTo(p.serverLevel(), at.x, at.y, at.z - 2, 0, 10);
+        });
+        step(15, () -> {});
+        interact(mc);
+        step(30, () -> {});
+    }
+
+    private static void report(Minecraft mc, String name, BlockPos... spots) {
+        server(mc, (n, p) -> System.out.println("DEMO " + name + ": nanny " + n.position() + ", " + java.util.Arrays.stream(spots)
+                .map(b -> b.toShortString() + " " + p.level().getBlockState(b).getBlock().getDescriptionId()).toList()));
+    }
+
     private static void plan(Minecraft mc) {
+        if ("35".equals(System.getenv("DEMO_PART"))) {
+            planSafety(mc);
+            return;
+        }
         if ("34".equals(System.getenv("DEMO_PART"))) {
             planShare(mc);
             return;

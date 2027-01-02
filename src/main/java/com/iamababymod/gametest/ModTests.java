@@ -1193,6 +1193,162 @@ public class ModTests {
         nanny.hurt(h.getLevel().damageSources().playerAttack(p), 1);
     }
 
+    private static NannyEntity safeNanny(GameTestHelper h, BlockPos at) {
+        NannyEntity nanny = h.spawnWithNoFreeWill(MyMod.NANNY.get(), at);
+        nanny.tickCount = 1;
+        return nanny;
+    }
+
+    /** Ни в лодку, ни в вагонетку, ни на поводок; а старая лодка из сохранённого мира няню не теряет. */
+    @GameTest(template = FLOOR, batch = "safety")
+    public static void nannyRefuses(GameTestHelper h) {
+        NannyEntity nanny = safeNanny(h, new BlockPos(2, 2, 2));
+        var boat = h.spawn(net.minecraft.world.entity.EntityType.BOAT, new BlockPos(2, 2, 2));
+        var cart = h.spawn(net.minecraft.world.entity.EntityType.MINECART, new BlockPos(5, 2, 5));
+        h.assertTrue(!nanny.startRiding(boat) && !nanny.startRiding(cart, true) && !nanny.isPassenger(), "не садится даже силой");
+        ServerPlayer p = player(h);
+        give(nanny, p, Items.LEAD);
+        h.assertTrue(!nanny.isLeashed() && p.getMainHandItem().getCount() == 1, "поводок не цепляется и не тратится");
+        nanny.setLeashedTo(p, true);
+        NannyEntity old = MyMod.NANNY.get().create(h.getLevel());
+        h.assertTrue(old.startRiding(cart, true), "загрузилась вместе с вагонеткой");
+        old.moveTo(cart.position());
+        h.getLevel().addFreshEntity(old);
+        h.runAfterDelay(20, () -> {
+            h.assertTrue(!nanny.isPassenger() && !nanny.isLeashed(), "лодка не подобрала, силой надетый поводок снят");
+            h.assertTrue(old.isAlive() && !old.isPassenger(), "слезла сама");
+            nanny.discard();
+            old.discard();
+            boat.discard();
+            cart.discard();
+            h.succeed();
+        });
+    }
+
+    /** Не умирает: от большого урона, от побоев без виноватого и от пустоты уходит домой целой. */
+    @GameTest(template = FLOOR, batch = "safety2")
+    public static void nannyGoesHome(GameTestHelper h) {
+        NannyEntity nanny = safeNanny(h, new BlockPos(2, 2, 2));
+        ServerPlayer p = player(h);
+        h.runAfterDelay(5, () -> { // дом она запоминает сама
+            var home = nanny.position();
+            var away = h.absoluteVec(new net.minecraft.world.phys.Vec3(6.5, 2, 6.5));
+            nanny.moveTo(away);
+            nanny.hurt(h.getLevel().damageSources().playerAttack(p), 1000);
+            h.assertTrue(nanny.isAlive() && nanny.getHealth() == nanny.getMaxHealth() && nanny.position().distanceTo(home) < 1 && nanny.isAngryAt(p) && !nanny.isScolding(), "ушла домой и дуется");
+            nanny.moveTo(away);
+            for (int i = 0; i < 5; i++) {
+                h.assertTrue(nanny.position().distanceTo(away) < 1, "удар " + i + " ещё терпит");
+                nanny.invulnerableTime = 0;
+                nanny.hurt(h.getLevel().damageSources().magic(), 1);
+            }
+            h.assertTrue(nanny.position().distanceTo(home) < 1 && nanny.getHealth() == nanny.getMaxHealth(), "пятый лишний");
+            nanny.moveTo(away);
+            nanny.setHealth(0);
+            nanny.die(h.getLevel().damageSources().magic());
+            h.assertTrue(nanny.isAlive() && nanny.position().distanceTo(home) < 1, "и в обход hurt");
+            nanny.moveTo(away);
+            nanny.hurt(h.getLevel().damageSources().fellOutOfWorld(), 4);
+            h.assertTrue(nanny.position().distanceTo(home) < 1, "из пустоты");
+            nanny.kill();
+            h.assertTrue(!nanny.isAlive(), "команда /kill работает");
+            h.succeed();
+        });
+    }
+
+    /** Из тесной загородки без крышки тихо уходит домой (стенки в два блока: над ними испытательная площадка закрыта барьером); с дверью, с другом внутри или на просторе это не клетка. */
+    @GameTest(template = FLOOR, batch = "safety3", timeoutTicks = 500)
+    public static void nannyUncaged(GameTestHelper h) {
+        BlockPos in = new BlockPos(5, 2, 5);
+        NannyEntity nanny = safeNanny(h, new BlockPos(2, 2, 2));
+        h.runAfterDelay(5, () -> {
+            var home = nanny.position();
+            for (BlockPos pos : BlockPos.betweenClosed(in.offset(-1, 0, -1), in.offset(1, 1, 1))) {
+                if (pos.getX() != in.getX() || pos.getZ() != in.getZ()) {
+                    h.setBlock(pos, Blocks.IRON_BARS);
+                }
+            }
+            BlockPos door = in.north();
+            h.setBlock(door, Blocks.OAK_DOOR);
+            h.setBlock(door.above(), Blocks.OAK_DOOR.defaultBlockState().setValue(net.minecraft.world.level.block.DoorBlock.HALF, net.minecraft.world.level.block.state.properties.DoubleBlockHalf.UPPER));
+            var cell = h.absoluteVec(new net.minecraft.world.phys.Vec3(5.5, 2, 5.5));
+            nanny.moveTo(cell);
+            nanny.safety().hurry();
+            h.runAfterDelay(105, () -> {
+                h.assertTrue(nanny.position().distanceTo(cell) < 1, "за дверью не заперта");
+                h.setBlock(door.above(), Blocks.IRON_BARS);
+                h.setBlock(door, Blocks.IRON_BARS);
+                nanny.safety().hurry();
+                h.runAfterDelay(105, () -> {
+                    h.assertBlockPresent(Blocks.IRON_BARS, in.south());
+                    h.assertTrue(nanny.position().distanceTo(home) < 1, "вышла из клетки домой: " + nanny.position() + " дом " + home + ", " + nanny.safety().state());
+                    nanny.discard();
+                    h.succeed();
+                });
+            });
+        });
+    }
+
+    /** Клетка 5 на 5 снаружи рассыпается вся, даже если няня стояла в уголке. */
+    @GameTest(template = FLOOR, batch = "safety5", timeoutTicks = 300)
+    public static void nannyPunishesFromCorner(GameTestHelper h) {
+        NannyEntity nanny = safeNanny(h, new BlockPos(2, 2, 2));
+        for (BlockPos pos : BlockPos.betweenClosed(new BlockPos(1, 2, 1), new BlockPos(5, 5, 5))) {
+            boolean inside = pos.getX() > 1 && pos.getX() < 5 && pos.getZ() > 1 && pos.getZ() < 5 && pos.getY() < 5;
+            h.setBlock(pos, inside ? Blocks.AIR : Blocks.OAK_PLANKS);
+        }
+        nanny.safety().hurry();
+        h.runAfterDelay(110, () -> {
+            for (BlockPos pos : BlockPos.betweenClosed(new BlockPos(1, 2, 1), new BlockPos(5, 5, 5))) {
+                h.assertBlockPresent(Blocks.AIR, pos);
+            }
+            nanny.discard();
+            h.succeed();
+        });
+    }
+
+    /** Закрытую клетку разносит, а сундук, бедрок, пол и стенку подальше не трогает; спросить об этом можно один раз. */
+    @GameTest(template = FLOOR, batch = "safety4", timeoutTicks = 300)
+    public static void nannyPunishes(GameTestHelper h) {
+        BlockPos in = new BlockPos(3, 2, 3);
+        NannyEntity nanny = safeNanny(h, in);
+        ServerPlayer p = player(h);
+        p.setPos(h.absoluteVec(new net.minecraft.world.phys.Vec3(7.5, 2, 7.5)));
+        for (BlockPos pos : BlockPos.betweenClosed(in.offset(-1, 0, -1), in.offset(1, 2, 1))) {
+            if (pos.getX() != in.getX() || pos.getZ() != in.getZ() || pos.getY() == in.getY() + 2) {
+                h.setBlock(pos, Blocks.STONE);
+            }
+        }
+        h.setBlock(in.north(), Blocks.CHEST);
+        h.setBlock(in.west(), Blocks.BEDROCK);
+        h.setBlock(in.east(2), Blocks.OAK_PLANKS);
+        h.setBlock(in.south(), Blocks.AIR); // щель у ног не выход
+        var floor = h.getBlockState(in.below());
+        nanny.safety().hurry();
+        h.runAfterDelay(110, () -> {
+            h.assertBlockPresent(Blocks.AIR, in.east());
+            h.assertBlockPresent(Blocks.AIR, in.above(2));
+            h.assertBlockPresent(Blocks.CHEST, in.north());
+            h.assertBlockPresent(Blocks.BEDROCK, in.west());
+            h.assertBlockPresent(Blocks.OAK_PLANKS, in.east(2));
+            h.assertTrue(h.getBlockState(in.below()).equals(floor), "пол цел");
+            var ask = com.iamababymod.entity.NannyDialog.NODES.get("kara");
+            h.assertTrue(nanny.opensForTest(p, ask), "можно спросить");
+            nanny.playForTest(p, "kara");
+            h.assertTrue(!nanny.opensForTest(p, ask), "но один раз");
+            NannyEntity other = safeNanny(h, new BlockPos(6, 2, 6));
+            var killed = com.iamababymod.entity.NannyDialog.NODES.get("unkillable");
+            h.assertTrue(!other.opensForTest(p, killed), "ещё никого не убивали");
+            com.iamababymod.entity.Story.set(p, "nanny_killed");
+            h.assertTrue(!other.opensForTest(p, killed), "незнакомая не расскажет");
+            for (int i = 0; i < 2; i++) give(other, p, Items.CAKE);
+            h.assertTrue(other.opensForTest(p, killed), "с двух сердечек расскажет");
+            nanny.discard();
+            other.discard();
+            h.succeed();
+        });
+    }
+
     /** Тётя Кетер: три ответа, и каждый кончается обычным разговором. */
     @GameTest(template = FLOOR, batch = "tease")
     public static void auntieKeter(GameTestHelper h) {

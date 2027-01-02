@@ -277,6 +277,7 @@ PATCHES = {
         ('(CompoundTag tag, HolderLookup.Provider provider)', '(CompoundTag tag)'),
         ('new SavedData.Factory<>(Built::new, Built::load)', 'Built::load, Built::new'),
     ],
+    'NannySafety.java': [('net.neoforged.neoforge.event.EventHooks', 'net.minecraftforge.event.ForgeEventFactory'), ('EventHooks.onEntity', 'ForgeEventFactory.onEntity')],
     'NannyShop.java': [('offer.getItemCostA().itemStack()', 'offer.getBaseCostA()')],
     'OtherMods.java': [
         ('nanny.damageSources().source(BLADE, nanny)',
@@ -287,7 +288,8 @@ PATCHES = {
         ('.add(Attributes.STEP_HEIGHT, 1)', ''),
         ('        ((GroundPathNavigation) getNavigation()).setCanOpenDoors(true);\n    }\n', '        ((GroundPathNavigation) getNavigation()).setCanOpenDoors(true);\n        setMaxUpStep(1);\n    }\n' + EYES % 0.85),
     ],
-    'NannyEntity.java': [('    private void chooseName() {', EYES.lstrip('\n') % 1.62 + '\n    private void chooseName() {')],
+    'NannyEntity.java': [('    private void chooseName() {', EYES.lstrip('\n') % 1.62 + '\n    private void chooseName() {'),
+        ('public boolean canBeLeashed() {', 'public boolean canBeLeashed(Player player) {')],
     'BabyBottleItem.java': [('getUseDuration(ItemStack stack, LivingEntity entity)', 'getUseDuration(ItemStack stack)')],
     'SemolinaItem.java': [
         ('ItemStack left = super.finishUsingItem(stack, level, entity);', '''ItemStack left = super.finishUsingItem(stack, level, entity);

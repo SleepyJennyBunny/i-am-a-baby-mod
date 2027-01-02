@@ -2235,3 +2235,16 @@
 == diary_backed
 > Держи! Я его каждый вечер листала. На страничке с каракулями смеялась в голос | Here! I've been leafing through it every evening. The scribbly page made me laugh out loud
 ! diary_back,happy
+
+# ===================== Няню не обидишь =====================
+== kara ; if kara,-kara_asked ; prio 12
+? Это что вообще сейчас было? Как ты сломала блоки вокруг себя? | What on earth was that just now? How did you break the blocks around you?
+> Эээ… Научилась у одного парня… | Uhh… I learned it from a guy…
+> А ещё мне говорят, что у меня папины глазки *подмигивает* | Also, people tell me I have my dad's eyes *winks*
+! +kara_asked,smirk
+
+== unkillable ; if +nanny_killed,pal ; prio 11
+? Я же одну из вас убил! Как вы живёте?! | But I killed one of you! How are you still alive?!
+> Ну ты серьёзно думал, что можно навредить няне? Ну камон, ты же знаешь, кто мы, раз уже решил такое на нас применить | Did you seriously think you could hurt a nanny? Come on, you know who we are if you decided to use something like that on us
+> Это игровая условность. Но мы не обижаемся, ты просто любопытный | It's just how the game works. But we're not offended, you're just curious
+! giggle

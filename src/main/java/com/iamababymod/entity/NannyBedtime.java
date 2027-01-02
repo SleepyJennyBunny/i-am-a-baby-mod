@@ -148,6 +148,13 @@ class NannyBedtime {
                 });
     }
 
+    /** Няня ушла домой посреди дела, прощаться некогда. */
+    void drop() {
+        if (leading()) {
+            finish(false);
+        }
+    }
+
     private void finish(boolean slept) {
         if (slept) {
             if (step == Step.LEAD) {

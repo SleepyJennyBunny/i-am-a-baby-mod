@@ -486,6 +486,11 @@ public final class Phrases {
         COUNTS.put("nanny_corner_end", 2);
         COUNTS.put("nanny_hush", 5);
         COUNTS.put("nanny_hush_pacifier", 2);
+        COUNTS.put("nanny_no_ride", 3);
+        COUNTS.put("nanny_no_leash", 2);
+        COUNTS.put("nanny_escape", 2);
+        COUNTS.put("nanny_kara", 2);
+        COUNTS.put("nanny_uncaged", 2);
     }
 
     private Phrases() {}

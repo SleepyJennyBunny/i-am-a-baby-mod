@@ -109,6 +109,14 @@ public class NannyStroll {
         nanny.sayRandom(who, "nanny_stroll_come");
     }
 
+    /** Няня ушла домой посреди дела, прощаться некогда. */
+    void drop() {
+        if (active()) {
+            rider = null;
+            finish();
+        }
+    }
+
     private void finish() {
         if (rider != null && !rider.isRemoved() && pushing() && rider.level() == nanny.level() && !nanny.isAngryAt(rider)) {
             nanny.sayRandom(rider, "nanny_stroll_bye");

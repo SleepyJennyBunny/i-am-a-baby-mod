@@ -126,6 +126,7 @@ public class NannyEntity extends PathfinderMob {
     private final NannyScold scold = new NannyScold(this);
     private final NannyStroll stroll = new NannyStroll(this);
     private final NannyCarry carry = new NannyCarry(this);
+    private final NannySafety safety = new NannySafety(this);
     /** Сестра, которая стоит рядом с Кетер, пока та дразнится. */
     @Nullable
     private NannyEntity teaser;
@@ -498,7 +499,7 @@ public class NannyEntity extends PathfinderMob {
         return null;
     }
 
-    private boolean stands(BlockPos pos) {
+    boolean stands(BlockPos pos) {
         return level().getBlockState(pos.below()).isFaceSturdy(level(), pos.below(), net.minecraft.core.Direction.UP) && level().getFluidState(pos).isEmpty()
                 && level().noCollision(this, getType().getDimensions().makeBoundingBox(pos.getBottomCenter()));
     }
@@ -1350,6 +1351,7 @@ public class NannyEntity extends PathfinderMob {
         }
         tag.putString("Style", getStyle().id());
         tag.putBoolean("Visitor", visitor);
+        tag.putBoolean("Punished", punished);
         play.save(tag);
         tag.putIntArray("Traits", traits);
         ListTag list = new ListTag();
@@ -1376,6 +1378,7 @@ public class NannyEntity extends PathfinderMob {
         }
         play.load(tag);
         visitor = tag.getBoolean("Visitor");
+        punished = tag.getBoolean("Punished");
         int[] saved = tag.getIntArray("Traits");
         if (saved.length == traits.length) {
             traits = saved;
@@ -1393,6 +1396,12 @@ public class NannyEntity extends PathfinderMob {
     @Override
     protected InteractionResult mobInteract(Player who, InteractionHand hand) {
         ItemStack stack = com.iamababymod.diaper.SwaddleLogic.wrapped(who) ? ItemStack.EMPTY : who.getItemInHand(hand); // в пелёнке в ручках ничего нет
+        if (stack.is(Items.LEAD)) {
+            if (!level().isClientSide) {
+                safety.refuse("nanny_no_leash");
+            }
+            return InteractionResult.sidedSuccess(level().isClientSide);
+        }
         if (hand != InteractionHand.MAIN_HAND || !(stack.isEmpty() || isGift(stack) || stack.is(MyMod.EMPTY_BABY_BOTTLE) || stack.is(MyMod.RATTLE))) {
             return super.mobInteract(who, hand);
         }
@@ -1506,7 +1515,14 @@ public class NannyEntity extends PathfinderMob {
         if ((guard.active() || scold.active() || onStage) && !source.is(net.minecraft.tags.DamageTypeTags.BYPASSES_INVULNERABILITY)) {
             return false;
         }
+        if (!level().isClientSide && safety.spare(source, amount)) {
+            return false;
+        }
+        int leaves = safety.leaves();
         boolean hurt = super.hurt(source, amount);
+        if (hurt && !level().isClientSide && (safety.leaves() != leaves || safety.enough(source))) {
+            return true;
+        }
         if (hurt && source.getEntity() instanceof ServerPlayer player) {
             NannyMemory m = memory(player);
             boolean friend = m.level().atLeast(NannyMemory.Level.PAL);
@@ -1534,6 +1550,107 @@ public class NannyEntity extends PathfinderMob {
             scold.begin(player, friend);
         }
         return hurt;
+    }
+
+    // Никаких клеток, лодок и поводков (NannySafety)
+
+    public NannySafety safety() {
+        return safety;
+    }
+
+    @Override
+    public void tick() {
+        super.tick();
+        if (!level().isClientSide && isAlive()) {
+            safety.tick();
+        }
+    }
+
+    /** Ходит только ножками. Из сохранённого мира вместе с лодкой загрузиться надо, иначе няня пропадёт; слезет она сразу. */
+    @Override
+    public boolean startRiding(Entity vehicle, boolean force) {
+        if (level().isClientSide || tickCount == 0) {
+            return super.startRiding(vehicle, force);
+        }
+        safety.refuse("nanny_no_ride");
+        return false;
+    }
+
+    @Override
+    public boolean canBeLeashed() {
+        return false;
+    }
+
+    /** Чужой мод мог поднять урон уже после проверки в hurt. Команда /kill по-прежнему работает. */
+    @Override
+    public void die(DamageSource source) {
+        if (!level().isClientSide && !isRemoved() && !source.is(net.minecraft.world.damagesource.DamageTypes.GENERIC_KILL) && mayLeave()) {
+            safety.leave(source);
+            return;
+        }
+        if (source.is(net.minecraft.world.damagesource.DamageTypes.GENERIC_KILL) && level() instanceof ServerLevel server) {
+            List<ServerPlayer> near = server.getPlayers(p -> p.distanceToSqr(this) < 64 * 64);
+            (near.isEmpty() ? server.players() : near).forEach(p -> Story.set(p, "nanny_killed")); // кто набрал команду, игра не говорит
+        }
+        super.die(source);
+    }
+
+    /** Один раз разнесла клетку: об этом можно спросить. */
+    private boolean punished;
+
+    void punished() {
+        punished = true;
+        act(Action.POSE, 60);
+        feel(Mood.FIERCE, 60);
+    }
+
+    /** Посреди боя и сцены не уходит: там ей и так ничего не сделать. */
+    boolean mayLeave() {
+        return !guard.active() && !scold.active() && !onStage;
+    }
+
+    /** На празднике или уже прощается: остаётся на месте, но целой. */
+    boolean mustStay() {
+        return party != null || guest || leaving > 0;
+    }
+
+    boolean isFriendly(Player player) {
+        NannyMemory m = memories.get(player.getUUID());
+        return m != null && !isAngry(m) && m.level().atLeast(NannyMemory.Level.PAL);
+    }
+
+    /** Куда уходить: домой, а если дома ещё нет, то тут же рядом. */
+    BlockPos refugeCenter() {
+        return home == null ? blockPosition() : home;
+    }
+
+    /** Бросает все дела и никого больше не провожает. */
+    void dropEverything() {
+        shop.close();
+        for (Talk talk : List.copyOf(talks.values())) {
+            endTalk(talk.player);
+        }
+        talkTicks = 0;
+        reply = null;
+        friendId = null;
+        escort = null;
+        hide.stop(false);
+        play.stop();
+        pillow.stop(false);
+        carry.stop();
+        stroll.drop();
+        tights.beforeFight();
+        bedtime.drop();
+        bedside.stop();
+        getNavigation().stop();
+        act(Action.NONE, 0);
+    }
+
+    /** Дуется до завтра. */
+    void sulk(ServerPlayer player) {
+        addTrust(player, -5);
+        memory(player).angryDay = day();
+        feel(Mood.OFFENDED, 200);
     }
 
     // Разговор
@@ -1766,6 +1883,7 @@ public class NannyEntity extends PathfinderMob {
             case "bracelet" -> Errands.carries(player);
             case "given" -> Errands.has(player, getStyle());
             case "visitor" -> visitor;
+            case "kara" -> punished;
             case "sock" -> carries(player, MyMod.SOCK.get());
             case "katana", "scythe", "spear", "twins" -> getStyle().weapon == NannyStyle.Weapon.valueOf(condition.toUpperCase(java.util.Locale.ROOT));
             case "evening" -> isEvening();

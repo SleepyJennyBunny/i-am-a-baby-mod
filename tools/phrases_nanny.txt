@@ -133,3 +133,19 @@
 # nanny_hush_pacifier
 Умничка, соска уже на месте. Теперь на цыпочках мимо. Разбудим братика, и на ужин у нас будут мухи | Good job, the pacifier's in already. Now tiptoe past. If we wake my brother, it'll be flies for supper
 Чш-ш-ш, зай. Чмокай потише. Ещё тише. Братик спит чутко, а квакать я не умею | Shhh, sweetie. Suck it quietly. Quieter. My brother is a light sleeper, and I don't know how to croak
+# nanny_no_ride
+Ой, нет, малыш, я лучше ножками! | Oh no, little one, I'd rather walk!
+Я? Туда? Нет-нет, я пешочком | Me? In there? No, no, I'll go on foot
+Катают у нас малышей, а няни ходят сами | We give rides to little ones. Nannies walk
+# nanny_no_leash
+Это для лошадок! А меня можно просто за ручку | That's for horses! Me, you can just take by the hand
+Поводок? Хи-хи, я и так не потеряюсь | A lead? Hee hee, I won't get lost anyway
+# nanny_escape
+Так не играют. Я домой! | That's not how we play. I'm going home!
+Всё, хватит! Приходи, когда научишься хорошо себя вести | That's enough! Come back when you've learned to behave
+# nanny_kara
+Божественная кара! | Almighty Push!
+Шинра тэнсей! | Shinra Tensei!
+# nanny_uncaged
+Тесно тут у вас. Пойду-ка я домой! | It's a bit cramped in here. I think I'll go home!
+Посидела, и хватит. Меня дома чайник ждёт! | I've sat here long enough. My kettle is waiting at home!

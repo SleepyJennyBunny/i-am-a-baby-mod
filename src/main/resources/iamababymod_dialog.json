@@ -8805,6 +8805,73 @@
     "happy"
    ],
    "answers": []
+  },
+  "kara": {
+   "lines": [
+    "NN"
+   ],
+   "if": [
+    "kara",
+    "-kara_asked"
+   ],
+   "do": [
+    "+kara_asked",
+    "smirk"
+   ],
+   "answers": [],
+   "prio": 12,
+   "q": true,
+   "stems": [
+    [
+     "блоки",
+     "было",
+     "вокру",
+     "вообщ",
+     "себя",
+     "сейча",
+     "слома"
+    ],
+    [
+     "aroun",
+     "block",
+     "break",
+     "did",
+     "earth",
+     "just",
+     "now",
+     "was"
+    ]
+   ]
+  },
+  "unkillable": {
+   "lines": [
+    "NN"
+   ],
+   "if": [
+    "+nanny_killed",
+    "pal"
+   ],
+   "do": [
+    "giggle"
+   ],
+   "answers": [],
+   "prio": 11,
+   "q": true,
+   "stems": [
+    [
+     "вас",
+     "живет",
+     "одну",
+     "убил"
+    ],
+    [
+     "alive",
+     "but",
+     "kille",
+     "one",
+     "still"
+    ]
+   ]
   }
  },
  "books": [
